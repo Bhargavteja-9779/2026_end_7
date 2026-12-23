@@ -19,3 +19,6 @@
 
 ## The 72-day condition — stated plainly
 The requirement "final acceptance ≤ 72 days, never beyond" **cannot be guaranteed by any journal**; acceptance time depends on revisions. Using real PubMed history dates, Europace's *median* is 76 days (just over 72), with 45 % of papers accepted within 72 days and a 25th percentile of 54 days. It therefore **does not strictly satisfy** the cap for the median paper. Journals whose measured median is ≤ 72 days either have poor topical fit (Cardiovascular Diabetology, 64 d: diabetes/cardiometabolic, BMC), are not Q1 in a relevant ML category / low IF (Open Heart 66 d; J Electrocardiol 76 d, Q3), or are bimodal and out of scope (Nucleic Acids Research 68 d). I did not lower the scientific-fit standard to hit 72 days.
+
+## Decision record (2026-12-23)
+After being told that the measured Europace median (76 d) exceeds the 72-day cap and that no better-fitting Q1 journal was found, the user chose to **keep Europace**. The 72-day limit remains unguaranteed; timing depends on the review and revision cycle.
