@@ -1,0 +1,12 @@
+# All experimental choices are fixed here and in experiments/protocol.md BEFORE results were inspected.
+paths:
+  raw_root: ../../data_raw          # downloaded PhysioNet files (scripts/download_data.py)
+  cache: data/cache
+  results: results
+sensitivity_target: 0.95
+seeds_main: [11, 22, 33, 44, 55]
+seeds_secondary: [11, 22, 33]
+directions: ["A>B", "B>A", "A>A", "B>B"]
+modes:
+  quick:  {epochs: 2,  seeds_main: [11], seeds_secondary: [11], bootstrap: 100,  robustness: false, subset: 4000}
+  full:   {epochs: 12, seeds_main: [11, 22, 33, 44, 55], seeds_secondary: [11, 22, 33], bootstrap: 2000, robustness: true, subset: null}

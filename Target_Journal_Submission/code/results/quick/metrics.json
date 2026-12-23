@@ -1,0 +1,13114 @@
+{
+ "k_star": {
+  "A>B": {
+   "t2_frm_em_gap": 0.007444314185228507,
+   "k_star": null,
+   "gap_by_k": {
+    "10": 0.2544032825322391,
+    "25": 0.12587631887456036,
+    "50": 0.06192907385697537,
+    "100": 0.039746776084407964,
+    "250": 0.024373974208675275,
+    "500": 0.01631652989449005,
+    "1000": 0.011383939038687002
+   }
+  },
+  "B>A": {
+   "t2_frm_em_gap": 0.1856687898089171,
+   "k_star": 100,
+   "gap_by_k": {
+    "10": 0.2326878980891719,
+    "25": 0.27296496815286614,
+    "50": 0.2023789808917197,
+    "100": 0.09866242038216555,
+    "250": 0.05410191082802543,
+    "500": 0.05079936305732478,
+    "1000": 0.05254777070063688
+   }
+  }
+ },
+ "by_direction_model": {
+  "A>A|hrv_hgb": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.07483317445185891,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    1.3890834535167436,
+    0.0
+   ],
+   "pi_source_val": [
+    0.07428571428571429,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9551282051282052,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.0961934156378601,
+    0.0
+   ],
+   "tau_source": [
+    -4.1124385262756435,
+    0.0
+   ],
+   "params": [
+    0.0,
+    0.0
+   ],
+   "macs": [
+    0.0,
+    0.0
+   ],
+   "latency_ms": [
+    2.3608779907226562,
+    0.0
+   ],
+   "train_sec": [
+    0.3451364040374756,
+    0.0
+   ],
+   "val_auroc": [
+    0.9738280837817875,
+    0.0
+   ],
+   "val_auprc": [
+    0.7283729978827522,
+    0.0
+   ],
+   "target_auroc": [
+    0.9703317943013154,
+    0.0
+   ],
+   "target_auprc": [
+    0.7804185764270847,
+    0.0
+   ],
+   "ece_target": [
+    0.010089539632187724,
+    0.0
+   ],
+   "brier_target": [
+    0.02993370139630756,
+    0.0
+   ],
+   "ppv_observed": [
+    0.43567251461988304,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.4454114289482062,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    0.009738914328323134,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.9490445859872612,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.0994332818134982,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    NaN,
+    0.0
+   ],
+   "internal_auprc": [
+    NaN,
+    0.0
+   ],
+   "target_abn_auroc": [
+    NaN,
+    0.0
+   ],
+   "target_abn_auprc": [
+    NaN,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "A>A|hrv_lr": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.07483317445185891,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    1.1277384279162537,
+    0.0
+   ],
+   "pi_source_val": [
+    0.07428571428571429,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9551282051282052,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.15534979423868311,
+    0.0
+   ],
+   "tau_source": [
+    -3.5739705562591553,
+    0.0
+   ],
+   "params": [
+    0.0,
+    0.0
+   ],
+   "macs": [
+    0.0,
+    0.0
+   ],
+   "latency_ms": [
+    0.21056175231933594,
+    0.0
+   ],
+   "train_sec": [
+    0.010202169418334961,
+    0.0
+   ],
+   "val_auroc": [
+    0.9616011132214836,
+    0.0
+   ],
+   "val_auprc": [
+    0.6826037307856275,
+    0.0
+   ],
+   "target_auroc": [
+    0.9476991635410207,
+    0.0
+   ],
+   "target_auprc": [
+    0.7244536117091878,
+    0.0
+   ],
+   "ece_target": [
+    0.009774776291034697,
+    0.0
+   ],
+   "brier_target": [
+    0.03316884693266385,
+    0.0
+   ],
+   "ppv_observed": [
+    0.34192037470725994,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.3321345636892167,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    -0.009785811018043267,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.9299363057324841,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.1447707367336425,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    NaN,
+    0.0
+   ],
+   "internal_auprc": [
+    NaN,
+    0.0
+   ],
+   "target_abn_auroc": [
+    NaN,
+    0.0
+   ],
+   "target_abn_auprc": [
+    NaN,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "A>A|resnet1d": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.07483317445185891,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    0.9282166779599104,
+    0.0
+   ],
+   "pi_source_val": [
+    0.07428571428571429,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9551282051282052,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.12757201646090532,
+    0.0
+   ],
+   "tau_source": [
+    -2.6064412593841553,
+    0.0
+   ],
+   "params": [
+    206225.0,
+    0.0
+   ],
+   "macs": [
+    26345024.0,
+    0.0
+   ],
+   "latency_ms": [
+    1.1203289031982422,
+    0.0
+   ],
+   "train_sec": [
+    9.870636224746704,
+    0.0
+   ],
+   "val_auroc": [
+    0.9660230030600401,
+    0.0
+   ],
+   "val_auprc": [
+    0.6758814790844976,
+    0.0
+   ],
+   "target_auroc": [
+    0.9552335292399676,
+    0.0
+   ],
+   "target_auprc": [
+    0.6816881253117915,
+    0.0
+   ],
+   "ece_target": [
+    0.013377518124090023,
+    0.0
+   ],
+   "brier_target": [
+    0.038292289639073586,
+    0.0
+   ],
+   "ppv_observed": [
+    0.35626535626535627,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.3771768956302346,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    0.02091153936487833,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.9235668789808917,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.13498196805770224,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    NaN,
+    0.0
+   ],
+   "internal_auprc": [
+    NaN,
+    0.0
+   ],
+   "target_abn_auroc": [
+    NaN,
+    0.0
+   ],
+   "target_abn_auprc": [
+    NaN,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "A>B|hrv_hgb": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.21325,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    1.3890834535167436,
+    0.0
+   ],
+   "pi_source_val": [
+    0.07428571428571429,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9551282051282052,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.0961934156378601,
+    0.0
+   ],
+   "tau_source": [
+    -4.1124385262756435,
+    0.0
+   ],
+   "params": [
+    0.0,
+    0.0
+   ],
+   "macs": [
+    0.0,
+    0.0
+   ],
+   "latency_ms": [
+    2.356114387512207,
+    0.0
+   ],
+   "train_sec": [
+    0.2927849292755127,
+    0.0
+   ],
+   "val_auroc": [
+    0.9738280837817875,
+    0.0
+   ],
+   "val_auprc": [
+    0.7283729978827522,
+    0.0
+   ],
+   "target_auroc": [
+    0.9462561526990665,
+    0.0
+   ],
+   "target_auprc": [
+    0.8425977848569915,
+    0.0
+   ],
+   "ece_target": [
+    0.04038900510372254,
+    0.0
+   ],
+   "brier_target": [
+    0.07008450994434673,
+    0.0
+   ],
+   "ppv_observed": [
+    0.61953125,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.729095688180104,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    0.10956443818010397,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.9296600234466589,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.15475055608516042,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    0.9703317943013154,
+    0.0
+   ],
+   "internal_auprc": [
+    0.7804185764270847,
+    0.0
+   ],
+   "target_abn_auroc": [
+    NaN,
+    0.0
+   ],
+   "target_abn_auprc": [
+    NaN,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "A>B|hrv_lr": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.21325,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    1.1277384279162537,
+    0.0
+   ],
+   "pi_source_val": [
+    0.07428571428571429,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9551282051282052,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.15534979423868311,
+    0.0
+   ],
+   "tau_source": [
+    -3.5739705562591553,
+    0.0
+   ],
+   "params": [
+    0.0,
+    0.0
+   ],
+   "macs": [
+    0.0,
+    0.0
+   ],
+   "latency_ms": [
+    0.19405364990234375,
+    0.0
+   ],
+   "train_sec": [
+    0.02747941017150879,
+    0.0
+   ],
+   "val_auroc": [
+    0.9616011132214836,
+    0.0
+   ],
+   "val_auprc": [
+    0.6826037307856275,
+    0.0
+   ],
+   "target_auroc": [
+    0.9314457171105104,
+    0.0
+   ],
+   "target_auprc": [
+    0.829218295858318,
+    0.0
+   ],
+   "ece_target": [
+    0.0525711854447145,
+    0.0
+   ],
+   "brier_target": [
+    0.06876378062908313,
+    0.0
+   ],
+   "ppv_observed": [
+    0.5983037779491134,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.6249754589763323,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    0.026671681027218952,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.9097303634232122,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.16555449634572605,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    0.9476991635410207,
+    0.0
+   ],
+   "internal_auprc": [
+    0.7244536117091878,
+    0.0
+   ],
+   "target_abn_auroc": [
+    NaN,
+    0.0
+   ],
+   "target_abn_auprc": [
+    NaN,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "A>B|inception": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.21325,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    1.117899158502717,
+    0.0
+   ],
+   "pi_source_val": [
+    0.07428571428571429,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9551282051282052,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.33230452674897115,
+    0.0
+   ],
+   "tau_source": [
+    -3.6357061862945557,
+    0.0
+   ],
+   "params": [
+    19649.0,
+    0.0
+   ],
+   "macs": [
+    9632064.0,
+    0.0
+   ],
+   "latency_ms": [
+    1.0529279708862305,
+    0.0
+   ],
+   "train_sec": [
+    12.470200777053833,
+    0.0
+   ],
+   "val_auroc": [
+    0.8980657117231191,
+    0.0
+   ],
+   "val_auprc": [
+    0.43525913482255596,
+    0.0
+   ],
+   "target_auroc": [
+    0.8587422622114289,
+    0.0
+   ],
+   "target_auprc": [
+    0.5403135731197954,
+    0.0
+   ],
+   "ece_target": [
+    0.1230829624091275,
+    0.0
+   ],
+   "brier_target": [
+    0.1507448226028465,
+    0.0
+   ],
+   "ppv_observed": [
+    0.41155419222903883,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.43790926155860427,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    0.02635506932956544,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.943728018757327,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.36574515411503017,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    0.8917853755861612,
+    0.0
+   ],
+   "internal_auprc": [
+    0.4469732187326092,
+    0.0
+   ],
+   "target_abn_auroc": [
+    0.8568587810047045,
+    0.0
+   ],
+   "target_abn_auprc": [
+    0.5392888955781776,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "A>B|resnet1d": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.21325,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    0.9282166779599104,
+    0.0
+   ],
+   "pi_source_val": [
+    0.07428571428571429,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9551282051282052,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.12757201646090532,
+    0.0
+   ],
+   "tau_source": [
+    -2.6064412593841553,
+    0.0
+   ],
+   "params": [
+    206225.0,
+    0.0
+   ],
+   "macs": [
+    26345024.0,
+    0.0
+   ],
+   "latency_ms": [
+    1.7769575119018555,
+    0.0
+   ],
+   "train_sec": [
+    12.05655837059021,
+    0.0
+   ],
+   "val_auroc": [
+    0.9660230030600401,
+    0.0
+   ],
+   "val_auprc": [
+    0.6758814790844976,
+    0.0
+   ],
+   "target_auroc": [
+    0.930461322512257,
+    0.0
+   ],
+   "target_auprc": [
+    0.7196223029368194,
+    0.0
+   ],
+   "ece_target": [
+    0.06470419340021907,
+    0.0
+   ],
+   "brier_target": [
+    0.09620222215839663,
+    0.0
+   ],
+   "ppv_observed": [
+    0.5294888597640891,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.6698969879984938,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    0.14040812823440474,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.9472450175849941,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.2281537972672386,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    0.9552335292399676,
+    0.0
+   ],
+   "internal_auprc": [
+    0.6816881253117915,
+    0.0
+   ],
+   "target_abn_auroc": [
+    0.9243124418164119,
+    0.0
+   ],
+   "target_abn_auprc": [
+    0.6947814961298596,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "A>B|resnet1d_af": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.0445,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    0.909388149857094,
+    0.0
+   ],
+   "pi_source_val": [
+    0.0720763723150358,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9536423841059603,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.11831275720164613,
+    0.0
+   ],
+   "tau_source": [
+    -2.520082473754883,
+    0.0
+   ],
+   "params": [
+    206225.0,
+    0.0
+   ],
+   "macs": [
+    26345024.0,
+    0.0
+   ],
+   "latency_ms": [
+    1.2778091430664062,
+    0.0
+   ],
+   "train_sec": [
+    11.622588396072388,
+    0.0
+   ],
+   "val_auroc": [
+    0.9714250674515575,
+    0.0
+   ],
+   "val_auprc": [
+    0.7224368901271747,
+    0.0
+   ],
+   "target_auroc": [
+    0.9382169462426284,
+    0.0
+   ],
+   "target_auprc": [
+    0.3375886367545603,
+    0.0
+   ],
+   "ece_target": [
+    0.07358803347987124,
+    0.0
+   ],
+   "brier_target": [
+    0.05808119167534616,
+    0.0
+   ],
+   "ppv_observed": [
+    0.15447154471544716,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.27293376466727204,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    0.11846221995182488,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.9606741573033708,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.24489795918367352,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    0.9635802218064482,
+    0.0
+   ],
+   "internal_auprc": [
+    0.743581570213357,
+    0.0
+   ],
+   "target_abn_auroc": [
+    0.9369601773293587,
+    0.0
+   ],
+   "target_abn_auprc": [
+    0.32991986559227626,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "A>B|resnet1d_frac25": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.21325,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    0.221191521971371,
+    0.0
+   ],
+   "pi_source_val": [
+    0.07428571428571429,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9551282051282052,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.5792181069958848,
+    0.0
+   ],
+   "tau_source": [
+    -0.756860077381134,
+    0.0
+   ],
+   "params": [
+    206225.0,
+    0.0
+   ],
+   "macs": [
+    26345024.0,
+    0.0
+   ],
+   "latency_ms": [
+    1.262068748474121,
+    0.0
+   ],
+   "train_sec": [
+    3.85355544090271,
+    0.0
+   ],
+   "val_auroc": [
+    0.8326738419331011,
+    0.0
+   ],
+   "val_auprc": [
+    0.31476173063607615,
+    0.0
+   ],
+   "target_auroc": [
+    0.7660147124617838,
+    0.0
+   ],
+   "target_auprc": [
+    0.3823782475849467,
+    0.0
+   ],
+   "ece_target": [
+    0.12072990315407514,
+    0.0
+   ],
+   "brier_target": [
+    0.16588519314241296,
+    0.0
+   ],
+   "ppv_observed": [
+    0.3273100616016427,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.30889745032292903,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    -0.018412611278713686,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.9343493552168816,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.5204957102001906,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    0.8216133912193139,
+    0.0
+   ],
+   "internal_auprc": [
+    0.32894579036039673,
+    0.0
+   ],
+   "target_abn_auroc": [
+    0.7770827722190993,
+    0.0
+   ],
+   "target_abn_auprc": [
+    0.39411737476892317,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "A>B|resnet1d_frac50": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.21325,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    0.8387250213067027,
+    0.0
+   ],
+   "pi_source_val": [
+    0.07428571428571429,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9551282051282052,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.3863168724279835,
+    0.0
+   ],
+   "tau_source": [
+    -2.885305881500244,
+    0.0
+   ],
+   "params": [
+    206225.0,
+    0.0
+   ],
+   "macs": [
+    26345024.0,
+    0.0
+   ],
+   "latency_ms": [
+    1.3045835494995117,
+    0.0
+   ],
+   "train_sec": [
+    5.546942949295044,
+    0.0
+   ],
+   "val_auroc": [
+    0.8982206922021737,
+    0.0
+   ],
+   "val_auprc": [
+    0.4465203782832695,
+    0.0
+   ],
+   "target_auroc": [
+    0.8314671744913463,
+    0.0
+   ],
+   "target_auprc": [
+    0.5183801945124882,
+    0.0
+   ],
+   "ece_target": [
+    0.10450727723166346,
+    0.0
+   ],
+   "brier_target": [
+    0.14725862901637538,
+    0.0
+   ],
+   "ppv_observed": [
+    0.3848797250859107,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.4012504220349759,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    0.016370696949065233,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.9191090269636577,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.3981569748967271,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    0.8828399570777425,
+    0.0
+   ],
+   "internal_auprc": [
+    0.4374265424435704,
+    0.0
+   ],
+   "target_abn_auroc": [
+    0.8320460767451537,
+    0.0
+   ],
+   "target_abn_auprc": [
+    0.5133544754843855,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "A>B|resnet1d_nonorm": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.21325,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    0.8372110997970382,
+    0.0
+   ],
+   "pi_source_val": [
+    0.07428571428571429,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9551282051282052,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.2674897119341564,
+    0.0
+   ],
+   "tau_source": [
+    -2.7685933113098145,
+    0.0
+   ],
+   "params": [
+    206225.0,
+    0.0
+   ],
+   "macs": [
+    26345024.0,
+    0.0
+   ],
+   "latency_ms": [
+    1.0161113739013672,
+    0.0
+   ],
+   "train_sec": [
+    8.480339050292969,
+    0.0
+   ],
+   "val_auroc": [
+    0.9382452252822623,
+    0.0
+   ],
+   "val_auprc": [
+    0.5858000319771239,
+    0.0
+   ],
+   "target_auroc": [
+    0.8794192053244106,
+    0.0
+   ],
+   "target_auprc": [
+    0.619014092883718,
+    0.0
+   ],
+   "ece_target": [
+    0.09095959782600402,
+    0.0
+   ],
+   "brier_target": [
+    0.12696674944958056,
+    0.0
+   ],
+   "ppv_observed": [
+    0.41993637327677624,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.49183050774095594,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    0.0718941344641797,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.9284876905041032,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.34763266603114074,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    0.9330143697680294,
+    0.0
+   ],
+   "internal_auprc": [
+    0.6402186615939582,
+    0.0
+   ],
+   "target_abn_auroc": [
+    0.8788261471596351,
+    0.0
+   ],
+   "target_abn_auprc": [
+    0.6137762539687273,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "A>B|tinycnn": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.21325,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    0.9432870096843908,
+    0.0
+   ],
+   "pi_source_val": [
+    0.07428571428571429,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9551282051282052,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.4418724279835391,
+    0.0
+   ],
+   "tau_source": [
+    -3.1579275131225586,
+    0.0
+   ],
+   "params": [
+    21585.0,
+    0.0
+   ],
+   "macs": [
+    3163456.0,
+    0.0
+   ],
+   "latency_ms": [
+    0.29463768005371094,
+    0.0
+   ],
+   "train_sec": [
+    2.2495381832122803,
+    0.0
+   ],
+   "val_auroc": [
+    0.8814696106362773,
+    0.0
+   ],
+   "val_auprc": [
+    0.4050954886230216,
+    0.0
+   ],
+   "target_auroc": [
+    0.8012126400364179,
+    0.0
+   ],
+   "target_auprc": [
+    0.44016739883397393,
+    0.0
+   ],
+   "ece_target": [
+    0.09891056165471672,
+    0.0
+   ],
+   "brier_target": [
+    0.15453581555652704,
+    0.0
+   ],
+   "ppv_observed": [
+    0.3168960244648318,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.3694397623868243,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    0.05254373792199252,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.9718640093786636,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.5678423895773752,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    0.8735204454989056,
+    0.0
+   ],
+   "internal_auprc": [
+    0.40741185574926675,
+    0.0
+   ],
+   "target_abn_auroc": [
+    0.7989972399698853,
+    0.0
+   ],
+   "target_abn_auprc": [
+    0.43727027101336313,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "B>A|hrv_hgb": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.07483317445185891,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    1.154092988518341,
+    0.0
+   ],
+   "pi_source_val": [
+    0.212,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9504716981132075,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.18020304568527923,
+    0.0
+   ],
+   "tau_source": [
+    -3.051029409406084,
+    0.0
+   ],
+   "params": [
+    0.0,
+    0.0
+   ],
+   "macs": [
+    0.0,
+    0.0
+   ],
+   "latency_ms": [
+    1.5599632263183594,
+    0.0
+   ],
+   "train_sec": [
+    0.2566380500793457,
+    0.0
+   ],
+   "val_auroc": [
+    0.9637391428622738,
+    0.0
+   ],
+   "val_auprc": [
+    0.8841140237692067,
+    0.0
+   ],
+   "target_auroc": [
+    0.9638048546779682,
+    0.0
+   ],
+   "target_auprc": [
+    0.7409047177586767,
+    0.0
+   ],
+   "ece_target": [
+    0.05369637749855919,
+    0.0
+   ],
+   "brier_target": [
+    0.04056348469341244,
+    0.0
+   ],
+   "ppv_observed": [
+    0.2846441947565543,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.29904730335677127,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    0.014403108600216985,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.9681528662420382,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.19680577022153534,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    0.9658395516897501,
+    0.0
+   ],
+   "internal_auprc": [
+    0.8972641843394227,
+    0.0
+   ],
+   "target_abn_auroc": [
+    NaN,
+    0.0
+   ],
+   "target_abn_auprc": [
+    NaN,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "B>A|hrv_lr": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.07483317445185891,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    1.0169816806092766,
+    0.0
+   ],
+   "pi_source_val": [
+    0.212,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9504716981132075,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.5387055837563453,
+    0.0
+   ],
+   "tau_source": [
+    -3.8357815742492676,
+    0.0
+   ],
+   "params": [
+    0.0,
+    0.0
+   ],
+   "macs": [
+    0.0,
+    0.0
+   ],
+   "latency_ms": [
+    0.2007436752319336,
+    0.0
+   ],
+   "train_sec": [
+    0.010534524917602539,
+    0.0
+   ],
+   "val_auroc": [
+    0.9256759335192992,
+    0.0
+   ],
+   "val_auprc": [
+    0.8276091184776888,
+    0.0
+   ],
+   "target_auroc": [
+    0.949172565195562,
+    0.0
+   ],
+   "target_auprc": [
+    0.6778879128412569,
+    0.0
+   ],
+   "ece_target": [
+    0.054338823595537926,
+    0.0
+   ],
+   "brier_target": [
+    0.04140975742338298,
+    0.0
+   ],
+   "ppv_observed": [
+    0.13379669852302345,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.12488919734369401,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    -0.008907501179329438,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.9808917197452229,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.5136527563111798,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    0.9312281631103665,
+    0.0
+   ],
+   "internal_auprc": [
+    0.8356551099179441,
+    0.0
+   ],
+   "target_abn_auroc": [
+    NaN,
+    0.0
+   ],
+   "target_abn_auprc": [
+    NaN,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "B>A|inception": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.07483317445185891,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    0.7768658668635062,
+    0.0
+   ],
+   "pi_source_val": [
+    0.212,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9504716981132075,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.21383248730964466,
+    0.0
+   ],
+   "tau_source": [
+    -1.6096197366714478,
+    0.0
+   ],
+   "params": [
+    19649.0,
+    0.0
+   ],
+   "macs": [
+    9632064.0,
+    0.0
+   ],
+   "latency_ms": [
+    0.9746360778808594,
+    0.0
+   ],
+   "train_sec": [
+    13.59558892250061,
+    0.0
+   ],
+   "val_auroc": [
+    0.9369537759793123,
+    0.0
+   ],
+   "val_auprc": [
+    0.7429486916325444,
+    0.0
+   ],
+   "target_auroc": [
+    0.9076383898246685,
+    0.0
+   ],
+   "target_auprc": [
+    0.4305622076505693,
+    0.0
+   ],
+   "ece_target": [
+    0.11636612382144787,
+    0.0
+   ],
+   "brier_target": [
+    0.0825863375472392,
+    0.0
+   ],
+   "ppv_observed": [
+    0.1823671497584541,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.26445369390706913,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    0.08208654414861502,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.9617834394904459,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.34878928387429164,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    0.9420050953829008,
+    0.0
+   ],
+   "internal_auprc": [
+    0.7771740406121361,
+    0.0
+   ],
+   "target_abn_auroc": [
+    0.9066801865214923,
+    0.0
+   ],
+   "target_abn_auprc": [
+    0.4237727186566129,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "B>A|resnet1d": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.07483317445185891,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    0.9062922024176241,
+    0.0
+   ],
+   "pi_source_val": [
+    0.212,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9504716981132075,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.10057106598984766,
+    0.0
+   ],
+   "tau_source": [
+    -1.4614397287368774,
+    0.0
+   ],
+   "params": [
+    206225.0,
+    0.0
+   ],
+   "macs": [
+    26345024.0,
+    0.0
+   ],
+   "latency_ms": [
+    1.3126373291015625,
+    0.0
+   ],
+   "train_sec": [
+    11.0291109085083,
+    0.0
+   ],
+   "val_auroc": [
+    0.965386232760272,
+    0.0
+   ],
+   "val_auprc": [
+    0.8299756020107043,
+    0.0
+   ],
+   "target_auroc": [
+    0.9150972806058995,
+    0.0
+   ],
+   "target_auprc": [
+    0.48300569428864515,
+    0.0
+   ],
+   "ece_target": [
+    0.047995443277423215,
+    0.0
+   ],
+   "brier_target": [
+    0.056528597986309215,
+    0.0
+   ],
+   "ppv_observed": [
+    0.2975929978118162,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.4332461613553748,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    0.1356531635435586,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.8662420382165605,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.16537867078825352,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    0.9655270040765298,
+    0.0
+   ],
+   "internal_auprc": [
+    0.8478830817695235,
+    0.0
+   ],
+   "target_abn_auroc": [
+    0.9141981446296314,
+    0.0
+   ],
+   "target_abn_auprc": [
+    0.4871949553719972,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "B>A|resnet1d_af": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.07262302914476827,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    1.2453037349929086,
+    0.0
+   ],
+   "pi_source_val": [
+    0.04805125467164976,
+    0.0
+   ],
+   "sens_source_val": [
+    0.95,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.19068984856982618,
+    0.0
+   ],
+   "tau_source": [
+    -4.043792724609375,
+    0.0
+   ],
+   "params": [
+    206225.0,
+    0.0
+   ],
+   "macs": [
+    26345024.0,
+    0.0
+   ],
+   "latency_ms": [
+    1.1574888229370117,
+    0.0
+   ],
+   "train_sec": [
+    11.54052734375,
+    0.0
+   ],
+   "val_auroc": [
+    0.9425889574375272,
+    0.0
+   ],
+   "val_auprc": [
+    0.5134901928177806,
+    0.0
+   ],
+   "target_auroc": [
+    0.8660247024051629,
+    0.0
+   ],
+   "target_auprc": [
+    0.30469132688522593,
+    0.0
+   ],
+   "ece_target": [
+    0.011253619156297289,
+    0.0
+   ],
+   "brier_target": [
+    0.05737566640341398,
+    0.0
+   ],
+   "ppv_observed": [
+    0.1647196261682243,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.2806450192346849,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    0.11592539306646057,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.9276315789473685,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.36836682122617204,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    0.9253611556982343,
+    0.0
+   ],
+   "internal_auprc": [
+    0.3952195717071385,
+    0.0
+   ],
+   "target_abn_auroc": [
+    0.8659094606686732,
+    0.0
+   ],
+   "target_abn_auprc": [
+    0.3046658680833969,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "B>A|resnet1d_frac25": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.07483317445185891,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    0.5934033997224487,
+    0.0
+   ],
+   "pi_source_val": [
+    0.212,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9504716981132075,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.43623096446700504,
+    0.0
+   ],
+   "tau_source": [
+    -1.0113813877105713,
+    0.0
+   ],
+   "params": [
+    206225.0,
+    0.0
+   ],
+   "macs": [
+    26345024.0,
+    0.0
+   ],
+   "latency_ms": [
+    1.2502717971801758,
+    0.0
+   ],
+   "train_sec": [
+    4.369357347488403,
+    0.0
+   ],
+   "val_auroc": [
+    0.8417568435135523,
+    0.0
+   ],
+   "val_auprc": [
+    0.5200946880074534,
+    0.0
+   ],
+   "target_auroc": [
+    0.8229850658108467,
+    0.0
+   ],
+   "target_auprc": [
+    0.2583559544050589,
+    0.0
+   ],
+   "ece_target": [
+    0.11009506157486637,
+    0.0
+   ],
+   "brier_target": [
+    0.07450655318012876,
+    0.0
+   ],
+   "ppv_observed": [
+    0.11640625,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.14983111856161735,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    0.033424868561617346,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.9490445859872612,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.5826893353941267,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    0.8493703041024947,
+    0.0
+   ],
+   "internal_auprc": [
+    0.5326404674815894,
+    0.0
+   ],
+   "target_abn_auroc": [
+    0.8331840242569823,
+    0.0
+   ],
+   "target_abn_auprc": [
+    0.26110449889032106,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "B>A|resnet1d_frac50": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.07483317445185891,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    0.9124450632610867,
+    0.0
+   ],
+   "pi_source_val": [
+    0.212,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9504716981132075,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.2474619289340102,
+    0.0
+   ],
+   "tau_source": [
+    -1.8783190250396729,
+    0.0
+   ],
+   "params": [
+    206225.0,
+    0.0
+   ],
+   "macs": [
+    26345024.0,
+    0.0
+   ],
+   "latency_ms": [
+    1.4981365203857422,
+    0.0
+   ],
+   "train_sec": [
+    6.490266799926758,
+    0.0
+   ],
+   "val_auroc": [
+    0.9212214018053826,
+    0.0
+   ],
+   "val_auprc": [
+    0.6992886116521884,
+    0.0
+   ],
+   "target_auroc": [
+    0.8604764108066956,
+    0.0
+   ],
+   "target_auprc": [
+    0.31871317928047604,
+    0.0
+   ],
+   "ece_target": [
+    0.13574683315007882,
+    0.0
+   ],
+   "brier_target": [
+    0.09230579979347607,
+    0.0
+   ],
+   "ppv_observed": [
+    0.14258555133079848,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.23703377190889763,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    0.09444822057809915,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.9554140127388535,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.46470891293147865,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    0.9227899363393783,
+    0.0
+   ],
+   "internal_auprc": [
+    0.7090649247445433,
+    0.0
+   ],
+   "target_abn_auroc": [
+    0.860916134240345,
+    0.0
+   ],
+   "target_abn_auprc": [
+    0.31643633548355554,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "B>A|resnet1d_nonorm": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.07483317445185891,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    1.0537055083534437,
+    0.0
+   ],
+   "pi_source_val": [
+    0.212,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9504716981132075,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.26967005076142136,
+    0.0
+   ],
+   "tau_source": [
+    -2.500457525253296,
+    0.0
+   ],
+   "params": [
+    206225.0,
+    0.0
+   ],
+   "macs": [
+    26345024.0,
+    0.0
+   ],
+   "latency_ms": [
+    0.9312534332275391,
+    0.0
+   ],
+   "train_sec": [
+    9.12340521812439,
+    0.0
+   ],
+   "val_auroc": [
+    0.9291380959079589,
+    0.0
+   ],
+   "val_auprc": [
+    0.7774672469028885,
+    0.0
+   ],
+   "target_auroc": [
+    0.8613230424923787,
+    0.0
+   ],
+   "target_auprc": [
+    0.3799992943054957,
+    0.0
+   ],
+   "ece_target": [
+    0.09057900587627726,
+    0.0
+   ],
+   "brier_target": [
+    0.08263871103223927,
+    0.0
+   ],
+   "ppv_observed": [
+    0.16585365853658537,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.22184383020987722,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    0.055990171673291844,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.8662420382165605,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.3523956723338485,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    0.9279818029489741,
+    0.0
+   ],
+   "internal_auprc": [
+    0.7695542523521561,
+    0.0
+   ],
+   "target_abn_auroc": [
+    0.8621171698874768,
+    0.0
+   ],
+   "target_abn_auprc": [
+    0.3834321557556901,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "B>A|tinycnn": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.07483317445185891,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    0.7300053419541978,
+    0.0
+   ],
+   "pi_source_val": [
+    0.212,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9504716981132075,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.22398477157360408,
+    0.0
+   ],
+   "tau_source": [
+    -1.519727110862732,
+    0.0
+   ],
+   "params": [
+    21585.0,
+    0.0
+   ],
+   "macs": [
+    3163456.0,
+    0.0
+   ],
+   "latency_ms": [
+    0.28282642364501953,
+    0.0
+   ],
+   "train_sec": [
+    3.0757687091827393,
+    0.0
+   ],
+   "val_auroc": [
+    0.9365336324346328,
+    0.0
+   ],
+   "val_auprc": [
+    0.7738743733924636,
+    0.0
+   ],
+   "target_auroc": [
+    0.8873356369590827,
+    0.0
+   ],
+   "target_auprc": [
+    0.4152058360595543,
+    0.0
+   ],
+   "ece_target": [
+    0.13622425677604597,
+    0.0
+   ],
+   "brier_target": [
+    0.09160560211463833,
+    0.0
+   ],
+   "ppv_observed": [
+    0.15219611848825332,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.25553005300115894,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    0.10333393451290562,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.9490445859872612,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.4276146316331788,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    0.9424763382085545,
+    0.0
+   ],
+   "internal_auprc": [
+    0.7986384482464297,
+    0.0
+   ],
+   "target_abn_auroc": [
+    0.8856719072511706,
+    0.0
+   ],
+   "target_abn_auprc": [
+    0.41317326140462063,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "B>B|hrv_hgb": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.21325,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    1.154092988518341,
+    0.0
+   ],
+   "pi_source_val": [
+    0.212,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9504716981132075,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.18020304568527923,
+    0.0
+   ],
+   "tau_source": [
+    -3.051029409406084,
+    0.0
+   ],
+   "params": [
+    0.0,
+    0.0
+   ],
+   "macs": [
+    0.0,
+    0.0
+   ],
+   "latency_ms": [
+    2.5138425827026367,
+    0.0
+   ],
+   "train_sec": [
+    0.37322044372558594,
+    0.0
+   ],
+   "val_auroc": [
+    0.9637391428622738,
+    0.0
+   ],
+   "val_auprc": [
+    0.8841140237692067,
+    0.0
+   ],
+   "target_auroc": [
+    0.9658395516897501,
+    0.0
+   ],
+   "target_auprc": [
+    0.8972641843394227,
+    0.0
+   ],
+   "ece_target": [
+    0.009508846818819328,
+    0.0
+   ],
+   "brier_target": [
+    0.05554598333596103,
+    0.0
+   ],
+   "ppv_observed": [
+    0.5679779158040028,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.5884178742904621,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    0.020439958486459298,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.9648300117233294,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.19891960597394343,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    NaN,
+    0.0
+   ],
+   "internal_auprc": [
+    NaN,
+    0.0
+   ],
+   "target_abn_auroc": [
+    NaN,
+    0.0
+   ],
+   "target_abn_auprc": [
+    NaN,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "B>B|hrv_lr": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.21325,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    1.0169816806092766,
+    0.0
+   ],
+   "pi_source_val": [
+    0.212,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9504716981132075,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.5387055837563453,
+    0.0
+   ],
+   "tau_source": [
+    -3.8357815742492676,
+    0.0
+   ],
+   "params": [
+    0.0,
+    0.0
+   ],
+   "macs": [
+    0.0,
+    0.0
+   ],
+   "latency_ms": [
+    0.3070402145385742,
+    0.0
+   ],
+   "train_sec": [
+    0.014870405197143555,
+    0.0
+   ],
+   "val_auroc": [
+    0.9256759335192992,
+    0.0
+   ],
+   "val_auprc": [
+    0.8276091184776888,
+    0.0
+   ],
+   "target_auroc": [
+    0.9312281631103665,
+    0.0
+   ],
+   "target_auprc": [
+    0.8356551099179441,
+    0.0
+   ],
+   "ece_target": [
+    0.020899182181805368,
+    0.0
+   ],
+   "brier_target": [
+    0.0626438790345482,
+    0.0
+   ],
+   "ppv_observed": [
+    0.3201565557729941,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.32351688978729365,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    0.0033603340142995264,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.958968347010551,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.551954242135367,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    NaN,
+    0.0
+   ],
+   "internal_auprc": [
+    NaN,
+    0.0
+   ],
+   "target_abn_auroc": [
+    NaN,
+    0.0
+   ],
+   "target_abn_auprc": [
+    NaN,
+    0.0
+   ],
+   "n_seeds": 1
+  },
+  "B>B|resnet1d": {
+   "target_sens": [
+    0.95,
+    0.0
+   ],
+   "threshold": [
+    NaN,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "pi_true_test": [
+    0.21325,
+    0.0
+   ],
+   "abs_sens_gap": [
+    NaN,
+    0.0
+   ],
+   "sens_shortfall": [
+    NaN,
+    0.0
+   ],
+   "sens": [
+    NaN,
+    0.0
+   ],
+   "spec": [
+    NaN,
+    0.0
+   ],
+   "ppv": [
+    NaN,
+    0.0
+   ],
+   "npv": [
+    NaN,
+    0.0
+   ],
+   "flag_rate": [
+    NaN,
+    0.0
+   ],
+   "tp": [
+    NaN,
+    0.0
+   ],
+   "fp": [
+    NaN,
+    0.0
+   ],
+   "fn": [
+    NaN,
+    0.0
+   ],
+   "tn": [
+    NaN,
+    0.0
+   ],
+   "temperature": [
+    0.9062922024176241,
+    0.0
+   ],
+   "pi_source_val": [
+    0.212,
+    0.0
+   ],
+   "sens_source_val": [
+    0.9504716981132075,
+    0.0
+   ],
+   "fpr_source_val": [
+    0.10057106598984766,
+    0.0
+   ],
+   "tau_source": [
+    -1.4614397287368774,
+    0.0
+   ],
+   "params": [
+    206225.0,
+    0.0
+   ],
+   "macs": [
+    26345024.0,
+    0.0
+   ],
+   "latency_ms": [
+    1.2636280059814453,
+    0.0
+   ],
+   "train_sec": [
+    10.88510251045227,
+    0.0
+   ],
+   "val_auroc": [
+    0.965386232760272,
+    0.0
+   ],
+   "val_auprc": [
+    0.8299756020107043,
+    0.0
+   ],
+   "target_auroc": [
+    0.9655270040765298,
+    0.0
+   ],
+   "target_auprc": [
+    0.8478830817695235,
+    0.0
+   ],
+   "ece_target": [
+    0.03149533630674705,
+    0.0
+   ],
+   "brier_target": [
+    0.06307730092142344,
+    0.0
+   ],
+   "ppv_observed": [
+    0.7078947368421052,
+    0.0
+   ],
+   "ppv_labelshift_true_prev": [
+    0.7192306195011431,
+    0.0
+   ],
+   "ppv_labelshift_err": [
+    0.011335882659037844,
+    0.0
+   ],
+   "sens_target_at_tau_s": [
+    0.9460726846424384,
+    0.0
+   ],
+   "fpr_target_at_tau_s": [
+    0.10581506196377499,
+    0.0
+   ],
+   "sens_sd_over_draws": [
+    NaN,
+    0.0
+   ],
+   "frac_draws_without_positive": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_median": [
+    NaN,
+    0.0
+   ],
+   "abs_sens_gap_p90": [
+    NaN,
+    0.0
+   ],
+   "internal_auroc": [
+    NaN,
+    0.0
+   ],
+   "internal_auprc": [
+    NaN,
+    0.0
+   ],
+   "target_abn_auroc": [
+    NaN,
+    0.0
+   ],
+   "target_abn_auprc": [
+    NaN,
+    0.0
+   ],
+   "n_seeds": 1
+  }
+ },
+ "strategies": {
+  "A>A|hrv_hgb|T0_source_threshold": {
+   "sens": [
+    0.9490445859872612,
+    0.0
+   ],
+   "spec": [
+    0.9005667181865018,
+    0.0
+   ],
+   "ppv": [
+    0.43567251461988304,
+    0.0
+   ],
+   "flag_rate": [
+    0.16301239275500476,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0009554140127387978,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -4.1124385262756435,
+    0.0
+   ]
+  },
+  "A>A|hrv_lr|T0_source_threshold": {
+   "sens": [
+    0.9299363057324841,
+    0.0
+   ],
+   "spec": [
+    0.8552292632663575,
+    0.0
+   ],
+   "ppv": [
+    0.34192037470725994,
+    0.0
+   ],
+   "flag_rate": [
+    0.20352716873212584,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.020063694267515864,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.5739705562591553,
+    0.0
+   ]
+  },
+  "A>A|resnet1d|T0_source_threshold": {
+   "sens": [
+    0.9235668789808917,
+    0.0
+   ],
+   "spec": [
+    0.8650180319422978,
+    0.0
+   ],
+   "ppv": [
+    0.35626535626535627,
+    0.0
+   ],
+   "flag_rate": [
+    0.19399428026692087,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.02643312101910822,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.6064412593841553,
+    0.0
+   ]
+  },
+  "A>B|hrv_hgb|T0_source_threshold": {
+   "sens": [
+    0.9296600234466589,
+    0.0
+   ],
+   "spec": [
+    0.8452494439148396,
+    0.0
+   ],
+   "ppv": [
+    0.61953125,
+    0.0
+   ],
+   "flag_rate": [
+    0.32,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.020339976553341077,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -4.1124385262756435,
+    0.0
+   ]
+  },
+  "A>B|hrv_hgb|T2_frm_bbse": {
+   "sens": [
+    0.9308323563892146,
+    0.0
+   ],
+   "spec": [
+    0.8449316809659994,
+    0.0
+   ],
+   "ppv": [
+    0.6193447737909517,
+    0.0
+   ],
+   "flag_rate": [
+    0.3205,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.01916764361078538,
+    0.0
+   ],
+   "pi_hat": [
+    0.26609305753904267,
+    0.0
+   ],
+   "threshold": [
+    -4.1152449582820365,
+    0.0
+   ]
+  },
+  "A>B|hrv_hgb|T2_frm_em": {
+   "sens": [
+    0.9296600234466589,
+    0.0
+   ],
+   "spec": [
+    0.8458849698125198,
+    0.0
+   ],
+   "ppv": [
+    0.6205007824726134,
+    0.0
+   ],
+   "flag_rate": [
+    0.3195,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.020339976553341077,
+    0.0
+   ],
+   "pi_hat": [
+    0.2646437763749027,
+    0.0
+   ],
+   "threshold": [
+    -4.096976424363012,
+    0.0
+   ]
+  },
+  "A>B|hrv_hgb|T2_frm_hdy": {
+   "sens": [
+    0.9191090269636577,
+    0.0
+   ],
+   "spec": [
+    0.857642198919606,
+    0.0
+   ],
+   "ppv": [
+    0.6363636363636364,
+    0.0
+   ],
+   "flag_rate": [
+    0.308,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03089097303634225,
+    0.0
+   ],
+   "pi_hat": [
+    0.2484,
+    0.0
+   ],
+   "threshold": [
+    -3.8103186781987715,
+    0.0
+   ]
+  },
+  "A>B|hrv_hgb|T2_frm_oracle": {
+   "sens": [
+    0.8980070339976554,
+    0.0
+   ],
+   "spec": [
+    0.8795678423895774,
+    0.0
+   ],
+   "ppv": [
+    0.6689956331877729,
+    0.0
+   ],
+   "flag_rate": [
+    0.28625,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0519929660023446,
+    0.0
+   ],
+   "pi_hat": [
+    0.225,
+    0.0
+   ],
+   "threshold": [
+    -3.1966984095757143,
+    0.0
+   ]
+  },
+  "A>B|hrv_hgb|T4_k10": {
+   "sens": [
+    0.7434232121922626,
+    0.0
+   ],
+   "spec": [
+    0.8825532252939309,
+    0.0
+   ],
+   "ppv": [
+    0.7327725736394279,
+    0.0
+   ],
+   "flag_rate": [
+    0.25093624999999997,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.2116764361078546,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.4409955300067452,
+    0.0
+   ]
+  },
+  "A>B|hrv_hgb|T4_k100": {
+   "sens": [
+    0.9386049237983586,
+    0.0
+   ],
+   "spec": [
+    0.7198331744518589,
+    0.0
+   ],
+   "ppv": [
+    0.5303741981154247,
+    0.0
+   ],
+   "flag_rate": [
+    0.42057875,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03077608440797185,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -4.829555387417166,
+    0.0
+   ]
+  },
+  "A>B|hrv_hgb|T4_k1000": {
+   "sens": [
+    0.9543083235638921,
+    0.0
+   ],
+   "spec": [
+    0.7422926596758819,
+    0.0
+   ],
+   "ppv": [
+    0.5064501800643277,
+    0.0
+   ],
+   "flag_rate": [
+    0.40625749999999994,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.008059788980070344,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -5.6746436099847735,
+    0.0
+   ]
+  },
+  "A>B|hrv_hgb|T4_k25": {
+   "sens": [
+    0.8616881594372802,
+    0.0
+   ],
+   "spec": [
+    0.7575405147759773,
+    0.0
+   ],
+   "ppv": [
+    0.6018047906689918,
+    0.0
+   ],
+   "flag_rate": [
+    0.37451000000000007,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.10657092614302462,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -4.087322768956759,
+    0.0
+   ]
+  },
+  "A>B|hrv_hgb|T4_k250": {
+   "sens": [
+    0.9492262602579131,
+    0.0
+   ],
+   "spec": [
+    0.723299968223705,
+    0.0
+   ],
+   "ppv": [
+    0.5105742376019,
+    0.0
+   ],
+   "flag_rate": [
+    0.42011625,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.018930832356389208,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -5.5983063877446,
+    0.0
+   ]
+  },
+  "A>B|hrv_hgb|T4_k50": {
+   "sens": [
+    0.9136400937866352,
+    0.0
+   ],
+   "spec": [
+    0.7080950111217033,
+    0.0
+   ],
+   "ppv": [
+    0.5447431544586425,
+    0.0
+   ],
+   "flag_rate": [
+    0.42449000000000003,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.059562133645955445,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -4.834535329362719,
+    0.0
+   ]
+  },
+  "A>B|hrv_hgb|T4_k500": {
+   "sens": [
+    0.9529894490035169,
+    0.0
+   ],
+   "spec": [
+    0.7324563075945345,
+    0.0
+   ],
+   "ppv": [
+    0.5061587322445984,
+    0.0
+   ],
+   "flag_rate": [
+    0.413715,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.012328253223915593,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -5.643624438655145,
+    0.0
+   ]
+  },
+  "A>B|hrv_hgb|T5_oracle_labels": {
+   "sens": [
+    0.9566236811254396,
+    0.0
+   ],
+   "spec": [
+    0.748013981569749,
+    0.0
+   ],
+   "ppv": [
+    0.507147296457427,
+    0.0
+   ],
+   "flag_rate": [
+    0.40225,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.006623681125439651,
+    0.0
+   ],
+   "pi_hat": [
+    0.225,
+    0.0
+   ],
+   "threshold": [
+    -5.703131049461283,
+    0.0
+   ]
+  },
+  "A>B|hrv_lr|T0_source_threshold": {
+   "sens": [
+    0.9097303634232122,
+    0.0
+   ],
+   "spec": [
+    0.834445503654274,
+    0.0
+   ],
+   "ppv": [
+    0.5983037779491134,
+    0.0
+   ],
+   "flag_rate": [
+    0.32425,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.040269636576787726,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.5739705562591553,
+    0.0
+   ]
+  },
+  "A>B|hrv_lr|T2_frm_bbse": {
+   "sens": [
+    0.9097303634232122,
+    0.0
+   ],
+   "spec": [
+    0.834445503654274,
+    0.0
+   ],
+   "ppv": [
+    0.5983037779491134,
+    0.0
+   ],
+   "flag_rate": [
+    0.32425,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.040269636576787726,
+    0.0
+   ],
+   "pi_hat": [
+    0.23400257272907188,
+    0.0
+   ],
+   "threshold": [
+    -3.574868679046631,
+    0.0
+   ]
+  },
+  "A>B|hrv_lr|T2_frm_em": {
+   "sens": [
+    0.917936694021102,
+    0.0
+   ],
+   "spec": [
+    0.8207816968541468,
+    0.0
+   ],
+   "ppv": [
+    0.5812917594654788,
+    0.0
+   ],
+   "flag_rate": [
+    0.33675,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03206330597889795,
+    0.0
+   ],
+   "pi_hat": [
+    0.24996586175558438,
+    0.0
+   ],
+   "threshold": [
+    -3.809091329574585,
+    0.0
+   ]
+  },
+  "A>B|hrv_lr|T2_frm_hdy": {
+   "sens": [
+    0.9050410316529894,
+    0.0
+   ],
+   "spec": [
+    0.8452494439148396,
+    0.0
+   ],
+   "ppv": [
+    0.6131850675138999,
+    0.0
+   ],
+   "flag_rate": [
+    0.31475,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.04495896834701052,
+    0.0
+   ],
+   "pi_hat": [
+    0.22010000000000002,
+    0.0
+   ],
+   "threshold": [
+    -3.403317928314209,
+    0.0
+   ]
+  },
+  "A>B|hrv_lr|T2_frm_oracle": {
+   "sens": [
+    0.9073856975381008,
+    0.0
+   ],
+   "spec": [
+    0.8423895773752781,
+    0.0
+   ],
+   "ppv": [
+    0.6094488188976378,
+    0.0
+   ],
+   "flag_rate": [
+    0.3175,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.04261430246189912,
+    0.0
+   ],
+   "pi_hat": [
+    0.225,
+    0.0
+   ],
+   "threshold": [
+    -3.4432125091552734,
+    0.0
+   ]
+  },
+  "A>B|hrv_lr|T4_k10": {
+   "sens": [
+    0.7283528722157092,
+    0.0
+   ],
+   "spec": [
+    0.848053701938354,
+    0.0
+   ],
+   "ppv": [
+    0.7231668878998141,
+    0.0
+   ],
+   "flag_rate": [
+    0.27486499999999997,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.22700351699882762,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.338690996170044,
+    0.0
+   ]
+  },
+  "A>B|hrv_lr|T4_k100": {
+   "sens": [
+    0.9350117233294256,
+    0.0
+   ],
+   "spec": [
+    0.5839974578964093,
+    0.0
+   ],
+   "ppv": [
+    0.4544352004764188,
+    0.0
+   ],
+   "flag_rate": [
+    0.52668125,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03147655334114888,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -5.2740478515625,
+    0.0
+   ]
+  },
+  "A>B|hrv_lr|T4_k1000": {
+   "sens": [
+    0.953622508792497,
+    0.0
+   ],
+   "spec": [
+    0.5302144899904672,
+    0.0
+   ],
+   "ppv": [
+    0.36633372761801647,
+    0.0
+   ],
+   "flag_rate": [
+    0.57296375,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.007651230949589696,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -6.306722640991211,
+    0.0
+   ]
+  },
+  "A>B|hrv_lr|T4_k25": {
+   "sens": [
+    0.8466764361078546,
+    0.0
+   ],
+   "spec": [
+    0.6949237368922784,
+    0.0
+   ],
+   "ppv": [
+    0.5846272206548788,
+    0.0
+   ],
+   "flag_rate": [
+    0.42057249999999996,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.11675791324736222,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.2020812034606934,
+    0.0
+   ]
+  },
+  "A>B|hrv_lr|T4_k250": {
+   "sens": [
+    0.9438276670574443,
+    0.0
+   ],
+   "spec": [
+    0.5720591039084844,
+    0.0
+   ],
+   "ppv": [
+    0.42226498902700255,
+    0.0
+   ],
+   "flag_rate": [
+    0.53795375,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.01950703399765533,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -5.603535175323486,
+    0.0
+   ]
+  },
+  "A>B|hrv_lr|T4_k50": {
+   "sens": [
+    0.9164654161781945,
+    0.0
+   ],
+   "spec": [
+    0.5528519224658405,
+    0.0
+   ],
+   "ppv": [
+    0.4773082148389487,
+    0.0
+   ],
+   "flag_rate": [
+    0.54723,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.05875263774912074,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -5.354466915130615,
+    0.0
+   ]
+  },
+  "A>B|hrv_lr|T4_k500": {
+   "sens": [
+    0.9496541617819461,
+    0.0
+   ],
+   "spec": [
+    0.5462154432793136,
+    0.0
+   ],
+   "ppv": [
+    0.39177115023391534,
+    0.0
+   ],
+   "flag_rate": [
+    0.5595287499999999,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.013281946072684642,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -6.252108573913574,
+    0.0
+   ]
+  },
+  "A>B|hrv_lr|T5_oracle_labels": {
+   "sens": [
+    0.9542790152403282,
+    0.0
+   ],
+   "spec": [
+    0.5182713695583095,
+    0.0
+   ],
+   "ppv": [
+    0.34935622317596565,
+    0.0
+   ],
+   "flag_rate": [
+    0.5825,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.004279015240328254,
+    0.0
+   ],
+   "pi_hat": [
+    0.225,
+    0.0
+   ],
+   "threshold": [
+    -6.260476112365723,
+    0.0
+   ]
+  },
+  "A>B|inception|T0_source_threshold": {
+   "sens": [
+    0.943728018757327,
+    0.0
+   ],
+   "spec": [
+    0.6342548458849698,
+    0.0
+   ],
+   "ppv": [
+    0.41155419222903883,
+    0.0
+   ],
+   "flag_rate": [
+    0.489,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.006271981242672919,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.6357061862945557,
+    0.0
+   ]
+  },
+  "A>B|inception|T1_adabn": {
+   "sens": [
+    0.9214536928487691,
+    0.0
+   ],
+   "spec": [
+    0.6545916746107404,
+    0.0
+   ],
+   "ppv": [
+    0.4196476241324079,
+    0.0
+   ],
+   "flag_rate": [
+    0.46825,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.028546307151230854,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.6357061862945557,
+    0.0
+   ]
+  },
+  "A>B|inception|T2_frm_bbse": {
+   "sens": [
+    0.943728018757327,
+    0.0
+   ],
+   "spec": [
+    0.6339370829361296,
+    0.0
+   ],
+   "ppv": [
+    0.4113438937148697,
+    0.0
+   ],
+   "flag_rate": [
+    0.48925,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.006271981242672919,
+    0.0
+   ],
+   "pi_hat": [
+    0.26644053367217285,
+    0.0
+   ],
+   "threshold": [
+    -3.6374094486236572,
+    0.0
+   ]
+  },
+  "A>B|inception|T2_frm_em": {
+   "sens": [
+    0.9167643610785463,
+    0.0
+   ],
+   "spec": [
+    0.6816015252621545,
+    0.0
+   ],
+   "ppv": [
+    0.4383408071748879,
+    0.0
+   ],
+   "flag_rate": [
+    0.446,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03323563892145365,
+    0.0
+   ],
+   "pi_hat": [
+    0.18697360017176531,
+    0.0
+   ],
+   "threshold": [
+    -3.341653347015381,
+    0.0
+   ]
+  },
+  "A>B|inception|T2_frm_hdy": {
+   "sens": [
+    0.9296600234466589,
+    0.0
+   ],
+   "spec": [
+    0.6530028598665396,
+    0.0
+   ],
+   "ppv": [
+    0.4206896551724138,
+    0.0
+   ],
+   "flag_rate": [
+    0.47125,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.020339976553341077,
+    0.0
+   ],
+   "pi_hat": [
+    0.2318,
+    0.0
+   ],
+   "threshold": [
+    -3.503249406814575,
+    0.0
+   ]
+  },
+  "A>B|inception|T2_frm_oracle": {
+   "sens": [
+    0.9273153575615475,
+    0.0
+   ],
+   "spec": [
+    0.6555449634572609,
+    0.0
+   ],
+   "ppv": [
+    0.42186666666666667,
+    0.0
+   ],
+   "flag_rate": [
+    0.46875,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.022684642438452474,
+    0.0
+   ],
+   "pi_hat": [
+    0.225,
+    0.0
+   ],
+   "threshold": [
+    -3.4844205379486084,
+    0.0
+   ]
+  },
+  "A>B|inception|T3_adabn_frm_bbse": {
+   "sens": [
+    0.9214536928487691,
+    0.0
+   ],
+   "spec": [
+    0.6545916746107404,
+    0.0
+   ],
+   "ppv": [
+    0.4196476241324079,
+    0.0
+   ],
+   "flag_rate": [
+    0.46825,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.028546307151230854,
+    0.0
+   ],
+   "pi_hat": [
+    0.21546302414231266,
+    0.0
+   ],
+   "threshold": [
+    -3.634709596633911,
+    0.0
+   ]
+  },
+  "A>B|inception|T3_adabn_frm_em": {
+   "sens": [
+    0.9003516998827668,
+    0.0
+   ],
+   "spec": [
+    0.6990784874483635,
+    0.0
+   ],
+   "ppv": [
+    0.4478134110787172,
+    0.0
+   ],
+   "flag_rate": [
+    0.42875,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0496483001172332,
+    0.0
+   ],
+   "pi_hat": [
+    0.14800656677373783,
+    0.0
+   ],
+   "threshold": [
+    -3.3525960445404053,
+    0.0
+   ]
+  },
+  "A>B|inception|T3_adabn_frm_hdy": {
+   "sens": [
+    0.9167643610785463,
+    0.0
+   ],
+   "spec": [
+    0.6701620591039085,
+    0.0
+   ],
+   "ppv": [
+    0.42967032967032964,
+    0.0
+   ],
+   "flag_rate": [
+    0.455,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03323563892145365,
+    0.0
+   ],
+   "pi_hat": [
+    0.1993,
+    0.0
+   ],
+   "threshold": [
+    -3.5631837844848633,
+    0.0
+   ]
+  },
+  "A>B|inception|T4_k10": {
+   "sens": [
+    0.7089624853458383,
+    0.0
+   ],
+   "spec": [
+    0.7603034636161423,
+    0.0
+   ],
+   "ppv": [
+    0.48258068524084746,
+    0.0
+   ],
+   "flag_rate": [
+    0.33976749999999994,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.2476664712778429,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.5665676593780518,
+    0.0
+   ]
+  },
+  "A>B|inception|T4_k100": {
+   "sens": [
+    0.9373153575615474,
+    0.0
+   ],
+   "spec": [
+    0.6129710835716555,
+    0.0
+   ],
+   "ppv": [
+    0.4038967619092438,
+    0.0
+   ],
+   "flag_rate": [
+    0.5043775,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03199003516998827,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.6681573390960693,
+    0.0
+   ]
+  },
+  "A>B|inception|T4_k1000": {
+   "sens": [
+    0.9572567409144196,
+    0.0
+   ],
+   "spec": [
+    0.5944645694312043,
+    0.0
+   ],
+   "ppv": [
+    0.3906947353059085,
+    0.0
+   ],
+   "flag_rate": [
+    0.52319,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.009232708089097333,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.849956750869751,
+    0.0
+   ]
+  },
+  "A>B|inception|T4_k25": {
+   "sens": [
+    0.8419636576787807,
+    0.0
+   ],
+   "spec": [
+    0.6932936129647282,
+    0.0
+   ],
+   "ppv": [
+    0.4487109699459605,
+    0.0
+   ],
+   "flag_rate": [
+    0.42085,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.12091441969519341,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.134650230407715,
+    0.0
+   ]
+  },
+  "A>B|inception|T4_k250": {
+   "sens": [
+    0.9560140679953105,
+    0.0
+   ],
+   "spec": [
+    0.589415316174134,
+    0.0
+   ],
+   "ppv": [
+    0.38924967374116837,
+    0.0
+   ],
+   "flag_rate": [
+    0.5268975,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.015885111371629564,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.8359286785125732,
+    0.0
+   ]
+  },
+  "A>B|inception|T4_k50": {
+   "sens": [
+    0.9165416178194608,
+    0.0
+   ],
+   "spec": [
+    0.6221353670162059,
+    0.0
+   ],
+   "ppv": [
+    0.41114677721828113,
+    0.0
+   ],
+   "flag_rate": [
+    0.4927375,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.05336166471277843,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.676074981689453,
+    0.0
+   ]
+  },
+  "A>B|inception|T4_k500": {
+   "sens": [
+    0.9546717467760842,
+    0.0
+   ],
+   "spec": [
+    0.5982586590403558,
+    0.0
+   ],
+   "ppv": [
+    0.39295694741172554,
+    0.0
+   ],
+   "flag_rate": [
+    0.51965375,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0115216881594373,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.8049330711364746,
+    0.0
+   ]
+  },
+  "A>B|inception|T5_oracle_labels": {
+   "sens": [
+    0.9577960140679953,
+    0.0
+   ],
+   "spec": [
+    0.5938989513822688,
+    0.0
+   ],
+   "ppv": [
+    0.3899761336515513,
+    0.0
+   ],
+   "flag_rate": [
+    0.52375,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.007796014067995349,
+    0.0
+   ],
+   "pi_hat": [
+    0.225,
+    0.0
+   ],
+   "threshold": [
+    -3.866947889328003,
+    0.0
+   ]
+  },
+  "A>B|resnet1d|T0_source_threshold": {
+   "sens": [
+    0.9472450175849941,
+    0.0
+   ],
+   "spec": [
+    0.7718462027327614,
+    0.0
+   ],
+   "ppv": [
+    0.5294888597640891,
+    0.0
+   ],
+   "flag_rate": [
+    0.3815,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0027549824150058244,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.6064412593841553,
+    0.0
+   ]
+  },
+  "A>B|resnet1d|T1_adabn": {
+   "sens": [
+    0.7889800703399765,
+    0.0
+   ],
+   "spec": [
+    0.8916428344455036,
+    0.0
+   ],
+   "ppv": [
+    0.6637080867850098,
+    0.0
+   ],
+   "flag_rate": [
+    0.2535,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.16101992966002343,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.6064412593841553,
+    0.0
+   ]
+  },
+  "A>B|resnet1d|T2_frm_bbse": {
+   "sens": [
+    0.9472450175849941,
+    0.0
+   ],
+   "spec": [
+    0.7718462027327614,
+    0.0
+   ],
+   "ppv": [
+    0.5294888597640891,
+    0.0
+   ],
+   "flag_rate": [
+    0.3815,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0027549824150058244,
+    0.0
+   ],
+   "pi_hat": [
+    0.3201329253131874,
+    0.0
+   ],
+   "threshold": [
+    -2.6059741973876953,
+    0.0
+   ]
+  },
+  "A>B|resnet1d|T2_frm_em": {
+   "sens": [
+    0.9425556858147714,
+    0.0
+   ],
+   "spec": [
+    0.778836987607245,
+    0.0
+   ],
+   "ppv": [
+    0.536,
+    0.0
+   ],
+   "flag_rate": [
+    0.375,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.007444314185228507,
+    0.0
+   ],
+   "pi_hat": [
+    0.31193734236764337,
+    0.0
+   ],
+   "threshold": [
+    -2.550448417663574,
+    0.0
+   ]
+  },
+  "A>B|resnet1d|T2_frm_hdy": {
+   "sens": [
+    0.9355216881594373,
+    0.0
+   ],
+   "spec": [
+    0.7934540832538926,
+    0.0
+   ],
+   "ppv": [
+    0.5511049723756906,
+    0.0
+   ],
+   "flag_rate": [
+    0.362,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.014478311840562696,
+    0.0
+   ],
+   "pi_hat": [
+    0.29849999999999993,
+    0.0
+   ],
+   "threshold": [
+    -2.451220989227295,
+    0.0
+   ]
+  },
+  "A>B|resnet1d|T2_frm_oracle": {
+   "sens": [
+    0.88042203985932,
+    0.0
+   ],
+   "spec": [
+    0.8563711471242453,
+    0.0
+   ],
+   "ppv": [
+    0.6242726517040732,
+    0.0
+   ],
+   "flag_rate": [
+    0.30075,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.06957796014067996,
+    0.0
+   ],
+   "pi_hat": [
+    0.225,
+    0.0
+   ],
+   "threshold": [
+    -1.7907719612121582,
+    0.0
+   ]
+  },
+  "A>B|resnet1d|T3_adabn_frm_bbse": {
+   "sens": [
+    0.7913247362250879,
+    0.0
+   ],
+   "spec": [
+    0.8916428344455036,
+    0.0
+   ],
+   "ppv": [
+    0.6643700787401575,
+    0.0
+   ],
+   "flag_rate": [
+    0.254,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.15867526377491203,
+    0.0
+   ],
+   "pi_hat": [
+    0.16274179975136271,
+    0.0
+   ],
+   "threshold": [
+    -2.609787940979004,
+    0.0
+   ]
+  },
+  "A>B|resnet1d|T3_adabn_frm_em": {
+   "sens": [
+    0.7221570926143025,
+    0.0
+   ],
+   "spec": [
+    0.9053066412456308,
+    0.0
+   ],
+   "ppv": [
+    0.6739606126914661,
+    0.0
+   ],
+   "flag_rate": [
+    0.2285,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.22784290738569746,
+    0.0
+   ],
+   "pi_hat": [
+    0.1244396437237738,
+    0.0
+   ],
+   "threshold": [
+    -2.225407123565674,
+    0.0
+   ]
+  },
+  "A>B|resnet1d|T3_adabn_frm_hdy": {
+   "sens": [
+    0.7561547479484173,
+    0.0
+   ],
+   "spec": [
+    0.8983158563711471,
+    0.0
+   ],
+   "ppv": [
+    0.6683937823834197,
+    0.0
+   ],
+   "flag_rate": [
+    0.24125,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.19384525205158265,
+    0.0
+   ],
+   "pi_hat": [
+    0.1433,
+    0.0
+   ],
+   "threshold": [
+    -2.4137747287750244,
+    0.0
+   ]
+  },
+  "A>B|resnet1d|T4_k10": {
+   "sens": [
+    0.7007737397420868,
+    0.0
+   ],
+   "spec": [
+    0.8754559898315856,
+    0.0
+   ],
+   "ppv": [
+    0.6556533057297478,
+    0.0
+   ],
+   "flag_rate": [
+    0.247425,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.2544032825322391,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.1812852621078491,
+    0.0
+   ]
+  },
+  "A>B|resnet1d|T4_k100": {
+   "sens": [
+    0.9281008206330597,
+    0.0
+   ],
+   "spec": [
+    0.7745630759453448,
+    0.0
+   ],
+   "ppv": [
+    0.5444486321240379,
+    0.0
+   ],
+   "flag_rate": [
+    0.37528000000000006,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.039746776084407964,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.4398574829101562,
+    0.0
+   ]
+  },
+  "A>B|resnet1d|T4_k1000": {
+   "sens": [
+    0.9492731535756154,
+    0.0
+   ],
+   "spec": [
+    0.7654718779790276,
+    0.0
+   ],
+   "ppv": [
+    0.5247308841541708,
+    0.0
+   ],
+   "flag_rate": [
+    0.3869475,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.011383939038687002,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.6798338890075684,
+    0.0
+   ]
+  },
+  "A>B|resnet1d|T4_k25": {
+   "sens": [
+    0.8357561547479484,
+    0.0
+   ],
+   "spec": [
+    0.8275770575150938,
+    0.0
+   ],
+   "ppv": [
+    0.6064018038564272,
+    0.0
+   ],
+   "flag_rate": [
+    0.31387875,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.12587631887456036,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.77658212184906,
+    0.0
+   ]
+  },
+  "A>B|resnet1d|T4_k250": {
+   "sens": [
+    0.9445193434935522,
+    0.0
+   ],
+   "spec": [
+    0.7662996504607562,
+    0.0
+   ],
+   "ppv": [
+    0.5292733805014805,
+    0.0
+   ],
+   "flag_rate": [
+    0.38528249999999997,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.024373974208675275,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.6448962688446045,
+    0.0
+   ]
+  },
+  "A>B|resnet1d|T4_k50": {
+   "sens": [
+    0.9074032825322391,
+    0.0
+   ],
+   "spec": [
+    0.7790038131553861,
+    0.0
+   ],
+   "ppv": [
+    0.5555867189795852,
+    0.0
+   ],
+   "flag_rate": [
+    0.36737250000000005,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.06192907385697537,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.3092994689941406,
+    0.0
+   ]
+  },
+  "A>B|resnet1d|T4_k500": {
+   "sens": [
+    0.9494196951934347,
+    0.0
+   ],
+   "spec": [
+    0.7631712742294249,
+    0.0
+   ],
+   "ppv": [
+    0.523894716358953,
+    0.0
+   ],
+   "flag_rate": [
+    0.38878875,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.01631652989449005,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.6903533935546875,
+    0.0
+   ]
+  },
+  "A>B|resnet1d|T5_oracle_labels": {
+   "sens": [
+    0.9519343493552169,
+    0.0
+   ],
+   "spec": [
+    0.7623133142675564,
+    0.0
+   ],
+   "ppv": [
+    0.5205128205128206,
+    0.0
+   ],
+   "flag_rate": [
+    0.39,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0019343493552169688,
+    0.0
+   ],
+   "pi_hat": [
+    0.225,
+    0.0
+   ],
+   "threshold": [
+    -2.6798338890075684,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_af|T0_source_threshold": {
+   "sens": [
+    0.9606741573033708,
+    0.0
+   ],
+   "spec": [
+    0.7551020408163265,
+    0.0
+   ],
+   "ppv": [
+    0.15447154471544716,
+    0.0
+   ],
+   "flag_rate": [
+    0.27675,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.010674157303370846,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.520082473754883,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_af|T1_adabn": {
+   "sens": [
+    0.9382022471910112,
+    0.0
+   ],
+   "spec": [
+    0.8066457352171638,
+    0.0
+   ],
+   "ppv": [
+    0.18432671081677704,
+    0.0
+   ],
+   "flag_rate": [
+    0.2265,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.01179775280898876,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.520082473754883,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_af|T2_frm_bbse": {
+   "sens": [
+    0.9606741573033708,
+    0.0
+   ],
+   "spec": [
+    0.7551020408163265,
+    0.0
+   ],
+   "ppv": [
+    0.15447154471544716,
+    0.0
+   ],
+   "flag_rate": [
+    0.27675,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.010674157303370846,
+    0.0
+   ],
+   "pi_hat": [
+    0.1899696092265279,
+    0.0
+   ],
+   "threshold": [
+    -2.520265817642212,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_af|T2_frm_em": {
+   "sens": [
+    0.9606741573033708,
+    0.0
+   ],
+   "spec": [
+    0.7632129774986918,
+    0.0
+   ],
+   "ppv": [
+    0.15892193308550187,
+    0.0
+   ],
+   "flag_rate": [
+    0.269,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.010674157303370846,
+    0.0
+   ],
+   "pi_hat": [
+    0.17805937911670724,
+    0.0
+   ],
+   "threshold": [
+    -2.4075889587402344,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_af|T2_frm_hdy": {
+   "sens": [
+    0.9550561797752809,
+    0.0
+   ],
+   "spec": [
+    0.7864992150706437,
+    0.0
+   ],
+   "ppv": [
+    0.1724137931034483,
+    0.0
+   ],
+   "flag_rate": [
+    0.2465,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0050561797752809445,
+    0.0
+   ],
+   "pi_hat": [
+    0.1547,
+    0.0
+   ],
+   "threshold": [
+    -2.1691596508026123,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_af|T2_frm_oracle": {
+   "sens": [
+    0.8707865168539326,
+    0.0
+   ],
+   "spec": [
+    0.8812140240711669,
+    0.0
+   ],
+   "ppv": [
+    0.2545155993431856,
+    0.0
+   ],
+   "flag_rate": [
+    0.15225,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.07921348314606735,
+    0.0
+   ],
+   "pi_hat": [
+    0.048,
+    0.0
+   ],
+   "threshold": [
+    -1.0147687196731567,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_af|T3_adabn_frm_bbse": {
+   "sens": [
+    0.9382022471910112,
+    0.0
+   ],
+   "spec": [
+    0.8058608058608059,
+    0.0
+   ],
+   "ppv": [
+    0.18371837183718373,
+    0.0
+   ],
+   "flag_rate": [
+    0.22725,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.01179775280898876,
+    0.0
+   ],
+   "pi_hat": [
+    0.1319086971770674,
+    0.0
+   ],
+   "threshold": [
+    -2.5250017642974854,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_af|T3_adabn_frm_em": {
+   "sens": [
+    0.9382022471910112,
+    0.0
+   ],
+   "spec": [
+    0.8079539508110937,
+    0.0
+   ],
+   "ppv": [
+    0.1853496115427303,
+    0.0
+   ],
+   "flag_rate": [
+    0.22525,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.01179775280898876,
+    0.0
+   ],
+   "pi_hat": [
+    0.12990943145046147,
+    0.0
+   ],
+   "threshold": [
+    -2.499810218811035,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_af|T3_adabn_frm_hdy": {
+   "sens": [
+    0.9325842696629213,
+    0.0
+   ],
+   "spec": [
+    0.8212977498691785,
+    0.0
+   ],
+   "ppv": [
+    0.1955241460541814,
+    0.0
+   ],
+   "flag_rate": [
+    0.21225,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.01741573033707866,
+    0.0
+   ],
+   "pi_hat": [
+    0.11739999999999999,
+    0.0
+   ],
+   "threshold": [
+    -2.34881591796875,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_af|T4_k10": {
+   "sens": [
+    0.8095505617977529,
+    0.0
+   ],
+   "spec": [
+    0.8156357927786498,
+    0.0
+   ],
+   "ppv": [
+    0.21363931742984105,
+    0.0
+   ],
+   "flag_rate": [
+    0.21218499999999998,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.15543820224719104,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.520082473754883,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_af|T4_k100": {
+   "sens": [
+    0.8554213483146067,
+    0.0
+   ],
+   "spec": [
+    0.8362114076399791,
+    0.0
+   ],
+   "ppv": [
+    0.2291644155770527,
+    0.0
+   ],
+   "flag_rate": [
+    0.19456625000000002,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.10605056179775278,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.4238238334655762,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_af|T4_k1000": {
+   "sens": [
+    0.9565168539325842,
+    0.0
+   ],
+   "spec": [
+    0.7678754578754579,
+    0.0
+   ],
+   "ppv": [
+    0.1646980035179556,
+    0.0
+   ],
+   "flag_rate": [
+    0.26436,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.015410112359550587,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.4936606884002686,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_af|T4_k25": {
+   "sens": [
+    0.7177247191011236,
+    0.0
+   ],
+   "spec": [
+    0.8628283621140764,
+    0.0
+   ],
+   "ppv": [
+    0.26161439459779723,
+    0.0
+   ],
+   "flag_rate": [
+    0.16300624999999996,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.24266853932584267,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.8567729592323303,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_af|T4_k250": {
+   "sens": [
+    0.9358988764044943,
+    0.0
+   ],
+   "spec": [
+    0.7789063317634747,
+    0.0
+   ],
+   "ppv": [
+    0.18045424974631352,
+    0.0
+   ],
+   "flag_rate": [
+    0.25290250000000003,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.036775280898876404,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.2606041431427,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_af|T4_k50": {
+   "sens": [
+    0.7402247191011235,
+    0.0
+   ],
+   "spec": [
+    0.8741640502354788,
+    0.0
+   ],
+   "ppv": [
+    0.2695011762743785,
+    0.0
+   ],
+   "flag_rate": [
+    0.15317624999999999,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.21757865168539325,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.6783842444419861,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_af|T4_k500": {
+   "sens": [
+    0.9434550561797752,
+    0.0
+   ],
+   "spec": [
+    0.7790306122448979,
+    0.0
+   ],
+   "ppv": [
+    0.175905318575757,
+    0.0
+   ],
+   "flag_rate": [
+    0.25311999999999996,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.02664606741573034,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.2211215496063232,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_af|T5_oracle_labels": {
+   "sens": [
+    0.9606741573033708,
+    0.0
+   ],
+   "spec": [
+    0.7569335426478284,
+    0.0
+   ],
+   "ppv": [
+    0.15545454545454546,
+    0.0
+   ],
+   "flag_rate": [
+    0.275,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.010674157303370846,
+    0.0
+   ],
+   "pi_hat": [
+    0.048,
+    0.0
+   ],
+   "threshold": [
+    -2.4936606884002686,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac25|T0_source_threshold": {
+   "sens": [
+    0.9343493552168816,
+    0.0
+   ],
+   "spec": [
+    0.47950428979980936,
+    0.0
+   ],
+   "ppv": [
+    0.3273100616016427,
+    0.0
+   ],
+   "flag_rate": [
+    0.60875,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.015650644783118395,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.756860077381134,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac25|T1_adabn": {
+   "sens": [
+    0.23681125439624853,
+    0.0
+   ],
+   "spec": [
+    0.9059421671433111,
+    0.0
+   ],
+   "ppv": [
+    0.40562248995983935,
+    0.0
+   ],
+   "flag_rate": [
+    0.1245,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.7131887456037515,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.756860077381134,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac25|T2_frm_bbse": {
+   "sens": [
+    0.9343493552168816,
+    0.0
+   ],
+   "spec": [
+    0.47950428979980936,
+    0.0
+   ],
+   "ppv": [
+    0.3273100616016427,
+    0.0
+   ],
+   "flag_rate": [
+    0.60875,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.015650644783118395,
+    0.0
+   ],
+   "pi_hat": [
+    0.09784757894736826,
+    0.0
+   ],
+   "threshold": [
+    -0.7567923665046692,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac25|T2_frm_em": {
+   "sens": [
+    0.9601406799531067,
+    0.0
+   ],
+   "spec": [
+    0.4086431522084525,
+    0.0
+   ],
+   "ppv": [
+    0.3055970149253731,
+    0.0
+   ],
+   "flag_rate": [
+    0.67,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.010140679953106746,
+    0.0
+   ],
+   "pi_hat": [
+    0.27990289370371324,
+    0.0
+   ],
+   "threshold": [
+    -0.8046143054962158,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac25|T2_frm_hdy": {
+   "sens": [
+    0.9601406799531067,
+    0.0
+   ],
+   "spec": [
+    0.4022878932316492,
+    0.0
+   ],
+   "ppv": [
+    0.30333333333333334,
+    0.0
+   ],
+   "flag_rate": [
+    0.675,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.010140679953106746,
+    0.0
+   ],
+   "pi_hat": [
+    0.289,
+    0.0
+   ],
+   "threshold": [
+    -0.8082117438316345,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac25|T2_frm_oracle": {
+   "sens": [
+    0.9531066822977726,
+    0.0
+   ],
+   "spec": [
+    0.4283444550365427,
+    0.0
+   ],
+   "ppv": [
+    0.3112557427258805,
+    0.0
+   ],
+   "flag_rate": [
+    0.653,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.003106682297772667,
+    0.0
+   ],
+   "pi_hat": [
+    0.225,
+    0.0
+   ],
+   "threshold": [
+    -0.7903353571891785,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac25|T3_adabn_frm_bbse": {
+   "sens": [
+    0.9273153575615475,
+    0.0
+   ],
+   "spec": [
+    0.5316174134095965,
+    0.0
+   ],
+   "ppv": [
+    0.34922737306843266,
+    0.0
+   ],
+   "flag_rate": [
+    0.56625,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.022684642438452474,
+    0.0
+   ],
+   "pi_hat": [
+    0.0,
+    0.0
+   ],
+   "threshold": [
+    -3.0775153636932373,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac25|T3_adabn_frm_em": {
+   "sens": [
+    0.9284876905041032,
+    0.0
+   ],
+   "spec": [
+    0.5300285986653956,
+    0.0
+   ],
+   "ppv": [
+    0.3487450462351387,
+    0.0
+   ],
+   "flag_rate": [
+    0.56775,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.021512309495896775,
+    0.0
+   ],
+   "pi_hat": [
+    0.004166999810434266,
+    0.0
+   ],
+   "threshold": [
+    -3.0839781761169434,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac25|T3_adabn_frm_hdy": {
+   "sens": [
+    0.9284876905041032,
+    0.0
+   ],
+   "spec": [
+    0.5300285986653956,
+    0.0
+   ],
+   "ppv": [
+    0.3487450462351387,
+    0.0
+   ],
+   "flag_rate": [
+    0.56775,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.021512309495896775,
+    0.0
+   ],
+   "pi_hat": [
+    0.0016,
+    0.0
+   ],
+   "threshold": [
+    -3.082479238510132,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac25|T4_k10": {
+   "sens": [
+    0.6932415005861665,
+    0.0
+   ],
+   "spec": [
+    0.6442389577375277,
+    0.0
+   ],
+   "ppv": [
+    0.3629120065408548,
+    0.0
+   ],
+   "flag_rate": [
+    0.42772875,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.26321336459554506,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.5848722457885742,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac25|T4_k100": {
+   "sens": [
+    0.9279660023446659,
+    0.0
+   ],
+   "spec": [
+    0.4589339053066412,
+    0.0
+   ],
+   "ppv": [
+    0.32273202599914413,
+    0.0
+   ],
+   "flag_rate": [
+    0.6235725,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03638804220398592,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.7674121260643005,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac25|T4_k1000": {
+   "sens": [
+    0.9519577960140679,
+    0.0
+   ],
+   "spec": [
+    0.43248331744518587,
+    0.0
+   ],
+   "ppv": [
+    0.31298691091428876,
+    0.0
+   ],
+   "flag_rate": [
+    0.6494987499999999,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.008962485345838229,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.7848972678184509,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac25|T4_k25": {
+   "sens": [
+    0.8281770222743259,
+    0.0
+   ],
+   "spec": [
+    0.5499062599300921,
+    0.0
+   ],
+   "ppv": [
+    0.3466902326721565,
+    0.0
+   ],
+   "flag_rate": [
+    0.5307200000000001,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.13378663540445485,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.672896146774292,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac25|T4_k250": {
+   "sens": [
+    0.9460023446658851,
+    0.0
+   ],
+   "spec": [
+    0.43299968223705115,
+    0.0
+   ],
+   "ppv": [
+    0.3137952812544628,
+    0.0
+   ],
+   "flag_rate": [
+    0.6478225000000001,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.01973563892145369,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.7795486450195312,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac25|T4_k50": {
+   "sens": [
+    0.9186635404454865,
+    0.0
+   ],
+   "spec": [
+    0.4577836034318398,
+    0.0
+   ],
+   "ppv": [
+    0.32277888264819865,
+    0.0
+   ],
+   "flag_rate": [
+    0.62249375,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.05017936694021101,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.7657971382141113,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac25|T4_k500": {
+   "sens": [
+    0.9501465416178193,
+    0.0
+   ],
+   "spec": [
+    0.4322243406418812,
+    0.0
+   ],
+   "ppv": [
+    0.31302270907497315,
+    0.0
+   ],
+   "flag_rate": [
+    0.6493162499999999,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.012799531066822982,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.7830411195755005,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac25|T5_oracle_labels": {
+   "sens": [
+    0.9507620164126612,
+    0.0
+   ],
+   "spec": [
+    0.4378773435017477,
+    0.0
+   ],
+   "ppv": [
+    0.3143410852713178,
+    0.0
+   ],
+   "flag_rate": [
+    0.645,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0007620164126612705,
+    0.0
+   ],
+   "pi_hat": [
+    0.225,
+    0.0
+   ],
+   "threshold": [
+    -0.7848972678184509,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac50|T0_source_threshold": {
+   "sens": [
+    0.9191090269636577,
+    0.0
+   ],
+   "spec": [
+    0.6018430251032729,
+    0.0
+   ],
+   "ppv": [
+    0.3848797250859107,
+    0.0
+   ],
+   "flag_rate": [
+    0.50925,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03089097303634225,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.885305881500244,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac50|T1_adabn": {
+   "sens": [
+    0.8100820633059789,
+    0.0
+   ],
+   "spec": [
+    0.7216396568160153,
+    0.0
+   ],
+   "ppv": [
+    0.4409700063816209,
+    0.0
+   ],
+   "flag_rate": [
+    0.39175,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.13991793669402108,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.885305881500244,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac50|T2_frm_bbse": {
+   "sens": [
+    0.9191090269636577,
+    0.0
+   ],
+   "spec": [
+    0.6018430251032729,
+    0.0
+   ],
+   "ppv": [
+    0.3848797250859107,
+    0.0
+   ],
+   "flag_rate": [
+    0.50925,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03089097303634225,
+    0.0
+   ],
+   "pi_hat": [
+    0.23941704347826082,
+    0.0
+   ],
+   "threshold": [
+    -2.885166645050049,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac50|T2_frm_em": {
+   "sens": [
+    0.9237983587338804,
+    0.0
+   ],
+   "spec": [
+    0.5878614553543057,
+    0.0
+   ],
+   "ppv": [
+    0.3779376498800959,
+    0.0
+   ],
+   "flag_rate": [
+    0.52125,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.02620164126611957,
+    0.0
+   ],
+   "pi_hat": [
+    0.25928300462647974,
+    0.0
+   ],
+   "threshold": [
+    -2.943963050842285,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac50|T2_frm_hdy": {
+   "sens": [
+    0.9320046893317703,
+    0.0
+   ],
+   "spec": [
+    0.5776930409914204,
+    0.0
+   ],
+   "ppv": [
+    0.3742937853107345,
+    0.0
+   ],
+   "flag_rate": [
+    0.531,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.01799531066822968,
+    0.0
+   ],
+   "pi_hat": [
+    0.2711,
+    0.0
+   ],
+   "threshold": [
+    -2.982635498046875,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac50|T2_frm_oracle": {
+   "sens": [
+    0.9132473622508792,
+    0.0
+   ],
+   "spec": [
+    0.6139180171591992,
+    0.0
+   ],
+   "ppv": [
+    0.39067201604814444,
+    0.0
+   ],
+   "flag_rate": [
+    0.4985,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03675263774912074,
+    0.0
+   ],
+   "pi_hat": [
+    0.225,
+    0.0
+   ],
+   "threshold": [
+    -2.8320024013519287,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac50|T3_adabn_frm_bbse": {
+   "sens": [
+    0.8100820633059789,
+    0.0
+   ],
+   "spec": [
+    0.7216396568160153,
+    0.0
+   ],
+   "ppv": [
+    0.4409700063816209,
+    0.0
+   ],
+   "flag_rate": [
+    0.39175,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.13991793669402108,
+    0.0
+   ],
+   "pi_hat": [
+    0.02625321739130438,
+    0.0
+   ],
+   "threshold": [
+    -2.8854928016662598,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac50|T3_adabn_frm_em": {
+   "sens": [
+    0.8815943728018757,
+    0.0
+   ],
+   "spec": [
+    0.6587225929456625,
+    0.0
+   ],
+   "ppv": [
+    0.411829134720701,
+    0.0
+   ],
+   "flag_rate": [
+    0.4565,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.06840562719812426,
+    0.0
+   ],
+   "pi_hat": [
+    0.15998537372293897,
+    0.0
+   ],
+   "threshold": [
+    -3.4298083782196045,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac50|T3_adabn_frm_hdy": {
+   "sens": [
+    0.8980070339976554,
+    0.0
+   ],
+   "spec": [
+    0.6482364156339371,
+    0.0
+   ],
+   "ppv": [
+    0.40896956753870795,
+    0.0
+   ],
+   "flag_rate": [
+    0.46825,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0519929660023446,
+    0.0
+   ],
+   "pi_hat": [
+    0.1739,
+    0.0
+   ],
+   "threshold": [
+    -3.494331121444702,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac50|T4_k10": {
+   "sens": [
+    0.7042379835873388,
+    0.0
+   ],
+   "spec": [
+    0.7235033365109629,
+    0.0
+   ],
+   "ppv": [
+    0.4520369845980895,
+    0.0
+   ],
+   "flag_rate": [
+    0.36771249999999994,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.25163774912075026,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.1319801807403564,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac50|T4_k100": {
+   "sens": [
+    0.9273505275498242,
+    0.0
+   ],
+   "spec": [
+    0.5582062281537972,
+    0.0
+   ],
+   "ppv": [
+    0.3693259604722367,
+    0.0
+   ],
+   "flag_rate": [
+    0.54533875,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03892203985932003,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.012310743331909,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac50|T4_k1000": {
+   "sens": [
+    0.9534232121922624,
+    0.0
+   ],
+   "spec": [
+    0.5246425166825549,
+    0.0
+   ],
+   "ppv": [
+    0.3527339153324825,
+    0.0
+   ],
+   "flag_rate": [
+    0.577305,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.009717467760844098,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.207049608230591,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac50|T4_k25": {
+   "sens": [
+    0.8279953106682298,
+    0.0
+   ],
+   "spec": [
+    0.6483873530346362,
+    0.0
+   ],
+   "ppv": [
+    0.4090166465946769,
+    0.0
+   ],
+   "flag_rate": [
+    0.45320125,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.13198417350527547,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.5950610637664795,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac50|T4_k250": {
+   "sens": [
+    0.9469402110199296,
+    0.0
+   ],
+   "spec": [
+    0.5333444550365428,
+    0.0
+   ],
+   "ppv": [
+    0.35714375792515296,
+    0.0
+   ],
+   "flag_rate": [
+    0.56907625,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.020184056271981245,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.219318151473999,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac50|T4_k50": {
+   "sens": [
+    0.9145017584994138,
+    0.0
+   ],
+   "spec": [
+    0.5659246901811248,
+    0.0
+   ],
+   "ppv": [
+    0.37327185788242473,
+    0.0
+   ],
+   "flag_rate": [
+    0.53652625,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.05346072684642438,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.051677942276001,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac50|T4_k500": {
+   "sens": [
+    0.951846424384525,
+    0.0
+   ],
+   "spec": [
+    0.5267619955513188,
+    0.0
+   ],
+   "ppv": [
+    0.35383815768518545,
+    0.0
+   ],
+   "flag_rate": [
+    0.57530125,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.013437280187573284,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.2229552268981934,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_frac50|T5_oracle_labels": {
+   "sens": [
+    0.9566236811254396,
+    0.0
+   ],
+   "spec": [
+    0.5163647918652685,
+    0.0
+   ],
+   "ppv": [
+    0.34901625320787,
+    0.0
+   ],
+   "flag_rate": [
+    0.5845,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.006623681125439651,
+    0.0
+   ],
+   "pi_hat": [
+    0.225,
+    0.0
+   ],
+   "threshold": [
+    -3.2265923023223877,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_nonorm|T0_source_threshold": {
+   "sens": [
+    0.9284876905041032,
+    0.0
+   ],
+   "spec": [
+    0.6523673339688593,
+    0.0
+   ],
+   "ppv": [
+    0.41993637327677624,
+    0.0
+   ],
+   "flag_rate": [
+    0.4715,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.021512309495896775,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.7685933113098145,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_nonorm|T1_adabn": {
+   "sens": [
+    0.8007033997655334,
+    0.0
+   ],
+   "spec": [
+    0.7956784238957737,
+    0.0
+   ],
+   "ppv": [
+    0.5150829562594268,
+    0.0
+   ],
+   "flag_rate": [
+    0.3315,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.14929660023446656,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.7685933113098145,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_nonorm|T2_frm_bbse": {
+   "sens": [
+    0.9284876905041032,
+    0.0
+   ],
+   "spec": [
+    0.6523673339688593,
+    0.0
+   ],
+   "ppv": [
+    0.41993637327677624,
+    0.0
+   ],
+   "flag_rate": [
+    0.4715,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.021512309495896775,
+    0.0
+   ],
+   "pi_hat": [
+    0.3046808608585567,
+    0.0
+   ],
+   "threshold": [
+    -2.768500804901123,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_nonorm|T2_frm_em": {
+   "sens": [
+    0.9155920281359906,
+    0.0
+   ],
+   "spec": [
+    0.6746107403876708,
+    0.0
+   ],
+   "ppv": [
+    0.4326869806094183,
+    0.0
+   ],
+   "flag_rate": [
+    0.45125,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.034407971864009346,
+    0.0
+   ],
+   "pi_hat": [
+    0.27563456537900477,
+    0.0
+   ],
+   "threshold": [
+    -2.66975998878479,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_nonorm|T2_frm_hdy": {
+   "sens": [
+    0.9120750293083235,
+    0.0
+   ],
+   "spec": [
+    0.6825548141086749,
+    0.0
+   ],
+   "ppv": [
+    0.43781654473832304,
+    0.0
+   ],
+   "flag_rate": [
+    0.44425,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03792497069167644,
+    0.0
+   ],
+   "pi_hat": [
+    0.2653,
+    0.0
+   ],
+   "threshold": [
+    -2.6222481727600098,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_nonorm|T2_frm_oracle": {
+   "sens": [
+    0.8968347010550997,
+    0.0
+   ],
+   "spec": [
+    0.7092469018112488,
+    0.0
+   ],
+   "ppv": [
+    0.45535714285714285,
+    0.0
+   ],
+   "flag_rate": [
+    0.42,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0531652989449003,
+    0.0
+   ],
+   "pi_hat": [
+    0.225,
+    0.0
+   ],
+   "threshold": [
+    -2.4840457439422607,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_nonorm|T3_adabn_frm_bbse": {
+   "sens": [
+    0.8007033997655334,
+    0.0
+   ],
+   "spec": [
+    0.7953606609469336,
+    0.0
+   ],
+   "ppv": [
+    0.5146948003014318,
+    0.0
+   ],
+   "flag_rate": [
+    0.33175,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.14929660023446656,
+    0.0
+   ],
+   "pi_hat": [
+    0.10253976291863277,
+    0.0
+   ],
+   "threshold": [
+    -2.7699570655822754,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_nonorm|T3_adabn_frm_em": {
+   "sens": [
+    0.8089097303634232,
+    0.0
+   ],
+   "spec": [
+    0.7893231649189705,
+    0.0
+   ],
+   "ppv": [
+    0.5099778270509978,
+    0.0
+   ],
+   "flag_rate": [
+    0.33825,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.14109026963657678,
+    0.0
+   ],
+   "pi_hat": [
+    0.11319346377919484,
+    0.0
+   ],
+   "threshold": [
+    -2.8327791690826416,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_nonorm|T3_adabn_frm_hdy": {
+   "sens": [
+    0.8171160609613131,
+    0.0
+   ],
+   "spec": [
+    0.784556720686368,
+    0.0
+   ],
+   "ppv": [
+    0.5069090909090909,
+    0.0
+   ],
+   "flag_rate": [
+    0.34375,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.1328839390386869,
+    0.0
+   ],
+   "pi_hat": [
+    0.119,
+    0.0
+   ],
+   "threshold": [
+    -2.861560583114624,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_nonorm|T4_k10": {
+   "sens": [
+    0.692831184056272,
+    0.0
+   ],
+   "spec": [
+    0.7954623450905625,
+    0.0
+   ],
+   "ppv": [
+    0.5430524986711532,
+    0.0
+   ],
+   "flag_rate": [
+    0.30866625,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.26135052754982413,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.753145456314087,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_nonorm|T4_k100": {
+   "sens": [
+    0.9375791324736223,
+    0.0
+   ],
+   "spec": [
+    0.5763457260883382,
+    0.0
+   ],
+   "ppv": [
+    0.38989942847170694,
+    0.0
+   ],
+   "flag_rate": [
+    0.5332487499999999,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.04049589683470105,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.0413618087768555,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_nonorm|T4_k1000": {
+   "sens": [
+    0.9624618991793668,
+    0.0
+   ],
+   "spec": [
+    0.554588496981252,
+    0.0
+   ],
+   "ppv": [
+    0.37069662391857816,
+    0.0
+   ],
+   "flag_rate": [
+    0.5556725,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.015308909730363434,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.266152858734131,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_nonorm|T4_k25": {
+   "sens": [
+    0.8328546307151231,
+    0.0
+   ],
+   "spec": [
+    0.6915951700031776,
+    0.0
+   ],
+   "ppv": [
+    0.4680003938642717,
+    0.0
+   ],
+   "flag_rate": [
+    0.4202437500000001,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.1335017584994138,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.2811546325683594,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_nonorm|T4_k250": {
+   "sens": [
+    0.9552989449003516,
+    0.0
+   ],
+   "spec": [
+    0.5582761360025421,
+    0.0
+   ],
+   "ppv": [
+    0.3756403245475323,
+    0.0
+   ],
+   "flag_rate": [
+    0.55124375,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.024276084407971864,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.2448058128356934,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_nonorm|T4_k50": {
+   "sens": [
+    0.9219050410316529,
+    0.0
+   ],
+   "spec": [
+    0.5867381633301557,
+    0.0
+   ],
+   "ppv": [
+    0.3993787949594334,
+    0.0
+   ],
+   "flag_rate": [
+    0.5217299999999999,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.05533763188745604,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.023242235183716,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_nonorm|T4_k500": {
+   "sens": [
+    0.9609554513481828,
+    0.0
+   ],
+   "spec": [
+    0.5526866857324436,
+    0.0
+   ],
+   "ppv": [
+    0.3708058036755352,
+    0.0
+   ],
+   "flag_rate": [
+    0.5568475,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.018253223915592035,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.301668882369995,
+    0.0
+   ]
+  },
+  "A>B|resnet1d_nonorm|T5_oracle_labels": {
+   "sens": [
+    0.9636576787807737,
+    0.0
+   ],
+   "spec": [
+    0.553860819828408,
+    0.0
+   ],
+   "ppv": [
+    0.3692722371967655,
+    0.0
+   ],
+   "flag_rate": [
+    0.5565,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.01365767878077373,
+    0.0
+   ],
+   "pi_hat": [
+    0.225,
+    0.0
+   ],
+   "threshold": [
+    -3.266152858734131,
+    0.0
+   ]
+  },
+  "A>B|tinycnn|T0_source_threshold": {
+   "sens": [
+    0.9718640093786636,
+    0.0
+   ],
+   "spec": [
+    0.43215761042262474,
+    0.0
+   ],
+   "ppv": [
+    0.3168960244648318,
+    0.0
+   ],
+   "flag_rate": [
+    0.654,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.021864009378663618,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.1579275131225586,
+    0.0
+   ]
+  },
+  "A>B|tinycnn|T1_adabn": {
+   "sens": [
+    0.9062133645955451,
+    0.0
+   ],
+   "spec": [
+    0.5722910708611376,
+    0.0
+   ],
+   "ppv": [
+    0.364794714487966,
+    0.0
+   ],
+   "flag_rate": [
+    0.52975,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.04378663540445482,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.1579275131225586,
+    0.0
+   ]
+  },
+  "A>B|tinycnn|T2_frm_bbse": {
+   "sens": [
+    0.9718640093786636,
+    0.0
+   ],
+   "spec": [
+    0.4324753733714649,
+    0.0
+   ],
+   "ppv": [
+    0.3170172084130019,
+    0.0
+   ],
+   "flag_rate": [
+    0.65375,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.021864009378663618,
+    0.0
+   ],
+   "pi_hat": [
+    0.422552617377226,
+    0.0
+   ],
+   "threshold": [
+    -3.1575870513916016,
+    0.0
+   ]
+  },
+  "A>B|tinycnn|T2_frm_em": {
+   "sens": [
+    0.9718640093786636,
+    0.0
+   ],
+   "spec": [
+    0.43469971401334606,
+    0.0
+   ],
+   "ppv": [
+    0.3178680981595092,
+    0.0
+   ],
+   "flag_rate": [
+    0.652,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.021864009378663618,
+    0.0
+   ],
+   "pi_hat": [
+    0.4187301816926474,
+    0.0
+   ],
+   "threshold": [
+    -3.152803897857666,
+    0.0
+   ]
+  },
+  "A>B|tinycnn|T2_frm_hdy": {
+   "sens": [
+    0.9683470105509965,
+    0.0
+   ],
+   "spec": [
+    0.4397839211947887,
+    0.0
+   ],
+   "ppv": [
+    0.31904210119737353,
+    0.0
+   ],
+   "flag_rate": [
+    0.64725,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.018347010550996523,
+    0.0
+   ],
+   "pi_hat": [
+    0.40800000000000003,
+    0.0
+   ],
+   "threshold": [
+    -3.138770818710327,
+    0.0
+   ]
+  },
+  "A>B|tinycnn|T2_frm_oracle": {
+   "sens": [
+    0.9226260257913247,
+    0.0
+   ],
+   "spec": [
+    0.5544963457260883,
+    0.0
+   ],
+   "ppv": [
+    0.3595248972133394,
+    0.0
+   ],
+   "flag_rate": [
+    0.54725,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.027373974208675267,
+    0.0
+   ],
+   "pi_hat": [
+    0.225,
+    0.0
+   ],
+   "threshold": [
+    -2.852071523666382,
+    0.0
+   ]
+  },
+  "A>B|tinycnn|T3_adabn_frm_bbse": {
+   "sens": [
+    0.9062133645955451,
+    0.0
+   ],
+   "spec": [
+    0.5722910708611376,
+    0.0
+   ],
+   "ppv": [
+    0.364794714487966,
+    0.0
+   ],
+   "flag_rate": [
+    0.52975,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.04378663540445482,
+    0.0
+   ],
+   "pi_hat": [
+    0.18923814663480076,
+    0.0
+   ],
+   "threshold": [
+    -3.1569647789001465,
+    0.0
+   ]
+  },
+  "A>B|tinycnn|T3_adabn_frm_em": {
+   "sens": [
+    0.9226260257913247,
+    0.0
+   ],
+   "spec": [
+    0.5475055608516047,
+    0.0
+   ],
+   "ppv": [
+    0.35594753505201265,
+    0.0
+   ],
+   "flag_rate": [
+    0.55275,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.027373974208675267,
+    0.0
+   ],
+   "pi_hat": [
+    0.2363575476784574,
+    0.0
+   ],
+   "threshold": [
+    -3.2557077407836914,
+    0.0
+   ]
+  },
+  "A>B|tinycnn|T3_adabn_frm_hdy": {
+   "sens": [
+    0.94021101992966,
+    0.0
+   ],
+   "spec": [
+    0.5189068954559898,
+    0.0
+   ],
+   "ppv": [
+    0.34628670120898103,
+    0.0
+   ],
+   "flag_rate": [
+    0.579,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.009788980070339903,
+    0.0
+   ],
+   "pi_hat": [
+    0.2771,
+    0.0
+   ],
+   "threshold": [
+    -3.3461880683898926,
+    0.0
+   ]
+  },
+  "A>B|tinycnn|T4_k10": {
+   "sens": [
+    0.7077432590855802,
+    0.0
+   ],
+   "spec": [
+    0.6816348903717827,
+    0.0
+   ],
+   "ppv": [
+    0.4021791756985988,
+    0.0
+   ],
+   "flag_rate": [
+    0.4014,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.2520879249706916,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.2289576530456543,
+    0.0
+   ]
+  },
+  "A>B|tinycnn|T4_k100": {
+   "sens": [
+    0.930580304806565,
+    0.0
+   ],
+   "spec": [
+    0.49868128376231324,
+    0.0
+   ],
+   "ppv": [
+    0.34301821987670805,
+    0.0
+   ],
+   "flag_rate": [
+    0.59285875,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.043503516998827665,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.9309654235839844,
+    0.0
+   ]
+  },
+  "A>B|tinycnn|T4_k1000": {
+   "sens": [
+    0.9585638921453692,
+    0.0
+   ],
+   "spec": [
+    0.4799205592627899,
+    0.0
+   ],
+   "ppv": [
+    0.33402491192081823,
+    0.0
+   ],
+   "flag_rate": [
+    0.61358625,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.013696365767878109,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.060049057006836,
+    0.0
+   ]
+  },
+  "A>B|tinycnn|T4_k25": {
+   "sens": [
+    0.8356975381008206,
+    0.0
+   ],
+   "spec": [
+    0.6048427073403241,
+    0.0
+   ],
+   "ppv": [
+    0.37925741379477995,
+    0.0
+   ],
+   "flag_rate": [
+    0.4891025,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.12599179366940208,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.6514501571655273,
+    0.0
+   ]
+  },
+  "A>B|tinycnn|T4_k250": {
+   "sens": [
+    0.952590855803048,
+    0.0
+   ],
+   "spec": [
+    0.47725293930727675,
+    0.0
+   ],
+   "ppv": [
+    0.3337500390443017,
+    0.0
+   ],
+   "flag_rate": [
+    0.61441125,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.022415005861664734,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.0055885314941406,
+    0.0
+   ]
+  },
+  "A>B|tinycnn|T4_k50": {
+   "sens": [
+    0.9099120750293082,
+    0.0
+   ],
+   "spec": [
+    0.5184938036224976,
+    0.0
+   ],
+   "ppv": [
+    0.3510093227680343,
+    0.0
+   ],
+   "flag_rate": [
+    0.57286375,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.06239507620164127,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.8911495208740234,
+    0.0
+   ]
+  },
+  "A>B|tinycnn|T4_k500": {
+   "sens": [
+    0.9547889800703399,
+    0.0
+   ],
+   "spec": [
+    0.48219256434699714,
+    0.0
+   ],
+   "ppv": [
+    0.33506197298300344,
+    0.0
+   ],
+   "flag_rate": [
+    0.61099375,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.017405627198124295,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.0158724784851074,
+    0.0
+   ]
+  },
+  "A>B|tinycnn|T5_oracle_labels": {
+   "sens": [
+    0.9624853458382181,
+    0.0
+   ],
+   "spec": [
+    0.4763266603114077,
+    0.0
+   ],
+   "ppv": [
+    0.33252328878088294,
+    0.0
+   ],
+   "flag_rate": [
+    0.61725,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.012485345838218143,
+    0.0
+   ],
+   "pi_hat": [
+    0.225,
+    0.0
+   ],
+   "threshold": [
+    -3.060049057006836,
+    0.0
+   ]
+  },
+  "B>A|hrv_hgb|T0_source_threshold": {
+   "sens": [
+    0.9681528662420382,
+    0.0
+   ],
+   "spec": [
+    0.8031942297784647,
+    0.0
+   ],
+   "ppv": [
+    0.2846441947565543,
+    0.0
+   ],
+   "flag_rate": [
+    0.25452812202097236,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.018152866242038268,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.051029409406084,
+    0.0
+   ]
+  },
+  "B>A|hrv_hgb|T2_frm_bbse": {
+   "sens": [
+    0.9681528662420382,
+    0.0
+   ],
+   "spec": [
+    0.8031942297784647,
+    0.0
+   ],
+   "ppv": [
+    0.2846441947565543,
+    0.0
+   ],
+   "flag_rate": [
+    0.25452812202097236,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.018152866242038268,
+    0.0
+   ],
+   "pi_hat": [
+    0.1039208256267582,
+    0.0
+   ],
+   "threshold": [
+    -3.0556001562341852,
+    0.0
+   ]
+  },
+  "B>A|hrv_hgb|T2_frm_em": {
+   "sens": [
+    0.9554140127388535,
+    0.0
+   ],
+   "spec": [
+    0.8248325605358063,
+    0.0
+   ],
+   "ppv": [
+    0.30612244897959184,
+    0.0
+   ],
+   "flag_rate": [
+    0.23355576739752146,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0054140127388535575,
+    0.0
+   ],
+   "pi_hat": [
+    0.07289984524895755,
+    0.0
+   ],
+   "threshold": [
+    -2.8273147475657097,
+    0.0
+   ]
+  },
+  "B>A|hrv_hgb|T2_frm_hdy": {
+   "sens": [
+    0.9554140127388535,
+    0.0
+   ],
+   "spec": [
+    0.8227717671303452,
+    0.0
+   ],
+   "ppv": [
+    0.30364372469635625,
+    0.0
+   ],
+   "flag_rate": [
+    0.23546234509056244,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0054140127388535575,
+    0.0
+   ],
+   "pi_hat": [
+    0.074,
+    0.0
+   ],
+   "threshold": [
+    -2.852050647876832,
+    0.0
+   ]
+  },
+  "B>A|hrv_hgb|T2_frm_oracle": {
+   "sens": [
+    0.9554140127388535,
+    0.0
+   ],
+   "spec": [
+    0.8268933539412674,
+    0.0
+   ],
+   "ppv": [
+    0.30864197530864196,
+    0.0
+   ],
+   "flag_rate": [
+    0.23164918970448045,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0054140127388535575,
+    0.0
+   ],
+   "pi_hat": [
+    0.07025,
+    0.0
+   ],
+   "threshold": [
+    -2.8011027255246614,
+    0.0
+   ]
+  },
+  "B>A|hrv_hgb|T4_k10": {
+   "sens": [
+    0.7291082802547771,
+    0.0
+   ],
+   "spec": [
+    0.8954765584750128,
+    0.0
+   ],
+   "ppv": [
+    0.5244328233041832,
+    0.0
+   ],
+   "flag_rate": [
+    0.15126310772163964,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.23761146496815286,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.5544624298757692,
+    0.0
+   ]
+  },
+  "B>A|hrv_hgb|T4_k100": {
+   "sens": [
+    0.85171974522293,
+    0.0
+   ],
+   "spec": [
+    0.9032843894899537,
+    0.0
+   ],
+   "ppv": [
+    0.5066151289689889,
+    0.0
+   ],
+   "flag_rate": [
+    0.15321496663489037,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.10535668789808912,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.7254668218270642,
+    0.0
+   ]
+  },
+  "B>A|hrv_hgb|T4_k1000": {
+   "sens": [
+    0.920891719745223,
+    0.0
+   ],
+   "spec": [
+    0.8990030911901081,
+    0.0
+   ],
+   "ppv": [
+    0.43118882249387247,
+    0.0
+   ],
+   "flag_rate": [
+    0.1623522402287893,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.029324840764331152,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.497935958600694,
+    0.0
+   ]
+  },
+  "B>A|hrv_hgb|T4_k25": {
+   "sens": [
+    0.6989171974522292,
+    0.0
+   ],
+   "spec": [
+    0.9328696548171045,
+    0.0
+   ],
+   "ppv": [
+    0.6143345295623475,
+    0.0
+   ],
+   "flag_rate": [
+    0.11440896091515729,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.25799999999999995,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    0.600459206961161,
+    0.0
+   ]
+  },
+  "B>A|hrv_hgb|T4_k250": {
+   "sens": [
+    0.9148726114649682,
+    0.0
+   ],
+   "spec": [
+    0.8713755795981453,
+    0.0
+   ],
+   "ppv": [
+    0.4242145675836542,
+    0.0
+   ],
+   "flag_rate": [
+    0.18746186844613916,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.04293630573248404,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.497935958600694,
+    0.0
+   ]
+  },
+  "B>A|hrv_hgb|T4_k50": {
+   "sens": [
+    0.768375796178344,
+    0.0
+   ],
+   "spec": [
+    0.9207006697578568,
+    0.0
+   ],
+   "ppv": [
+    0.5725491890969354,
+    0.0
+   ],
+   "flag_rate": [
+    0.13086510962821735,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.18863694267515918,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.05092793480927607,
+    0.0
+   ]
+  },
+  "B>A|hrv_hgb|T4_k500": {
+   "sens": [
+    0.9199681528662421,
+    0.0
+   ],
+   "spec": [
+    0.8926816074188563,
+    0.0
+   ],
+   "ppv": [
+    0.427801761507055,
+    0.0
+   ],
+   "flag_rate": [
+    0.1681315538608198,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03296496815286618,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.6903000590125608,
+    0.0
+   ]
+  },
+  "B>A|hrv_hgb|T5_oracle_labels": {
+   "sens": [
+    0.910828025477707,
+    0.0
+   ],
+   "spec": [
+    0.9036579082946935,
+    0.0
+   ],
+   "ppv": [
+    0.43333333333333335,
+    0.0
+   ],
+   "flag_rate": [
+    0.1572926596758818,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03917197452229293,
+    0.0
+   ],
+   "pi_hat": [
+    0.07025,
+    0.0
+   ],
+   "threshold": [
+    -1.497935958600694,
+    0.0
+   ]
+  },
+  "B>A|hrv_lr|T0_source_threshold": {
+   "sens": [
+    0.9808917197452229,
+    0.0
+   ],
+   "spec": [
+    0.4863472436888202,
+    0.0
+   ],
+   "ppv": [
+    0.13379669852302345,
+    0.0
+   ],
+   "flag_rate": [
+    0.5486177311725453,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03089171974522298,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.8357815742492676,
+    0.0
+   ]
+  },
+  "B>A|hrv_lr|T2_frm_bbse": {
+   "sens": [
+    0.9808917197452229,
+    0.0
+   ],
+   "spec": [
+    0.4863472436888202,
+    0.0
+   ],
+   "ppv": [
+    0.13379669852302345,
+    0.0
+   ],
+   "flag_rate": [
+    0.5486177311725453,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03089171974522298,
+    0.0
+   ],
+   "pi_hat": [
+    0.04078629993603517,
+    0.0
+   ],
+   "threshold": [
+    -3.8357644081115723,
+    0.0
+   ]
+  },
+  "B>A|hrv_lr|T2_frm_em": {
+   "sens": [
+    0.9808917197452229,
+    0.0
+   ],
+   "spec": [
+    0.48119526017516745,
+    0.0
+   ],
+   "ppv": [
+    0.1326442721791559,
+    0.0
+   ],
+   "flag_rate": [
+    0.5533841754051477,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03089171974522298,
+    0.0
+   ],
+   "pi_hat": [
+    0.05293851441094011,
+    0.0
+   ],
+   "threshold": [
+    -3.846245288848877,
+    0.0
+   ]
+  },
+  "B>A|hrv_lr|T2_frm_hdy": {
+   "sens": [
+    0.9808917197452229,
+    0.0
+   ],
+   "spec": [
+    0.4750128799587841,
+    0.0
+   ],
+   "ppv": [
+    0.13128729752770674,
+    0.0
+   ],
+   "flag_rate": [
+    0.5591039084842707,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03089171974522298,
+    0.0
+   ],
+   "pi_hat": [
+    0.0674,
+    0.0
+   ],
+   "threshold": [
+    -3.852795124053955,
+    0.0
+   ]
+  },
+  "B>A|hrv_lr|T2_frm_oracle": {
+   "sens": [
+    0.9808917197452229,
+    0.0
+   ],
+   "spec": [
+    0.4750128799587841,
+    0.0
+   ],
+   "ppv": [
+    0.13128729752770674,
+    0.0
+   ],
+   "flag_rate": [
+    0.5591039084842707,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03089171974522298,
+    0.0
+   ],
+   "pi_hat": [
+    0.07025,
+    0.0
+   ],
+   "threshold": [
+    -3.8535029888153076,
+    0.0
+   ]
+  },
+  "B>A|hrv_lr|T4_k10": {
+   "sens": [
+    0.7469108280254778,
+    0.0
+   ],
+   "spec": [
+    0.757612055641422,
+    0.0
+   ],
+   "ppv": [
+    0.43130760677303265,
+    0.0
+   ],
+   "flag_rate": [
+    0.2801429933269781,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.22996496815286627,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.033803939819336,
+    0.0
+   ]
+  },
+  "B>A|hrv_lr|T4_k100": {
+   "sens": [
+    0.8311464968152867,
+    0.0
+   ],
+   "spec": [
+    0.9058552292632663,
+    0.0
+   ],
+   "ppv": [
+    0.5007161557631222,
+    0.0
+   ],
+   "flag_rate": [
+    0.14929694947569114,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.12058598726114646,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.7699304819107056,
+    0.0
+   ]
+  },
+  "B>A|hrv_lr|T4_k1000": {
+   "sens": [
+    0.9066878980891722,
+    0.0
+   ],
+   "spec": [
+    0.8903323029366306,
+    0.0
+   ],
+   "ppv": [
+    0.4078766025807481,
+    0.0
+   ],
+   "flag_rate": [
+    0.16931124880838894,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.04331210191082796,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.2790844440460205,
+    0.0
+   ]
+  },
+  "B>A|hrv_lr|T4_k25": {
+   "sens": [
+    0.6930891719745221,
+    0.0
+   ],
+   "spec": [
+    0.8904945904173107,
+    0.0
+   ],
+   "ppv": [
+    0.5683594518678141,
+    0.0
+   ],
+   "flag_rate": [
+    0.15317683508102956,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.2662229299363057,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    0.36325883865356445,
+    0.0
+   ]
+  },
+  "B>A|hrv_lr|T4_k250": {
+   "sens": [
+    0.8969426751592358,
+    0.0
+   ],
+   "spec": [
+    0.8694719216898505,
+    0.0
+   ],
+   "ppv": [
+    0.41149139114379596,
+    0.0
+   ],
+   "flag_rate": [
+    0.1878813155386082,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.05714968152866237,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.2790844440460205,
+    0.0
+   ]
+  },
+  "B>A|hrv_lr|T4_k50": {
+   "sens": [
+    0.7497770700636943,
+    0.0
+   ],
+   "spec": [
+    0.9236063884595569,
+    0.0
+   ],
+   "ppv": [
+    0.5628686607252336,
+    0.0
+   ],
+   "flag_rate": [
+    0.12678503336510963,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.2028025477707006,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    0.007694244384765625,
+    0.0
+   ]
+  },
+  "B>A|hrv_lr|T4_k500": {
+   "sens": [
+    0.9024203821656053,
+    0.0
+   ],
+   "spec": [
+    0.8865430190623391,
+    0.0
+   ],
+   "ppv": [
+    0.4112311420409405,
+    0.0
+   ],
+   "flag_rate": [
+    0.1724976167778837,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.04769745222929929,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.2790844440460205,
+    0.0
+   ]
+  },
+  "B>A|hrv_lr|T5_oracle_labels": {
+   "sens": [
+    0.9044585987261147,
+    0.0
+   ],
+   "spec": [
+    0.8943843379701185,
+    0.0
+   ],
+   "ppv": [
+    0.4092219020172911,
+    0.0
+   ],
+   "flag_rate": [
+    0.165395614871306,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.045541401273885285,
+    0.0
+   ],
+   "pi_hat": [
+    0.07025,
+    0.0
+   ],
+   "threshold": [
+    -1.2790844440460205,
+    0.0
+   ]
+  },
+  "B>A|inception|T0_source_threshold": {
+   "sens": [
+    0.9617834394904459,
+    0.0
+   ],
+   "spec": [
+    0.6512107161257084,
+    0.0
+   ],
+   "ppv": [
+    0.1823671497584541,
+    0.0
+   ],
+   "flag_rate": [
+    0.39466158245948524,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.011783439490445913,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.6096197366714478,
+    0.0
+   ]
+  },
+  "B>A|inception|T1_adabn": {
+   "sens": [
+    0.9490445859872612,
+    0.0
+   ],
+   "spec": [
+    0.678516228748068,
+    0.0
+   ],
+   "ppv": [
+    0.1927554980595084,
+    0.0
+   ],
+   "flag_rate": [
+    0.3684461391801716,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0009554140127387978,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.6096197366714478,
+    0.0
+   ]
+  },
+  "B>A|inception|T2_frm_bbse": {
+   "sens": [
+    0.9617834394904459,
+    0.0
+   ],
+   "spec": [
+    0.6512107161257084,
+    0.0
+   ],
+   "ppv": [
+    0.1823671497584541,
+    0.0
+   ],
+   "flag_rate": [
+    0.39466158245948524,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.011783439490445913,
+    0.0
+   ],
+   "pi_hat": [
+    0.27173073297578415,
+    0.0
+   ],
+   "threshold": [
+    -1.6096473932266235,
+    0.0
+   ]
+  },
+  "B>A|inception|T2_frm_em": {
+   "sens": [
+    0.9490445859872612,
+    0.0
+   ],
+   "spec": [
+    0.708397733127254,
+    0.0
+   ],
+   "ppv": [
+    0.2083916083916084,
+    0.0
+   ],
+   "flag_rate": [
+    0.3408007626310772,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0009554140127387978,
+    0.0
+   ],
+   "pi_hat": [
+    0.1852332691224723,
+    0.0
+   ],
+   "threshold": [
+    -1.297303318977356,
+    0.0
+   ]
+  },
+  "B>A|inception|T2_frm_hdy": {
+   "sens": [
+    0.9490445859872612,
+    0.0
+   ],
+   "spec": [
+    0.6816074188562596,
+    0.0
+   ],
+   "ppv": [
+    0.19426336375488917,
+    0.0
+   ],
+   "flag_rate": [
+    0.3655862726406101,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0009554140127387978,
+    0.0
+   ],
+   "pi_hat": [
+    0.2182,
+    0.0
+   ],
+   "threshold": [
+    -1.4319576025009155,
+    0.0
+   ]
+  },
+  "B>A|inception|T2_frm_oracle": {
+   "sens": [
+    0.89171974522293,
+    0.0
+   ],
+   "spec": [
+    0.7990726429675425,
+    0.0
+   ],
+   "ppv": [
+    0.2641509433962264,
+    0.0
+   ],
+   "flag_rate": [
+    0.2526215443279314,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.058280254777069995,
+    0.0
+   ],
+   "pi_hat": [
+    0.07025,
+    0.0
+   ],
+   "threshold": [
+    -0.7262763381004333,
+    0.0
+   ]
+  },
+  "B>A|inception|T3_adabn_frm_bbse": {
+   "sens": [
+    0.9490445859872612,
+    0.0
+   ],
+   "spec": [
+    0.678516228748068,
+    0.0
+   ],
+   "ppv": [
+    0.1927554980595084,
+    0.0
+   ],
+   "flag_rate": [
+    0.3684461391801716,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0009554140127387978,
+    0.0
+   ],
+   "pi_hat": [
+    0.22862957906712172,
+    0.0
+   ],
+   "threshold": [
+    -1.6090877056121826,
+    0.0
+   ]
+  },
+  "B>A|inception|T3_adabn_frm_em": {
+   "sens": [
+    0.9363057324840764,
+    0.0
+   ],
+   "spec": [
+    0.7387944358578052,
+    0.0
+   ],
+   "ppv": [
+    0.22477064220183487,
+    0.0
+   ],
+   "flag_rate": [
+    0.3117254528122021,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.013694267515923508,
+    0.0
+   ],
+   "pi_hat": [
+    0.14696693077732403,
+    0.0
+   ],
+   "threshold": [
+    -1.2731029987335205,
+    0.0
+   ]
+  },
+  "B>A|inception|T3_adabn_frm_hdy": {
+   "sens": [
+    0.9490445859872612,
+    0.0
+   ],
+   "spec": [
+    0.714064914992272,
+    0.0
+   ],
+   "ppv": [
+    0.21164772727272727,
+    0.0
+   ],
+   "flag_rate": [
+    0.33555767397521447,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0009554140127387978,
+    0.0
+   ],
+   "pi_hat": [
+    0.1801,
+    0.0
+   ],
+   "threshold": [
+    -1.4135181903839111,
+    0.0
+   ]
+  },
+  "B>A|inception|T4_k10": {
+   "sens": [
+    0.7645222929936307,
+    0.0
+   ],
+   "spec": [
+    0.772331272539928,
+    0.0
+   ],
+   "ppv": [
+    0.2904918063279773,
+    0.0
+   ],
+   "flag_rate": [
+    0.2678431839847474,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.1979267515923567,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.2658793926239014,
+    0.0
+   ]
+  },
+  "B>A|inception|T4_k100": {
+   "sens": [
+    0.8476433121019109,
+    0.0
+   ],
+   "spec": [
+    0.7417903142709943,
+    0.0
+   ],
+   "ppv": [
+    0.25689567763844523,
+    0.0
+   ],
+   "flag_rate": [
+    0.3023188751191611,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.11429936305732481,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.8122177720069885,
+    0.0
+   ]
+  },
+  "B>A|inception|T4_k1000": {
+   "sens": [
+    0.942643312101911,
+    0.0
+   ],
+   "spec": [
+    0.6960046367851623,
+    0.0
+   ],
+   "ppv": [
+    0.20643959107022775,
+    0.0
+   ],
+   "flag_rate": [
+    0.35178741658722595,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.015671974522292968,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.3224730491638184,
+    0.0
+   ]
+  },
+  "B>A|inception|T4_k25": {
+   "sens": [
+    0.6680891719745223,
+    0.0
+   ],
+   "spec": [
+    0.8386862442040186,
+    0.0
+   ],
+   "ppv": [
+    0.34359856736790834,
+    0.0
+   ],
+   "flag_rate": [
+    0.1992373689227836,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.28798089171974517,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.04325805604457855,
+    0.0
+   ]
+  },
+  "B>A|inception|T4_k250": {
+   "sens": [
+    0.928312101910828,
+    0.0
+   ],
+   "spec": [
+    0.6448943843379702,
+    0.0
+   ],
+   "ppv": [
+    0.20015357669210376,
+    0.0
+   ],
+   "flag_rate": [
+    0.39800047664442323,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.04374840764331209,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.3516498804092407,
+    0.0
+   ]
+  },
+  "B>A|inception|T4_k50": {
+   "sens": [
+    0.7285668789808918,
+    0.0
+   ],
+   "spec": [
+    0.8097140649149922,
+    0.0
+   ],
+   "ppv": [
+    0.31453179251998475,
+    0.0
+   ],
+   "flag_rate": [
+    0.23056720686367968,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.2295063694267516,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.39140987396240234,
+    0.0
+   ]
+  },
+  "B>A|inception|T4_k500": {
+   "sens": [
+    0.9338535031847135,
+    0.0
+   ],
+   "spec": [
+    0.6812210200927358,
+    0.0
+   ],
+   "ppv": [
+    0.20613179341209828,
+    0.0
+   ],
+   "flag_rate": [
+    0.3648069590085796,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.030089171974522273,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.3224730491638184,
+    0.0
+   ]
+  },
+  "B>A|inception|T5_oracle_labels": {
+   "sens": [
+    0.9490445859872612,
+    0.0
+   ],
+   "spec": [
+    0.6996393611540443,
+    0.0
+   ],
+   "ppv": [
+    0.20355191256830601,
+    0.0
+   ],
+   "flag_rate": [
+    0.3489037178265014,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0009554140127387978,
+    0.0
+   ],
+   "pi_hat": [
+    0.07025,
+    0.0
+   ],
+   "threshold": [
+    -1.346248745918274,
+    0.0
+   ]
+  },
+  "B>A|resnet1d|T0_source_threshold": {
+   "sens": [
+    0.8662420382165605,
+    0.0
+   ],
+   "spec": [
+    0.8346213292117465,
+    0.0
+   ],
+   "ppv": [
+    0.2975929978118162,
+    0.0
+   ],
+   "flag_rate": [
+    0.21782650142993326,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.08375796178343942,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.4614397287368774,
+    0.0
+   ]
+  },
+  "B>A|resnet1d|T1_adabn": {
+   "sens": [
+    0.89171974522293,
+    0.0
+   ],
+   "spec": [
+    0.7939206594538898,
+    0.0
+   ],
+   "ppv": [
+    0.25925925925925924,
+    0.0
+   ],
+   "flag_rate": [
+    0.25738798856053385,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.058280254777069995,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.4614397287368774,
+    0.0
+   ]
+  },
+  "B>A|resnet1d|T2_frm_bbse": {
+   "sens": [
+    0.8662420382165605,
+    0.0
+   ],
+   "spec": [
+    0.8341061308603812,
+    0.0
+   ],
+   "ppv": [
+    0.29694323144104806,
+    0.0
+   ],
+   "flag_rate": [
+    0.21830314585319352,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.08375796178343942,
+    0.0
+   ],
+   "pi_hat": [
+    0.1084584838816462,
+    0.0
+   ],
+   "threshold": [
+    -1.4635120630264282,
+    0.0
+   ]
+  },
+  "B>A|resnet1d|T2_frm_em": {
+   "sens": [
+    0.7643312101910829,
+    0.0
+   ],
+   "spec": [
+    0.9026275115919629,
+    0.0
+   ],
+   "ppv": [
+    0.3883495145631068,
+    0.0
+   ],
+   "flag_rate": [
+    0.1472831267874166,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.1856687898089171,
+    0.0
+   ],
+   "pi_hat": [
+    0.026810882728043113,
+    0.0
+   ],
+   "threshold": [
+    -0.7096417546272278,
+    0.0
+   ]
+  },
+  "B>A|resnet1d|T2_frm_hdy": {
+   "sens": [
+    0.8598726114649682,
+    0.0
+   ],
+   "spec": [
+    0.8500772797527048,
+    0.0
+   ],
+   "ppv": [
+    0.31690140845070425,
+    0.0
+   ],
+   "flag_rate": [
+    0.20305052430886558,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.09012738853503177,
+    0.0
+   ],
+   "pi_hat": [
+    0.0869,
+    0.0
+   ],
+   "threshold": [
+    -1.2896579504013062,
+    0.0
+   ]
+  },
+  "B>A|resnet1d|T2_frm_oracle": {
+   "sens": [
+    0.8407643312101911,
+    0.0
+   ],
+   "spec": [
+    0.863472436888202,
+    0.0
+   ],
+   "ppv": [
+    0.33249370277078083,
+    0.0
+   ],
+   "flag_rate": [
+    0.1892278360343184,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.10923566878980884,
+    0.0
+   ],
+   "pi_hat": [
+    0.07025,
+    0.0
+   ],
+   "threshold": [
+    -1.1475436687469482,
+    0.0
+   ]
+  },
+  "B>A|resnet1d|T3_adabn_frm_bbse": {
+   "sens": [
+    0.89171974522293,
+    0.0
+   ],
+   "spec": [
+    0.7939206594538898,
+    0.0
+   ],
+   "ppv": [
+    0.25925925925925924,
+    0.0
+   ],
+   "flag_rate": [
+    0.25738798856053385,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.058280254777069995,
+    0.0
+   ],
+   "pi_hat": [
+    0.17081871518020023,
+    0.0
+   ],
+   "threshold": [
+    -1.4604781866073608,
+    0.0
+   ]
+  },
+  "B>A|resnet1d|T3_adabn_frm_em": {
+   "sens": [
+    0.8535031847133758,
+    0.0
+   ],
+   "spec": [
+    0.854198866563627,
+    0.0
+   ],
+   "ppv": [
+    0.3213429256594724,
+    0.0
+   ],
+   "flag_rate": [
+    0.19876072449952337,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.09649681528662413,
+    0.0
+   ],
+   "pi_hat": [
+    0.08030034382266031,
+    0.0
+   ],
+   "threshold": [
+    -0.7888320684432983,
+    0.0
+   ]
+  },
+  "B>A|resnet1d|T3_adabn_frm_hdy": {
+   "sens": [
+    0.8853503184713376,
+    0.0
+   ],
+   "spec": [
+    0.8129829984544049,
+    0.0
+   ],
+   "ppv": [
+    0.27689243027888444,
+    0.0
+   ],
+   "flag_rate": [
+    0.23927550047664442,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.06464968152866235,
+    0.0
+   ],
+   "pi_hat": [
+    0.148,
+    0.0
+   ],
+   "threshold": [
+    -1.3001765012741089,
+    0.0
+   ]
+  },
+  "B>A|resnet1d|T4_k10": {
+   "sens": [
+    0.7176751592356689,
+    0.0
+   ],
+   "spec": [
+    0.8751571354971662,
+    0.0
+   ],
+   "ppv": [
+    0.3699511885946448,
+    0.0
+   ],
+   "flag_rate": [
+    0.1692063870352717,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.2326878980891719,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.4614397287368774,
+    0.0
+   ]
+  },
+  "B>A|resnet1d|T4_k100": {
+   "sens": [
+    0.8563057324840764,
+    0.0
+   ],
+   "spec": [
+    0.7798531684698609,
+    0.0
+   ],
+   "ppv": [
+    0.2782530473451835,
+    0.0
+   ],
+   "flag_rate": [
+    0.26775262154432794,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.09866242038216555,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.8033974170684814,
+    0.0
+   ]
+  },
+  "B>A|resnet1d|T4_k1000": {
+   "sens": [
+    0.8974522292993632,
+    0.0
+   ],
+   "spec": [
+    0.7656568778979908,
+    0.0
+   ],
+   "ppv": [
+    0.23996126076992014,
+    0.0
+   ],
+   "flag_rate": [
+    0.28396568160152524,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.05254777070063688,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.0723395347595215,
+    0.0
+   ]
+  },
+  "B>A|resnet1d|T4_k25": {
+   "sens": [
+    0.6777707006369427,
+    0.0
+   ],
+   "spec": [
+    0.8805847501287993,
+    0.0
+   ],
+   "ppv": [
+    0.3877747098083385,
+    0.0
+   ],
+   "flag_rate": [
+    0.1611987607244995,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.27296496815286614,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.810944676399231,
+    0.0
+   ]
+  },
+  "B>A|resnet1d|T4_k250": {
+   "sens": [
+    0.9041719745222929,
+    0.0
+   ],
+   "spec": [
+    0.7317748583204533,
+    0.0
+   ],
+   "ppv": [
+    0.2368199025578345,
+    0.0
+   ],
+   "flag_rate": [
+    0.315815061963775,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.05410191082802543,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.0093581676483154,
+    0.0
+   ]
+  },
+  "B>A|resnet1d|T4_k50": {
+   "sens": [
+    0.7505732484076434,
+    0.0
+   ],
+   "spec": [
+    0.8404997424008244,
+    0.0
+   ],
+   "ppv": [
+    0.34531322051223234,
+    0.0
+   ],
+   "flag_rate": [
+    0.20373212583412775,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.2023789808917197,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.286597490310669,
+    0.0
+   ]
+  },
+  "B>A|resnet1d|T4_k500": {
+   "sens": [
+    0.9010509554140128,
+    0.0
+   ],
+   "spec": [
+    0.7565816589386916,
+    0.0
+   ],
+   "ppv": [
+    0.23915307556141896,
+    0.0
+   ],
+   "flag_rate": [
+    0.2926310772163966,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.05079936305732478,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.059180736541748,
+    0.0
+   ]
+  },
+  "B>A|resnet1d|T5_oracle_labels": {
+   "sens": [
+    0.8980891719745223,
+    0.0
+   ],
+   "spec": [
+    0.7733127253992788,
+    0.0
+   ],
+   "ppv": [
+    0.24268502581755594,
+    0.0
+   ],
+   "flag_rate": [
+    0.276930409914204,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.05191082802547764,
+    0.0
+   ],
+   "pi_hat": [
+    0.07025,
+    0.0
+   ],
+   "threshold": [
+    -2.0723395347595215,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_af|T0_source_threshold": {
+   "sens": [
+    0.9276315789473685,
+    0.0
+   ],
+   "spec": [
+    0.631633178773828,
+    0.0
+   ],
+   "ppv": [
+    0.1647196261682243,
+    0.0
+   ],
+   "flag_rate": [
+    0.40898232202580026,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.022368421052631482,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -4.043792724609375,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_af|T1_adabn": {
+   "sens": [
+    0.9013157894736842,
+    0.0
+   ],
+   "spec": [
+    0.6723338485316847,
+    0.0
+   ],
+   "ppv": [
+    0.17723156532988357,
+    0.0
+   ],
+   "flag_rate": [
+    0.36932632584806496,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.048684210526315774,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -4.043792724609375,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_af|T2_frm_bbse": {
+   "sens": [
+    0.9276315789473685,
+    0.0
+   ],
+   "spec": [
+    0.631633178773828,
+    0.0
+   ],
+   "ppv": [
+    0.1647196261682243,
+    0.0
+   ],
+   "flag_rate": [
+    0.40898232202580026,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.022368421052631482,
+    0.0
+   ],
+   "pi_hat": [
+    0.29080363408058496,
+    0.0
+   ],
+   "threshold": [
+    -4.043367862701416,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_af|T2_frm_em": {
+   "sens": [
+    0.868421052631579,
+    0.0
+   ],
+   "spec": [
+    0.7161257083977332,
+    0.0
+   ],
+   "ppv": [
+    0.19326500732064422,
+    0.0
+   ],
+   "flag_rate": [
+    0.3263258480649785,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.08157894736842097,
+    0.0
+   ],
+   "pi_hat": [
+    0.18681562138796595,
+    0.0
+   ],
+   "threshold": [
+    -3.5658013820648193,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_af|T2_frm_hdy": {
+   "sens": [
+    0.881578947368421,
+    0.0
+   ],
+   "spec": [
+    0.7017001545595054,
+    0.0
+   ],
+   "ppv": [
+    0.1879382889200561,
+    0.0
+   ],
+   "flag_rate": [
+    0.34065934065934067,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.06842105263157894,
+    0.0
+   ],
+   "pi_hat": [
+    0.1996,
+    0.0
+   ],
+   "threshold": [
+    -3.6328275203704834,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_af|T2_frm_oracle": {
+   "sens": [
+    0.7763157894736842,
+    0.0
+   ],
+   "spec": [
+    0.7980422462648119,
+    0.0
+   ],
+   "ppv": [
+    0.23137254901960785,
+    0.0
+   ],
+   "flag_rate": [
+    0.2436693741041567,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.17368421052631577,
+    0.0
+   ],
+   "pi_hat": [
+    0.0715,
+    0.0
+   ],
+   "threshold": [
+    -3.0181026458740234,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_af|T3_adabn_frm_bbse": {
+   "sens": [
+    0.9013157894736842,
+    0.0
+   ],
+   "spec": [
+    0.6723338485316847,
+    0.0
+   ],
+   "ppv": [
+    0.17723156532988357,
+    0.0
+   ],
+   "flag_rate": [
+    0.36932632584806496,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.048684210526315774,
+    0.0
+   ],
+   "pi_hat": [
+    0.23483177604609073,
+    0.0
+   ],
+   "threshold": [
+    -4.043118000030518,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_af|T3_adabn_frm_em": {
+   "sens": [
+    0.8289473684210527,
+    0.0
+   ],
+   "spec": [
+    0.7660999484801648,
+    0.0
+   ],
+   "ppv": [
+    0.21724137931034482,
+    0.0
+   ],
+   "flag_rate": [
+    0.2771141901576684,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.1210526315789473,
+    0.0
+   ],
+   "pi_hat": [
+    0.1245044394060461,
+    0.0
+   ],
+   "threshold": [
+    -3.4803617000579834,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_af|T3_adabn_frm_hdy": {
+   "sens": [
+    0.8486842105263158,
+    0.0
+   ],
+   "spec": [
+    0.7387944358578052,
+    0.0
+   ],
+   "ppv": [
+    0.2028301886792453,
+    0.0
+   ],
+   "flag_rate": [
+    0.30387004300047776,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.10131578947368414,
+    0.0
+   ],
+   "pi_hat": [
+    0.1578,
+    0.0
+   ],
+   "threshold": [
+    -3.6550471782684326,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_af|T4_k10": {
+   "sens": [
+    0.7359539473684209,
+    0.0
+   ],
+   "spec": [
+    0.7354482225656878,
+    0.0
+   ],
+   "ppv": [
+    0.22639945989811813,
+    0.0
+   ],
+   "flag_rate": [
+    0.298786430960344,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.21670394736842102,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -4.043792724609375,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_af|T4_k100": {
+   "sens": [
+    0.8707894736842104,
+    0.0
+   ],
+   "spec": [
+    0.6230164863472436,
+    0.0
+   ],
+   "ppv": [
+    0.17852015643323593,
+    0.0
+   ],
+   "flag_rate": [
+    0.4128451982799809,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.09918421052631576,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.910576105117798,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_af|T4_k1000": {
+   "sens": [
+    0.9545065789473685,
+    0.0
+   ],
+   "spec": [
+    0.5367774343122101,
+    0.0
+   ],
+   "ppv": [
+    0.14140210751049642,
+    0.0
+   ],
+   "flag_rate": [
+    0.49890109890109885,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.016559210526315805,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -4.353631973266602,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_af|T4_k25": {
+   "sens": [
+    0.6779605263157894,
+    0.0
+   ],
+   "spec": [
+    0.7641731066460588,
+    0.0
+   ],
+   "ppv": [
+    0.23967784965681072,
+    0.0
+   ],
+   "flag_rate": [
+    0.2679359770664118,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.2784868421052631,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.148784875869751,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_af|T4_k250": {
+   "sens": [
+    0.9466776315789474,
+    0.0
+   ],
+   "spec": [
+    0.5216718186501804,
+    0.0
+   ],
+   "ppv": [
+    0.14317050209636759,
+    0.0
+   ],
+   "flag_rate": [
+    0.5123411371237458,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.033848684210526316,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -4.3320231437683105,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_af|T4_k50": {
+   "sens": [
+    0.7574013157894737,
+    0.0
+   ],
+   "spec": [
+    0.712210200927357,
+    0.0
+   ],
+   "ppv": [
+    0.2177436125259992,
+    0.0
+   ],
+   "flag_rate": [
+    0.3218944099378882,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.2048223684210526,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.5184757709503174,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_af|T4_k500": {
+   "sens": [
+    0.95375,
+    0.0
+   ],
+   "spec": [
+    0.524451313755796,
+    0.0
+   ],
+   "ppv": [
+    0.14060890686046823,
+    0.0
+   ],
+   "flag_rate": [
+    0.5102771141901576,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.024986842105263172,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -4.471768856048584,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_af|T5_oracle_labels": {
+   "sens": [
+    0.9539473684210527,
+    0.0
+   ],
+   "spec": [
+    0.5440494590417311,
+    0.0
+   ],
+   "ppv": [
+    0.1407766990291262,
+    0.0
+   ],
+   "flag_rate": [
+    0.4921165790731008,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.003947368421052699,
+    0.0
+   ],
+   "pi_hat": [
+    0.0715,
+    0.0
+   ],
+   "threshold": [
+    -4.471768856048584,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac25|T0_source_threshold": {
+   "sens": [
+    0.9490445859872612,
+    0.0
+   ],
+   "spec": [
+    0.41731066460587324,
+    0.0
+   ],
+   "ppv": [
+    0.11640625,
+    0.0
+   ],
+   "flag_rate": [
+    0.6101048617731173,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0009554140127387978,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.0113813877105713,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac25|T1_adabn": {
+   "sens": [
+    0.732484076433121,
+    0.0
+   ],
+   "spec": [
+    0.773827923750644,
+    0.0
+   ],
+   "ppv": [
+    0.2075812274368231,
+    0.0
+   ],
+   "flag_rate": [
+    0.2640610104861773,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.217515923566879,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.0113813877105713,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac25|T2_frm_bbse": {
+   "sens": [
+    0.9490445859872612,
+    0.0
+   ],
+   "spec": [
+    0.41731066460587324,
+    0.0
+   ],
+   "ppv": [
+    0.11640625,
+    0.0
+   ],
+   "flag_rate": [
+    0.6101048617731173,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0009554140127387978,
+    0.0
+   ],
+   "pi_hat": [
+    0.3486091703819248,
+    0.0
+   ],
+   "threshold": [
+    -1.0112324953079224,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac25|T2_frm_em": {
+   "sens": [
+    0.89171974522293,
+    0.0
+   ],
+   "spec": [
+    0.5893869139618754,
+    0.0
+   ],
+   "ppv": [
+    0.14941302027748132,
+    0.0
+   ],
+   "flag_rate": [
+    0.4466158245948522,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.058280254777069995,
+    0.0
+   ],
+   "pi_hat": [
+    7.125506876779883e-07,
+    0.0
+   ],
+   "threshold": [
+    -0.8666068315505981,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac25|T2_frm_hdy": {
+   "sens": [
+    0.9490445859872612,
+    0.0
+   ],
+   "spec": [
+    0.4209170530654302,
+    0.0
+   ],
+   "ppv": [
+    0.11704634721131187,
+    0.0
+   ],
+   "flag_rate": [
+    0.6067683508102956,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0009554140127387978,
+    0.0
+   ],
+   "pi_hat": [
+    0.34199999999999997,
+    0.0
+   ],
+   "threshold": [
+    -1.0088642835617065,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac25|T2_frm_oracle": {
+   "sens": [
+    0.9044585987261147,
+    0.0
+   ],
+   "spec": [
+    0.5543534260690366,
+    0.0
+   ],
+   "ppv": [
+    0.141012909632572,
+    0.0
+   ],
+   "flag_rate": [
+    0.4799809342230696,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.045541401273885285,
+    0.0
+   ],
+   "pi_hat": [
+    0.07025,
+    0.0
+   ],
+   "threshold": [
+    -0.8999213576316833,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac25|T3_adabn_frm_bbse": {
+   "sens": [
+    0.8789808917197452,
+    0.0
+   ],
+   "spec": [
+    0.615146831530139,
+    0.0
+   ],
+   "ppv": [
+    0.15593220338983052,
+    0.0
+   ],
+   "flag_rate": [
+    0.42183031458531933,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0710191082802547,
+    0.0
+   ],
+   "pi_hat": [
+    0.0,
+    0.0
+   ],
+   "threshold": [
+    -1.6911003589630127,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac25|T3_adabn_frm_em": {
+   "sens": [
+    0.8789808917197452,
+    0.0
+   ],
+   "spec": [
+    0.5893869139618754,
+    0.0
+   ],
+   "ppv": [
+    0.14759358288770053,
+    0.0
+   ],
+   "flag_rate": [
+    0.44566253574833176,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0710191082802547,
+    0.0
+   ],
+   "pi_hat": [
+    0.05274794298860347,
+    0.0
+   ],
+   "threshold": [
+    -1.799132227897644,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac25|T3_adabn_frm_hdy": {
+   "sens": [
+    0.9044585987261147,
+    0.0
+   ],
+   "spec": [
+    0.5466254507985574,
+    0.0
+   ],
+   "ppv": [
+    0.13894324853228962,
+    0.0
+   ],
+   "flag_rate": [
+    0.4871306005719733,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.045541401273885285,
+    0.0
+   ],
+   "pi_hat": [
+    0.12430000000000001,
+    0.0
+   ],
+   "threshold": [
+    -1.9319859743118286,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac25|T4_k10": {
+   "sens": [
+    0.7708917197452229,
+    0.0
+   ],
+   "spec": [
+    0.5889644513137557,
+    0.0
+   ],
+   "ppv": [
+    0.1705662085087941,
+    0.0
+   ],
+   "flag_rate": [
+    0.4379647283126788,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.1834235668789809,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.0113813877105713,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac25|T4_k100": {
+   "sens": [
+    0.8579617834394905,
+    0.0
+   ],
+   "spec": [
+    0.526648634724369,
+    0.0
+   ],
+   "ppv": [
+    0.14914318818846256,
+    0.0
+   ],
+   "flag_rate": [
+    0.5021329837940897,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.11201910828025476,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.9154503345489502,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac25|T4_k1000": {
+   "sens": [
+    0.9557006369426753,
+    0.0
+   ],
+   "spec": [
+    0.3835007727975271,
+    0.0
+   ],
+   "ppv": [
+    0.11279258212645413,
+    0.0
+   ],
+   "flag_rate": [
+    0.6418827454718781,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.015331210191082807,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.0346320867538452,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac25|T4_k25": {
+   "sens": [
+    0.6994267515923567,
+    0.0
+   ],
+   "spec": [
+    0.6846213292117466,
+    0.0
+   ],
+   "ppv": [
+    0.1948977273345843,
+    0.0
+   ],
+   "flag_rate": [
+    0.34411820781696856,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.25596178343949044,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.7468172907829285,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac25|T4_k250": {
+   "sens": [
+    0.9444585987261146,
+    0.0
+   ],
+   "spec": [
+    0.39555899021123136,
+    0.0
+   ],
+   "ppv": [
+    0.11880932776990033,
+    0.0
+   ],
+   "flag_rate": [
+    0.6298856053384175,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03955095541401274,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.0346320867538452,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac25|T4_k50": {
+   "sens": [
+    0.7750318471337578,
+    0.0
+   ],
+   "spec": [
+    0.6216434827408552,
+    0.0
+   ],
+   "ppv": [
+    0.17498796109456385,
+    0.0
+   ],
+   "flag_rate": [
+    0.4080409914204004,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.18665286624203817,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.8303223848342896,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac25|T4_k500": {
+   "sens": [
+    0.9536305732484078,
+    0.0
+   ],
+   "spec": [
+    0.38067233384853166,
+    0.0
+   ],
+   "ppv": [
+    0.1142890044473334,
+    0.0
+   ],
+   "flag_rate": [
+    0.6443446139180172,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.027076433121019105,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.055645227432251,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac25|T5_oracle_labels": {
+   "sens": [
+    0.9617834394904459,
+    0.0
+   ],
+   "spec": [
+    0.3575476558475013,
+    0.0
+   ],
+   "ppv": [
+    0.10801144492131616,
+    0.0
+   ],
+   "flag_rate": [
+    0.6663489037178265,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.011783439490445913,
+    0.0
+   ],
+   "pi_hat": [
+    0.07025,
+    0.0
+   ],
+   "threshold": [
+    -1.055645227432251,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac50|T0_source_threshold": {
+   "sens": [
+    0.9554140127388535,
+    0.0
+   ],
+   "spec": [
+    0.5352910870685214,
+    0.0
+   ],
+   "ppv": [
+    0.14258555133079848,
+    0.0
+   ],
+   "flag_rate": [
+    0.5014299332697807,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0054140127388535575,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.8783190250396729,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac50|T1_adabn": {
+   "sens": [
+    0.89171974522293,
+    0.0
+   ],
+   "spec": [
+    0.6476043276661515,
+    0.0
+   ],
+   "ppv": [
+    0.16990291262135923,
+    0.0
+   ],
+   "flag_rate": [
+    0.39275500476644426,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.058280254777069995,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.8783190250396729,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac50|T2_frm_bbse": {
+   "sens": [
+    0.9554140127388535,
+    0.0
+   ],
+   "spec": [
+    0.5347758887171561,
+    0.0
+   ],
+   "ppv": [
+    0.14245014245014245,
+    0.0
+   ],
+   "flag_rate": [
+    0.501906577693041,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0054140127388535575,
+    0.0
+   ],
+   "pi_hat": [
+    0.406876381533012,
+    0.0
+   ],
+   "threshold": [
+    -1.8788567781448364,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac50|T2_frm_em": {
+   "sens": [
+    0.9044585987261147,
+    0.0
+   ],
+   "spec": [
+    0.6491499227202473,
+    0.0
+   ],
+   "ppv": [
+    0.17253948967193194,
+    0.0
+   ],
+   "flag_rate": [
+    0.392278360343184,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.045541401273885285,
+    0.0
+   ],
+   "pi_hat": [
+    0.23705866888452537,
+    0.0
+   ],
+   "threshold": [
+    -1.4221503734588623,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac50|T2_frm_hdy": {
+   "sens": [
+    0.9490445859872612,
+    0.0
+   ],
+   "spec": [
+    0.5698093766099949,
+    0.0
+   ],
+   "ppv": [
+    0.15142276422764228,
+    0.0
+   ],
+   "flag_rate": [
+    0.4690181124880839,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0009554140127387978,
+    0.0
+   ],
+   "pi_hat": [
+    0.3581,
+    0.0
+   ],
+   "threshold": [
+    -1.7540260553359985,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac50|T2_frm_oracle": {
+   "sens": [
+    0.7898089171974523,
+    0.0
+   ],
+   "spec": [
+    0.755280783101494,
+    0.0
+   ],
+   "ppv": [
+    0.20701168614357263,
+    0.0
+   ],
+   "flag_rate": [
+    0.28551000953288846,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.16019108280254768,
+    0.0
+   ],
+   "pi_hat": [
+    0.07025,
+    0.0
+   ],
+   "threshold": [
+    -0.8900764584541321,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac50|T3_adabn_frm_bbse": {
+   "sens": [
+    0.89171974522293,
+    0.0
+   ],
+   "spec": [
+    0.6476043276661515,
+    0.0
+   ],
+   "ppv": [
+    0.16990291262135923,
+    0.0
+   ],
+   "flag_rate": [
+    0.39275500476644426,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.058280254777069995,
+    0.0
+   ],
+   "pi_hat": [
+    0.23262560242502675,
+    0.0
+   ],
+   "threshold": [
+    -1.8782614469528198,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac50|T3_adabn_frm_em": {
+   "sens": [
+    0.8598726114649682,
+    0.0
+   ],
+   "spec": [
+    0.6924265842349304,
+    0.0
+   ],
+   "ppv": [
+    0.18442622950819673,
+    0.0
+   ],
+   "flag_rate": [
+    0.3489037178265014,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.09012738853503177,
+    0.0
+   ],
+   "pi_hat": [
+    0.16150455041467549,
+    0.0
+   ],
+   "threshold": [
+    -1.6194332838058472,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac50|T3_adabn_frm_hdy": {
+   "sens": [
+    0.89171974522293,
+    0.0
+   ],
+   "spec": [
+    0.6506955177743431,
+    0.0
+   ],
+   "ppv": [
+    0.17114914425427874,
+    0.0
+   ],
+   "flag_rate": [
+    0.38989513822688276,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.058280254777069995,
+    0.0
+   ],
+   "pi_hat": [
+    0.2285,
+    0.0
+   ],
+   "threshold": [
+    -1.865702748298645,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac50|T4_k10": {
+   "sens": [
+    0.7443312101910828,
+    0.0
+   ],
+   "spec": [
+    0.6902447192168986,
+    0.0
+   ],
+   "ppv": [
+    0.22032249408093116,
+    0.0
+   ],
+   "flag_rate": [
+    0.34227597712106766,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.21460509554140128,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.6452736854553223,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac50|T4_k100": {
+   "sens": [
+    0.8398407643312104,
+    0.0
+   ],
+   "spec": [
+    0.6381555899021124,
+    0.0
+   ],
+   "ppv": [
+    0.18622278570655862,
+    0.0
+   ],
+   "flag_rate": [
+    0.3976143946615825,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.12975159235668787,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.294592022895813,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac50|T4_k1000": {
+   "sens": [
+    0.9437261146496815,
+    0.0
+   ],
+   "spec": [
+    0.5423750643997939,
+    0.0
+   ],
+   "ppv": [
+    0.14751665984360104,
+    0.0
+   ],
+   "flag_rate": [
+    0.4940014299332698,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03134076433121018,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.6797765493392944,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac50|T4_k25": {
+   "sens": [
+    0.6671974522292993,
+    0.0
+   ],
+   "spec": [
+    0.7630370942812984,
+    0.0
+   ],
+   "ppv": [
+    0.2510450908164311,
+    0.0
+   ],
+   "flag_rate": [
+    0.26915872259294565,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.2899076433121019,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.6849573850631714,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac50|T4_k250": {
+   "sens": [
+    0.9321656050955415,
+    0.0
+   ],
+   "spec": [
+    0.5194925296239051,
+    0.0
+   ],
+   "ppv": [
+    0.1466981581513914,
+    0.0
+   ],
+   "flag_rate": [
+    0.5143064823641563,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.05394904458598725,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.7716825008392334,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac50|T4_k50": {
+   "sens": [
+    0.7632484076433121,
+    0.0
+   ],
+   "spec": [
+    0.7043456980937661,
+    0.0
+   ],
+   "ppv": [
+    0.21718296173452115,
+    0.0
+   ],
+   "flag_rate": [
+    0.33064585319351764,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.19990764331210187,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.0212798118591309,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac50|T4_k500": {
+   "sens": [
+    0.9382484076433122,
+    0.0
+   ],
+   "spec": [
+    0.5366074188562597,
+    0.0
+   ],
+   "ppv": [
+    0.1471672854283324,
+    0.0
+   ],
+   "flag_rate": [
+    0.4989275500476644,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.041054140127388526,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.7178266048431396,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_frac50|T5_oracle_labels": {
+   "sens": [
+    0.9490445859872612,
+    0.0
+   ],
+   "spec": [
+    0.5821741370427614,
+    0.0
+   ],
+   "ppv": [
+    0.15520833333333334,
+    0.0
+   ],
+   "flag_rate": [
+    0.45757864632983797,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0009554140127387978,
+    0.0
+   ],
+   "pi_hat": [
+    0.07025,
+    0.0
+   ],
+   "threshold": [
+    -1.7178266048431396,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_nonorm|T0_source_threshold": {
+   "sens": [
+    0.8662420382165605,
+    0.0
+   ],
+   "spec": [
+    0.6476043276661515,
+    0.0
+   ],
+   "ppv": [
+    0.16585365853658537,
+    0.0
+   ],
+   "flag_rate": [
+    0.3908484270734032,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.08375796178343942,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.500457525253296,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_nonorm|T1_adabn": {
+   "sens": [
+    0.9426751592356688,
+    0.0
+   ],
+   "spec": [
+    0.5744461617722824,
+    0.0
+   ],
+   "ppv": [
+    0.15195071868583163,
+    0.0
+   ],
+   "flag_rate": [
+    0.4642516682554814,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.007324840764331153,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.500457525253296,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_nonorm|T2_frm_bbse": {
+   "sens": [
+    0.8662420382165605,
+    0.0
+   ],
+   "spec": [
+    0.6481195260175168,
+    0.0
+   ],
+   "ppv": [
+    0.16605616605616605,
+    0.0
+   ],
+   "flag_rate": [
+    0.390371782650143,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.08375796178343942,
+    0.0
+   ],
+   "pi_hat": [
+    0.1837245102521717,
+    0.0
+   ],
+   "threshold": [
+    -2.498011350631714,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_nonorm|T2_frm_em": {
+   "sens": [
+    0.8343949044585988,
+    0.0
+   ],
+   "spec": [
+    0.7032457496136012,
+    0.0
+   ],
+   "ppv": [
+    0.18528995756718528,
+    0.0
+   ],
+   "flag_rate": [
+    0.3369876072449952,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.11560509554140119,
+    0.0
+   ],
+   "pi_hat": [
+    0.1021265756438959,
+    0.0
+   ],
+   "threshold": [
+    -2.1015186309814453,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_nonorm|T2_frm_hdy": {
+   "sens": [
+    0.8280254777070064,
+    0.0
+   ],
+   "spec": [
+    0.7078825347758887,
+    0.0
+   ],
+   "ppv": [
+    0.18651362984218078,
+    0.0
+   ],
+   "flag_rate": [
+    0.33222116301239274,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.12197452229299355,
+    0.0
+   ],
+   "pi_hat": [
+    0.09920000000000002,
+    0.0
+   ],
+   "threshold": [
+    -2.0876717567443848,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_nonorm|T2_frm_oracle": {
+   "sens": [
+    0.821656050955414,
+    0.0
+   ],
+   "spec": [
+    0.7284904688304997,
+    0.0
+   ],
+   "ppv": [
+    0.19664634146341464,
+    0.0
+   ],
+   "flag_rate": [
+    0.3126787416587226,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.1283439490445859,
+    0.0
+   ],
+   "pi_hat": [
+    0.07025,
+    0.0
+   ],
+   "threshold": [
+    -1.930080771446228,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_nonorm|T3_adabn_frm_bbse": {
+   "sens": [
+    0.9426751592356688,
+    0.0
+   ],
+   "spec": [
+    0.5744461617722824,
+    0.0
+   ],
+   "ppv": [
+    0.15195071868583163,
+    0.0
+   ],
+   "flag_rate": [
+    0.4642516682554814,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.007324840764331153,
+    0.0
+   ],
+   "pi_hat": [
+    0.28213790314071674,
+    0.0
+   ],
+   "threshold": [
+    -2.5009679794311523,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_nonorm|T3_adabn_frm_em": {
+   "sens": [
+    0.8662420382165605,
+    0.0
+   ],
+   "spec": [
+    0.6501803194229778,
+    0.0
+   ],
+   "ppv": [
+    0.1668711656441718,
+    0.0
+   ],
+   "flag_rate": [
+    0.388465204957102,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.08375796178343942,
+    0.0
+   ],
+   "pi_hat": [
+    0.18504063045297825,
+    0.0
+   ],
+   "threshold": [
+    -1.9979287385940552,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_nonorm|T3_adabn_frm_hdy": {
+   "sens": [
+    0.8662420382165605,
+    0.0
+   ],
+   "spec": [
+    0.6506955177743431,
+    0.0
+   ],
+   "ppv": [
+    0.16707616707616707,
+    0.0
+   ],
+   "flag_rate": [
+    0.38798856053384173,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.08375796178343942,
+    0.0
+   ],
+   "pi_hat": [
+    0.184,
+    0.0
+   ],
+   "threshold": [
+    -1.9939075708389282,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_nonorm|T4_k10": {
+   "sens": [
+    0.6990127388535032,
+    0.0
+   ],
+   "spec": [
+    0.7653760947964967,
+    0.0
+   ],
+   "ppv": [
+    0.2567505023007055,
+    0.0
+   ],
+   "flag_rate": [
+    0.26937559580552917,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.2514872611464968,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.9239286184310913,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_nonorm|T4_k100": {
+   "sens": [
+    0.7870382165605094,
+    0.0
+   ],
+   "spec": [
+    0.7076069036579082,
+    0.0
+   ],
+   "ppv": [
+    0.21067238890124987,
+    0.0
+   ],
+   "flag_rate": [
+    0.32940896091515726,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.17297770700636939,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.9110983610153198,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_nonorm|T4_k1000": {
+   "sens": [
+    0.8531528662420382,
+    0.0
+   ],
+   "spec": [
+    0.6738459556929416,
+    0.0
+   ],
+   "ppv": [
+    0.17675373204087375,
+    0.0
+   ],
+   "flag_rate": [
+    0.3655910390848427,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.09839171974522286,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.274834632873535,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_nonorm|T4_k25": {
+   "sens": [
+    0.6280573248407644,
+    0.0
+   ],
+   "spec": [
+    0.8124987120041216,
+    0.0
+   ],
+   "ppv": [
+    0.29413578317325423,
+    0.0
+   ],
+   "flag_rate": [
+    0.22046949475691136,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.3250605095541401,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.814784824848175,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_nonorm|T4_k250": {
+   "sens": [
+    0.8788853503184714,
+    0.0
+   ],
+   "spec": [
+    0.5947810407006697,
+    0.0
+   ],
+   "ppv": [
+    0.16653875212931774,
+    0.0
+   ],
+   "flag_rate": [
+    0.44066491897044796,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.09511783439490444,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.456376314163208,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_nonorm|T4_k50": {
+   "sens": [
+    0.7102547770700638,
+    0.0
+   ],
+   "spec": [
+    0.7636604842864503,
+    0.0
+   ],
+   "ppv": [
+    0.25291862555489175,
+    0.0
+   ],
+   "flag_rate": [
+    0.27180409914204007,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.24633439490445855,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.4079399108886719,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_nonorm|T4_k500": {
+   "sens": [
+    0.8640445859872612,
+    0.0
+   ],
+   "spec": [
+    0.6523673364245235,
+    0.0
+   ],
+   "ppv": [
+    0.17440999158383114,
+    0.0
+   ],
+   "flag_rate": [
+    0.38627740705433744,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0940159235668789,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -2.274834632873535,
+    0.0
+   ]
+  },
+  "B>A|resnet1d_nonorm|T5_oracle_labels": {
+   "sens": [
+    0.8407643312101911,
+    0.0
+   ],
+   "spec": [
+    0.6821226172076249,
+    0.0
+   ],
+   "ppv": [
+    0.17623497997329773,
+    0.0
+   ],
+   "flag_rate": [
+    0.3570066730219256,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.10923566878980884,
+    0.0
+   ],
+   "pi_hat": [
+    0.07025,
+    0.0
+   ],
+   "threshold": [
+    -2.274834632873535,
+    0.0
+   ]
+  },
+  "B>A|tinycnn|T0_source_threshold": {
+   "sens": [
+    0.9490445859872612,
+    0.0
+   ],
+   "spec": [
+    0.5723853683668212,
+    0.0
+   ],
+   "ppv": [
+    0.15219611848825332,
+    0.0
+   ],
+   "flag_rate": [
+    0.46663489037178263,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0009554140127387978,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.519727110862732,
+    0.0
+   ]
+  },
+  "B>A|tinycnn|T1_adabn": {
+   "sens": [
+    0.910828025477707,
+    0.0
+   ],
+   "spec": [
+    0.6589386913961875,
+    0.0
+   ],
+   "ppv": [
+    0.17763975155279504,
+    0.0
+   ],
+   "flag_rate": [
+    0.38369876072449954,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03917197452229293,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.519727110862732,
+    0.0
+   ]
+  },
+  "B>A|tinycnn|T2_frm_bbse": {
+   "sens": [
+    0.9490445859872612,
+    0.0
+   ],
+   "spec": [
+    0.5729005667181865,
+    0.0
+   ],
+   "ppv": [
+    0.1523517382413088,
+    0.0
+   ],
+   "flag_rate": [
+    0.4661582459485224,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0009554140127387978,
+    0.0
+   ],
+   "pi_hat": [
+    0.3431104116541973,
+    0.0
+   ],
+   "threshold": [
+    -1.5193530321121216,
+    0.0
+   ]
+  },
+  "B>A|tinycnn|T2_frm_em": {
+   "sens": [
+    0.910828025477707,
+    0.0
+   ],
+   "spec": [
+    0.6713034518289541,
+    0.0
+   ],
+   "ppv": [
+    0.18309859154929578,
+    0.0
+   ],
+   "flag_rate": [
+    0.37225929456625356,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03917197452229293,
+    0.0
+   ],
+   "pi_hat": [
+    0.20790826004621527,
+    0.0
+   ],
+   "threshold": [
+    -1.0751805305480957,
+    0.0
+   ]
+  },
+  "B>A|tinycnn|T2_frm_hdy": {
+   "sens": [
+    0.910828025477707,
+    0.0
+   ],
+   "spec": [
+    0.642967542503864,
+    0.0
+   ],
+   "ppv": [
+    0.17105263157894737,
+    0.0
+   ],
+   "flag_rate": [
+    0.3984747378455672,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03917197452229293,
+    0.0
+   ],
+   "pi_hat": [
+    0.24299999999999997,
+    0.0
+   ],
+   "threshold": [
+    -1.2095481157302856,
+    0.0
+   ]
+  },
+  "B>A|tinycnn|T2_frm_oracle": {
+   "sens": [
+    0.8535031847133758,
+    0.0
+   ],
+   "spec": [
+    0.7769191138588356,
+    0.0
+   ],
+   "ppv": [
+    0.23633156966490299,
+    0.0
+   ],
+   "flag_rate": [
+    0.2702573879885605,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.09649681528662413,
+    0.0
+   ],
+   "pi_hat": [
+    0.07025,
+    0.0
+   ],
+   "threshold": [
+    -0.5995699167251587,
+    0.0
+   ]
+  },
+  "B>A|tinycnn|T3_adabn_frm_bbse": {
+   "sens": [
+    0.910828025477707,
+    0.0
+   ],
+   "spec": [
+    0.6589386913961875,
+    0.0
+   ],
+   "ppv": [
+    0.17763975155279504,
+    0.0
+   ],
+   "flag_rate": [
+    0.38369876072449954,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03917197452229293,
+    0.0
+   ],
+   "pi_hat": [
+    0.2267972380607099,
+    0.0
+   ],
+   "threshold": [
+    -1.5197559595108032,
+    0.0
+   ]
+  },
+  "B>A|tinycnn|T3_adabn_frm_em": {
+   "sens": [
+    0.8789808917197452,
+    0.0
+   ],
+   "spec": [
+    0.7429160226687275,
+    0.0
+   ],
+   "ppv": [
+    0.21664050235478807,
+    0.0
+   ],
+   "flag_rate": [
+    0.3036224976167779,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0710191082802547,
+    0.0
+   ],
+   "pi_hat": [
+    0.10908553488600485,
+    0.0
+   ],
+   "threshold": [
+    -1.0682148933410645,
+    0.0
+   ]
+  },
+  "B>A|tinycnn|T3_adabn_frm_hdy": {
+   "sens": [
+    0.8853503184713376,
+    0.0
+   ],
+   "spec": [
+    0.7192168985059247,
+    0.0
+   ],
+   "ppv": [
+    0.20321637426900585,
+    0.0
+   ],
+   "flag_rate": [
+    0.3260247855100095,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.06464968152866235,
+    0.0
+   ],
+   "pi_hat": [
+    0.1378,
+    0.0
+   ],
+   "threshold": [
+    -1.182604432106018,
+    0.0
+   ]
+  },
+  "B>A|tinycnn|T4_k10": {
+   "sens": [
+    0.7651592356687898,
+    0.0
+   ],
+   "spec": [
+    0.7153786707882535,
+    0.0
+   ],
+   "ppv": [
+    0.2610124015057989,
+    0.0
+   ],
+   "flag_rate": [
+    0.3205815061963775,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.18675796178343945,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.218193531036377,
+    0.0
+   ]
+  },
+  "B>A|tinycnn|T4_k100": {
+   "sens": [
+    0.8648726114649682,
+    0.0
+   ],
+   "spec": [
+    0.6756646058732612,
+    0.0
+   ],
+   "ppv": [
+    0.20889273942563769,
+    0.0
+   ],
+   "flag_rate": [
+    0.3647855100095329,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.0980477707006369,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.9627722501754761,
+    0.0
+   ]
+  },
+  "B>A|tinycnn|T4_k1000": {
+   "sens": [
+    0.9328980891719746,
+    0.0
+   ],
+   "spec": [
+    0.6033024214322514,
+    0.0
+   ],
+   "ppv": [
+    0.16220932171248859,
+    0.0
+   ],
+   "flag_rate": [
+    0.4368231649189704,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.025608280254777033,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.3462457656860352,
+    0.0
+   ]
+  },
+  "B>A|tinycnn|T4_k25": {
+   "sens": [
+    0.7136305732484076,
+    0.0
+   ],
+   "spec": [
+    0.7842916022668729,
+    0.0
+   ],
+   "ppv": [
+    0.2956694241197564,
+    0.0
+   ],
+   "flag_rate": [
+    0.25296949475691133,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.24037579617834393,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.4087980389595032,
+    0.0
+   ]
+  },
+  "B>A|tinycnn|T4_k250": {
+   "sens": [
+    0.930955414012739,
+    0.0
+   ],
+   "spec": [
+    0.5727047913446678,
+    0.0
+   ],
+   "ppv": [
+    0.16329069691793172,
+    0.0
+   ],
+   "flag_rate": [
+    0.46498570066730216,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.04296815286624201,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.395220398902893,
+    0.0
+   ]
+  },
+  "B>A|tinycnn|T4_k50": {
+   "sens": [
+    0.7737261146496816,
+    0.0
+   ],
+   "spec": [
+    0.7412467800103039,
+    0.0
+   ],
+   "ppv": [
+    0.2561658656132842,
+    0.0
+   ],
+   "flag_rate": [
+    0.2972902764537655,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.18334394904458595,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -0.7572435140609741,
+    0.0
+   ]
+  },
+  "B>A|tinycnn|T4_k500": {
+   "sens": [
+    0.9353503184713376,
+    0.0
+   ],
+   "spec": [
+    0.5864992272024729,
+    0.0
+   ],
+   "ppv": [
+    0.16060731346857124,
+    0.0
+   ],
+   "flag_rate": [
+    0.4525524308865586,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.03258280254777067,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.3462457656860352,
+    0.0
+   ]
+  },
+  "B>A|tinycnn|T5_oracle_labels": {
+   "sens": [
+    0.9235668789808917,
+    0.0
+   ],
+   "spec": [
+    0.613086038124678,
+    0.0
+   ],
+   "ppv": [
+    0.16183035714285715,
+    0.0
+   ],
+   "flag_rate": [
+    0.4270734032411821,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.02643312101910822,
+    0.0
+   ],
+   "pi_hat": [
+    0.07025,
+    0.0
+   ],
+   "threshold": [
+    -1.3462457656860352,
+    0.0
+   ]
+  },
+  "B>B|hrv_hgb|T0_source_threshold": {
+   "sens": [
+    0.9648300117233294,
+    0.0
+   ],
+   "spec": [
+    0.8010803940260566,
+    0.0
+   ],
+   "ppv": [
+    0.5679779158040028,
+    0.0
+   ],
+   "flag_rate": [
+    0.36225,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.014830011723329428,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.051029409406084,
+    0.0
+   ]
+  },
+  "B>B|hrv_lr|T0_source_threshold": {
+   "sens": [
+    0.958968347010551,
+    0.0
+   ],
+   "spec": [
+    0.44804575786463297,
+    0.0
+   ],
+   "ppv": [
+    0.3201565557729941,
+    0.0
+   ],
+   "flag_rate": [
+    0.63875,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.008968347010551048,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -3.8357815742492676,
+    0.0
+   ]
+  },
+  "B>B|resnet1d|T0_source_threshold": {
+   "sens": [
+    0.9460726846424384,
+    0.0
+   ],
+   "spec": [
+    0.894184938036225,
+    0.0
+   ],
+   "ppv": [
+    0.7078947368421052,
+    0.0
+   ],
+   "flag_rate": [
+    0.285,
+    0.0
+   ],
+   "abs_sens_gap": [
+    0.003927315357561523,
+    0.0
+   ],
+   "pi_hat": [
+    NaN,
+    0.0
+   ],
+   "threshold": [
+    -1.4614397287368774,
+    0.0
+   ]
+  }
+ }
+}

@@ -1,0 +1,490 @@
+[
+ {
+  "query_author": "Strodthoff",
+  "query_title": "Deep Learning for ECG Analysis: Benchmarks and Insights from PTB-XL",
+  "match_ratio": 1.0,
+  "verified": true,
+  "title": "Deep Learning for ECG Analysis: Benchmarks and Insights from PTB-XL",
+  "doi": "10.1109/jbhi.2020.3022989",
+  "year": 2021,
+  "venue": "IEEE Journal of Biomedical and Health Informatics",
+  "type": "journal-article",
+  "authors": [
+   "Strodthoff, Nils",
+   "Wagner, Patrick",
+   "Schaeffter, Tobias",
+   "Samek, Wojciech"
+  ],
+  "volume": "25",
+  "pages": "1519-1528"
+ },
+ {
+  "query_author": "Wagner",
+  "query_title": "PTB-XL, a large publicly available electrocardiography dataset",
+  "match_ratio": 1.0,
+  "verified": true,
+  "title": "PTB-XL, a large publicly available electrocardiography dataset",
+  "doi": "10.1038/s41597-020-0495-6",
+  "year": 2020,
+  "venue": "Scientific Data",
+  "type": "journal-article",
+  "authors": [
+   "Wagner, Patrick",
+   "Strodthoff, Nils",
+   "Bousseljot, Ralf-Dieter",
+   "Kreiseler, Dieter",
+   "Lunze, Fatima I.",
+   "Samek, Wojciech",
+   "Schaeffter, Tobias"
+  ],
+  "volume": "7",
+  "pages": null
+ },
+ {
+  "query_author": "Zheng",
+  "query_title": "A 12-lead electrocardiogram database for arrhythmia research covering more than 10,000 patients",
+  "match_ratio": 1.0,
+  "verified": true,
+  "title": "A 12-lead electrocardiogram database for arrhythmia research covering more than 10,000 patients",
+  "doi": "10.1038/s41597-020-0386-x",
+  "year": 2020,
+  "venue": "Scientific Data",
+  "type": "journal-article",
+  "authors": [
+   "Zheng, Jianwei",
+   "Zhang, Jianming",
+   "Danioko, Sidy",
+   "Yao, Hai",
+   "Guo, Hangyuan",
+   "Rakovski, Cyril"
+  ],
+  "volume": "7",
+  "pages": null
+ },
+ {
+  "query_author": "Zheng",
+  "query_title": "Optimal multi-stage arrhythmia classification approach",
+  "match_ratio": 1.0,
+  "verified": true,
+  "title": "Optimal Multi-Stage Arrhythmia Classification Approach",
+  "doi": "10.1038/s41598-020-59821-7",
+  "year": 2020,
+  "venue": "Scientific Reports",
+  "type": "journal-article",
+  "authors": [
+   "Zheng, Jianwei",
+   "Chu, Huimin",
+   "Struppa, Daniele",
+   "Zhang, Jianming",
+   "Yacoub, Sir Magdi",
+   "El-Askary, Hesham",
+   "Chang, Anthony",
+   "Ehwerhemuepha, Louis"
+  ],
+  "volume": "10",
+  "pages": null
+ },
+ {
+  "query_author": "Saerens",
+  "query_title": "Adjusting the Outputs of a Classifier to New a Priori Probabilities: A Simple Procedure",
+  "match_ratio": 0.787,
+  "verified": false,
+  "title": "Adjusting the Outputs of a Classifier to New a\n                    <i>Priori</i>\n                    Probabilities: A Simple Procedure",
+  "doi": "10.1162/089976602753284446",
+  "year": 2002,
+  "venue": "Neural Computation",
+  "type": "journal-article",
+  "authors": [
+   "Saerens, Marco",
+   "Latinne, Patrice",
+   "Decaestecker, Christine"
+  ],
+  "volume": "14",
+  "pages": "21-41"
+ },
+ {
+  "query_author": "Gonzalez-Castro",
+  "query_title": "Class distribution estimation based on the Hellinger distance",
+  "match_ratio": 1.0,
+  "verified": true,
+  "title": "Class distribution estimation based on the Hellinger distance",
+  "doi": "10.1016/j.ins.2012.05.028",
+  "year": 2013,
+  "venue": "Information Sciences",
+  "type": "journal-article",
+  "authors": [
+   "Gonz\u00e1lez-Castro, V\u00edctor",
+   "Alaiz-Rodr\u00edguez, Roc\u00edo",
+   "Alegre, Enrique"
+  ],
+  "volume": "218",
+  "pages": "146-164"
+ },
+ {
+  "query_author": "Li",
+  "query_title": "Adaptive Batch Normalization for practical domain adaptation",
+  "match_ratio": 1.0,
+  "verified": true,
+  "title": "Adaptive Batch Normalization for practical domain adaptation",
+  "doi": "10.1016/j.patcog.2018.03.005",
+  "year": 2018,
+  "venue": "Pattern Recognition",
+  "type": "journal-article",
+  "authors": [
+   "Li, Yanghao",
+   "Wang, Naiyan",
+   "Shi, Jianping",
+   "Hou, Xiaodi",
+   "Liu, Jiaying"
+  ],
+  "volume": "80",
+  "pages": "109-117"
+ },
+ {
+  "query_author": "Ismail Fawaz",
+  "query_title": "InceptionTime: Finding AlexNet for time series classification",
+  "match_ratio": 1.0,
+  "verified": true,
+  "title": "InceptionTime: Finding AlexNet for time series classification",
+  "doi": "10.1007/s10618-020-00710-y",
+  "year": 2020,
+  "venue": "Data Mining and Knowledge Discovery",
+  "type": "journal-article",
+  "authors": [
+   "Ismail Fawaz, Hassan",
+   "Lucas, Benjamin",
+   "Forestier, Germain",
+   "Pelletier, Charlotte",
+   "Schmidt, Daniel F.",
+   "Weber, Jonathan",
+   "Webb, Geoffrey I.",
+   "Idoumghar, Lhassane"
+  ],
+  "volume": "34",
+  "pages": "1936-1962"
+ },
+ {
+  "query_author": "Vickers",
+  "query_title": "Decision curve analysis: a novel method for evaluating prediction models",
+  "match_ratio": 1.0,
+  "verified": true,
+  "title": "Decision Curve Analysis: A Novel Method for Evaluating Prediction Models",
+  "doi": "10.1177/0272989x06295361",
+  "year": 2006,
+  "venue": "Medical Decision Making",
+  "type": "journal-article",
+  "authors": [
+   "Vickers, Andrew J.",
+   "Elkin, Elena B."
+  ],
+  "volume": "26",
+  "pages": "565-574"
+ },
+ {
+  "query_author": "Perez Alday",
+  "query_title": "Classification of 12-lead ECGs: the PhysioNet/Computing in Cardiology Challenge 2020",
+  "match_ratio": 1.0,
+  "verified": true,
+  "title": "Classification of 12-lead ECGs: the PhysioNet/Computing in Cardiology Challenge 2020",
+  "doi": "10.22489/cinc.2020.236",
+  "year": 2020,
+  "venue": "Computing in Cardiology Conference (CinC)",
+  "type": "proceedings-article",
+  "authors": [
+   "Reyna, Matthew",
+   "Andres Perez Alday, Erick",
+   "Gu, Annie",
+   "Liu, Chengyu",
+   "Seyedi, Salman",
+   "Bahrami Rad, Ali",
+   "Elola, Andoni",
+   "Li, Qiao"
+  ],
+  "volume": "47",
+  "pages": null
+ },
+ {
+  "query_author": "Hannun",
+  "query_title": "Cardiologist-level arrhythmia detection and classification in ambulatory electrocardiograms using a deep neural network",
+  "match_ratio": 1.0,
+  "verified": true,
+  "title": "Cardiologist-level arrhythmia detection and classification in ambulatory electrocardiograms using a deep neural network",
+  "doi": "10.1038/s41591-018-0268-3",
+  "year": 2019,
+  "venue": "Nature Medicine",
+  "type": "journal-article",
+  "authors": [
+   "Hannun, Awni Y.",
+   "Rajpurkar, Pranav",
+   "Haghpanahi, Masoumeh",
+   "Tison, Geoffrey H.",
+   "Bourn, Codie",
+   "Turakhia, Mintu P.",
+   "Ng, Andrew Y."
+  ],
+  "volume": "25",
+  "pages": "65-69"
+ },
+ {
+  "query_author": "Attia",
+  "query_title": "An artificial intelligence-enabled ECG algorithm for the identification of patients with atrial fibrillation during sinus rhythm",
+  "match_ratio": 0.842,
+  "verified": false,
+  "title": "An artificial intelligence-enabled ECG algorithm for the identification of patients with atrial fibrillation during sinus rhythm: a retrospective analysis of outcome prediction",
+  "doi": "10.1016/s0140-6736(19)31721-0",
+  "year": 2019,
+  "venue": "The Lancet",
+  "type": "journal-article",
+  "authors": [
+   "Attia, Zachi I",
+   "Noseworthy, Peter A",
+   "Lopez-Jimenez, Francisco",
+   "Asirvatham, Samuel J",
+   "Deshmukh, Abhishek J",
+   "Gersh, Bernard J",
+   "Carter, Rickey E",
+   "Yao, Xiaoxi"
+  ],
+  "volume": "394",
+  "pages": "861-867"
+ },
+ {
+  "query_author": "Ribeiro",
+  "query_title": "Automatic diagnosis of the 12-lead ECG using a deep neural network",
+  "match_ratio": 1.0,
+  "verified": true,
+  "title": "Automatic diagnosis of the 12-lead ECG using a deep neural network",
+  "doi": "10.55277/researchhub.h3vhis4l.1",
+  "year": 2025,
+  "venue": "",
+  "type": "report",
+  "authors": [
+   "Meira Jr, Wagner"
+  ],
+  "volume": null,
+  "pages": null
+ },
+ {
+  "query_author": "Finlayson",
+  "query_title": "The Clinician and Dataset Shift in Artificial Intelligence",
+  "match_ratio": 1.0,
+  "verified": true,
+  "title": "The Clinician and Dataset Shift in Artificial Intelligence",
+  "doi": "10.1056/nejmc2104626",
+  "year": 2021,
+  "venue": "New England Journal of Medicine",
+  "type": "journal-article",
+  "authors": [
+   "Finlayson, Samuel G.",
+   "Subbaswamy, Adarsh",
+   "Singh, Karandeep",
+   "Bowers, John",
+   "Kupke, Annabel",
+   "Zittrain, Jonathan",
+   "Kohane, Isaac S.",
+   "Saria, Suchi"
+  ],
+  "volume": "385",
+  "pages": "283-286"
+ },
+ {
+  "query_author": "Goldberger",
+  "query_title": "PhysioBank, PhysioToolkit, and PhysioNet: components of a new research resource for complex physiologic signals",
+  "match_ratio": 0.627,
+  "verified": false,
+  "title": "PhysioNet: an NIH research resource for complex signals",
+  "doi": "10.1016/j.jelectrocard.2003.09.038",
+  "year": 2003,
+  "venue": "Journal of Electrocardiology",
+  "type": "journal-article",
+  "authors": [
+   "Costa, Madalena",
+   "Moody, George B.",
+   "Henry, Isaac",
+   "Goldberger, Ary L."
+  ],
+  "volume": "36",
+  "pages": "139-144"
+ },
+ {
+  "query_author": "Hindricks",
+  "query_title": "2020 ESC Guidelines for the diagnosis and management of atrial fibrillation",
+  "match_ratio": 0.954,
+  "verified": true,
+  "title": "The 2020 ESC Guidelines on the Diagnosis and Management of Atrial Fibrillation",
+  "doi": "10.15420/aer.2021.07",
+  "year": 2021,
+  "venue": "Arrhythmia &amp; Electrophysiology Review",
+  "type": "journal-article",
+  "authors": [
+   "Kotalczyk, Agnieszka",
+   "Lip, Gregory YH",
+   "Calkins, Hugh"
+  ],
+  "volume": "10",
+  "pages": "65-67"
+ },
+ {
+  "query_author": "Van Calster",
+  "query_title": "Calibration: the Achilles heel of predictive analytics",
+  "match_ratio": 1.0,
+  "verified": true,
+  "title": "Calibration: the Achilles heel of predictive analytics",
+  "doi": "10.1186/s12916-019-1466-7",
+  "year": 2019,
+  "venue": "BMC Medicine",
+  "type": "journal-article",
+  "authors": [
+   ", ",
+   "Van Calster, Ben",
+   "McLernon, David J.",
+   "van Smeden, Maarten",
+   "Wynants, Laure",
+   "Steyerberg, Ewout W."
+  ],
+  "volume": "17",
+  "pages": null
+ },
+ {
+  "query_author": "Naderi",
+  "query_title": "Deep learning to predict left ventricular hypertrophy from the electrocardiogram",
+  "match_ratio": 1.0,
+  "verified": true,
+  "title": "Deep learning to predict left ventricular hypertrophy from the electrocardiogram",
+  "doi": "10.1093/europace/euag015",
+  "year": 2026,
+  "venue": "Europace",
+  "type": "journal-article",
+  "authors": [
+   "Naderi, Hafiz",
+   "Kaplan, Thomas",
+   "van Duijvenboden, Stefan",
+   "Pujadas, Esmeralda Ruiz",
+   "Aung, Nay",
+   "Anwar A Chahal, C",
+   "Lekadir, Karim",
+   "Chamling, Bishwas"
+  ],
+  "volume": "28",
+  "pages": null
+ },
+ {
+  "query_author": "Kingma",
+  "query_title": "Adam: a method for stochastic optimization",
+  "match_ratio": 0.863,
+  "verified": true,
+  "title": "madgrad: 'MADGRAD' Method for Stochastic Optimization",
+  "doi": "10.32614/cran.package.madgrad",
+  "year": 2021,
+  "venue": "CRAN: Contributed Packages",
+  "type": "dataset",
+  "authors": [
+   "Falbel, Daniel"
+  ],
+  "volume": null,
+  "pages": null
+ },
+ {
+  "query_author": "Loshchilov",
+  "query_title": "Decoupled weight decay regularization",
+  "match_ratio": 0.53,
+  "verified": false,
+  "title": "Understanding Decoupled and Early Weight Decay",
+  "doi": "10.1609/aaai.v35i8.16837",
+  "year": 2021,
+  "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "type": "journal-article",
+  "authors": [
+   "Bjorck, Johan",
+   "Weinberger, Kilian Q.",
+   "Gomes, Carla"
+  ],
+  "volume": "35",
+  "pages": "6777-6785"
+ },
+ {
+  "query_author": "Efron",
+  "query_title": "Bootstrap methods: another look at the jackknife",
+  "match_ratio": 1.0,
+  "verified": true,
+  "title": "Bootstrap Methods: Another Look at the Jackknife",
+  "doi": "10.1007/978-0-387-75692-9_9",
+  "year": null,
+  "venue": "Springer Series in Statistics",
+  "type": "book-chapter",
+  "authors": [
+   "Hinkley, David"
+  ],
+  "volume": null,
+  "pages": "178-206"
+ },
+ {
+  "query_author": "Holm",
+  "query_title": "A simple sequentially rejective multiple test procedure",
+  "match_ratio": 0.8,
+  "verified": false,
+  "title": "An Improved Sequentially Rejective Bonferroni Test Procedure",
+  "doi": "10.2307/2531823",
+  "year": 1987,
+  "venue": "Biometrics",
+  "type": "journal-article",
+  "authors": [
+   "Holland, Burt S.",
+   "Copenhaver, Margaret DiPonzio"
+  ],
+  "volume": "43",
+  "pages": "417"
+ },
+ {
+  "query_author": "Guo",
+  "query_title": "On calibration of modern neural networks",
+  "match_ratio": 0.681,
+  "verified": false,
+  "title": "Sensor calibration using artificial neural networks",
+  "doi": "10.1109/ijcnn.1989.118324",
+  "year": 1989,
+  "venue": "International Joint Conference on Neural Networks",
+  "type": "proceedings-article",
+  "authors": [
+   "Masory, ",
+   "Aguirre, "
+  ],
+  "volume": null,
+  "pages": "577 vol.2"
+ },
+ {
+  "query_author": "Lipton",
+  "query_title": "Detecting and Correcting for Label Shift with Black Box Predictors",
+  "match_ratio": 0.786,
+  "verified": false,
+  "title": "Detecting Covariate Shift with Black Box Predictors",
+  "doi": "10.1109/ict.2019.8798827",
+  "year": 2019,
+  "venue": "2019 26th International Conference on Telecommunications (ICT)",
+  "type": "proceedings-article",
+  "authors": [
+   "Alberge, Florence",
+   "Feutry, Cl\u00e9ment",
+   "Duhamel, Pierre",
+   "Piantanida, Pablo"
+  ],
+  "volume": null,
+  "pages": "324-329"
+ },
+ {
+  "query_author": "Alexandari",
+  "query_title": "Maximum Likelihood with Bias-Corrected Calibration is Hard-To-Beat at Label Shift Adaptation",
+  "match_ratio": 0.514,
+  "verified": false,
+  "title": "BIAS-CORRECTED MAXIMUM LIKELIHOOD ESTIMATION AND TWO-PARAMETER LINDLEY DISTRIBUTION",
+  "doi": "10.17654/as058020137",
+  "year": 2019,
+  "venue": "Advances and Applications in Statistics",
+  "type": "journal-article",
+  "authors": [
+   "Amer, Yasser M."
+  ],
+  "volume": "58",
+  "pages": "137-158"
+ }
+]

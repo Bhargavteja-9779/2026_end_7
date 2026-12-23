@@ -1,0 +1,168 @@
+[
+ {
+  "key": "Attia2019",
+  "doi": "10.1016/S0140-6736(19)31721-0",
+  "verified": false,
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "key": "Ribeiro2020",
+  "doi": "10.1038/s41467-020-15432-4",
+  "title": "Automatic diagnosis of the 12-lead ECG using a deep neural network",
+  "year": 2020,
+  "venue": "Nature Communications",
+  "volume": "11",
+  "pages": null,
+  "authors": [
+   "Ribeiro, Ant\u00f4nio H.",
+   "Ribeiro, Manoel Horta",
+   "Paix\u00e3o, Gabriela M. M.",
+   "Oliveira, Derick M.",
+   "Gomes, Paulo R.",
+   "Canazart, J\u00e9ssica A.",
+   "Ferreira, Milton P. S.",
+   "Andersson, Carl R."
+  ],
+  "verified": true
+ },
+ {
+  "key": "Hindricks2021",
+  "doi": "10.1093/eurheartj/ehaa612",
+  "title": "2020 ESC Guidelines for the diagnosis and management of atrial fibrillation developed in collaboration with the European Association for Cardio-Thoracic Surgery (EACTS)",
+  "year": 2020,
+  "venue": "European Heart Journal",
+  "volume": "42",
+  "pages": "373-498",
+  "authors": [
+   "Hindricks, Gerhard",
+   "Potpara, Tatjana",
+   "Dagres, Nikolaos",
+   "Arbelo, Elena",
+   "Bax, Jeroen J",
+   "Blomstr\u00f6m-Lundqvist, Carina",
+   "Boriani, Giuseppe",
+   "Castella, Manuel"
+  ],
+  "verified": true
+ },
+ {
+  "key": "Efron1979",
+  "doi": "10.1214/aos/1176344552",
+  "verified": false,
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "key": "Holm1979",
+  "doi": "10.2307/4615733",
+  "verified": false,
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "key": "Goldberger2000",
+  "doi": "10.1161/01.CIR.101.23.e215",
+  "title": "PhysioBank, PhysioToolkit, and PhysioNet",
+  "year": 2000,
+  "venue": "Circulation",
+  "volume": "101",
+  "pages": null,
+  "authors": [
+   "Goldberger, Ary L.",
+   "Amaral, Luis A. N.",
+   "Glass, Leon",
+   "Hausdorff, Jeffrey M.",
+   "Ivanov, Plamen Ch.",
+   "Mark, Roger G.",
+   "Mietus, Joseph E.",
+   "Moody, George B."
+  ],
+  "verified": true
+ },
+ {
+  "key": "Saerens2002",
+  "doi": "10.1162/089976602753284446",
+  "title": "Adjusting the Outputs of a Classifier to New a\n                    <i>Priori</i>\n                    Probabilities: A Simple Procedure",
+  "year": 2002,
+  "venue": "Neural Computation",
+  "volume": "14",
+  "pages": "21-41",
+  "authors": [
+   "Saerens, Marco",
+   "Latinne, Patrice",
+   "Decaestecker, Christine"
+  ],
+  "verified": true
+ },
+ {
+  "key": "Kingma2015",
+  "arxiv": "1412.6980",
+  "title": "Adam: A Method for Stochastic Optimization",
+  "year": 2014,
+  "authors": [
+   "Diederik P. Kingma",
+   "Jimmy Ba"
+  ],
+  "verified": true
+ },
+ {
+  "key": "Loshchilov2019",
+  "arxiv": "1711.05101",
+  "title": "Decoupled Weight Decay Regularization",
+  "year": 2017,
+  "authors": [
+   "Ilya Loshchilov",
+   "Frank Hutter"
+  ],
+  "verified": true
+ },
+ {
+  "key": "Guo2017",
+  "arxiv": "1706.04599",
+  "title": "On Calibration of Modern Neural Networks",
+  "year": 2017,
+  "authors": [
+   "Chuan Guo",
+   "Geoff Pleiss",
+   "Yu Sun",
+   "Kilian Q. Weinberger"
+  ],
+  "verified": true
+ },
+ {
+  "key": "Lipton2018",
+  "arxiv": "1802.03916",
+  "title": "Detecting and Correcting for Label Shift with Black Box Predictors",
+  "year": 2018,
+  "authors": [
+   "Zachary C. Lipton",
+   "Yu-Xiang Wang",
+   "Alex Smola"
+  ],
+  "verified": true
+ },
+ {
+  "key": "Alexandari2020",
+  "arxiv": "1901.06852",
+  "title": "Maximum Likelihood with Bias-Corrected Calibration is Hard-To-Beat at Label Shift Adaptation",
+  "year": 2019,
+  "authors": [
+   "Amr Alexandari",
+   "Anshul Kundaje",
+   "Avanti Shrikumar"
+  ],
+  "verified": true
+ },
+ {
+  "key": "Xu2026",
+  "arxiv": "2612.31938",
+  "title": "Complementary Measurement Knowledge for Label-Efficient Cross-Hospital Adaptation of ECG Classifiers",
+  "year": 2026,
+  "authors": [
+   "Pengyao Xu",
+   "Guochao Sun",
+   "Chong Di",
+   "He Zhang",
+   "Xungang Gu"
+  ],
+  "verified": true
+ }
+]

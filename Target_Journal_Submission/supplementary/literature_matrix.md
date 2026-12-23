@@ -1,0 +1,28 @@
+# Literature matrix (abstract-level; full texts were NOT read)
+
+Only facts stated in the abstract/metadata retrieved through OpenAlex, arXiv or Crossref are entered. Cells marked "n/e" (not extracted) were not verified and are deliberately left empty rather than guessed.
+Raw abstracts: `prior_art_abstracts.json`; bibliographic verification: `references_verified.json`, `references_verified_pass2.json`.
+
+| Paper (year, venue) | Problem | Data (as stated in abstract) | Method | Evaluation emphasis | Code | Gap relative to this study |
+|---|---|---|---|---|---|---|
+| Strodthoff et al. 2021, IEEE JBHI (10.1109/jbhi.2020.3022989) | Benchmarks on PTB-XL for ECG statement prediction, age, sex | PTB-XL | Deep time-series classifiers | Benchmark comparability within PTB-XL | n/e | Single dataset; no cross-site operating-point transport |
+| Wagner et al. 2020, Sci Data (10.1038/s41597-020-0495-6) | Dataset descriptor | PTB-XL | – | – | – | – |
+| Zheng et al. 2020, Sci Data (10.1038/s41597-020-0386-x); Zheng et al. 2020, Sci Rep (10.1038/s41598-020-59821-7) | Dataset descriptor; multi-stage arrhythmia classification | Chapman-Shaoxing (+Ningbo) | – | – | – | – |
+| Hannun et al. 2019, Nat Med; Ribeiro et al. 2020, Nat Commun | Large-scale deep ECG classifiers (single-lead ambulatory; 12-lead, >2 M exams) | Proprietary cohorts | DNN | Expert-level accuracy vs clinicians | n/e | Not about transport of a fixed operating point |
+| Multi-source cross-validation, Comput Biol Med 2024 (10.1016/j.compbiomed.2024.109271) | Within-source CV is over-optimistic for a new hospital | Multi-source clinical ECG | Source-level cross-validation | Estimation of deployment accuracy | n/e | Concerns *estimating* accuracy, not *repairing* the operating point |
+| ECG heartbeat classification under dataset shift, J Intell Med Healthc 2022 | Test-time adaptation for heartbeat classification | n/e | TTA | n/e | n/e | Heartbeat-level, not 12-lead AF/AFL operating point |
+| TTA for ECG via SQI-gated self-training, LNCS 2026 (10.1007/978-3-032-38260-3_55) | TTA for ECG | n/e (abstract unavailable) | SQI-gated self-training | n/e | n/e | Model adaptation; no prevalence/operating-point analysis verified |
+| Unified multi-dataset training, Sensors 2026 (10.3390/s26061830) | AF detection generalisation across datasets | multiple AF datasets | Supervised contrastive learning + layer-wise norm | Cross-dataset robustness | n/e | Requires multi-dataset *training*; no label-free deployment repair |
+| Cross-dataset augmentation for flutter, Sensors 2026 (10.3390/s26247979) | External atrial-flutter detection with heterogeneous label spaces | PTB-XL, SPH; 7–16 positives in val/test | Donor-data augmentation | External generalisation of a rare rhythm | n/e | Rare-class training augmentation |
+| Xu et al. 2026, arXiv:2612.31938 | Deployed 12-lead classifiers lose sensitivity at new hospitals; false-alarm budget | Development and locked independent hospitals (details n/e) | Label-efficient adaptation using automatic physiological measurements | Sensitivity under per-finding false-alarm budget | n/e | **Closest prior art.** Multi-finding, uses local labels (label-efficient); no label-free prevalence-based threshold repair and no decomposition of transfer loss verified in the abstract |
+| Saerens et al. 2002 (10.1162/089976602753284446); Lipton et al. 2018 (arXiv:1802.03916); Alexandari et al. 2020 (arXiv:1901.06852) | Prior (label) shift correction without target labels | generic | EM prior update; BBSE; bias-corrected calibration + EM | Prevalence estimation, accuracy | n/e | General ML; not evaluated for ECG operating points |
+| RLSbench 2023 (arXiv:2302.03020) | Sensitivity of label-shift methods to conditional-shift (relaxed label shift) | >500 shift pairs: vision, tabular, language | Benchmark | Domain adaptation under label proportion shift | n/e | No biosignal/ECG pairs stated in abstract |
+| LaSCal 2024 (NeurIPS); Calibration-quantification-accuracy 2025 (arXiv:2505.11380) | Label-free calibration / quantification under shift | generic | Estimators | – | n/e | General ML |
+| Li et al. 2018 AdaBN (10.1016/j.patcog.2018.03.005) | BN statistic adaptation for domain shift | image | AdaBN | – | – | Used as a component (T1) |
+| Naderi et al. 2026, Europace (10.1093/europace/euag015); QTcNet 2025, Europace (10.1093/europace/euaf274) | Examples of ECG deep learning with external evaluation in the target journal | UK Biobank + SHIP; multiple QTc datasets | CNN | External testing | n/e | Evidence of journal scope; different tasks |
+
+## Identified gaps (stated narrowly)
+* **What exists:** high within-dataset AF accuracy; evidence that single-source evaluation is optimistic; generic label-shift estimators; cross-hospital adaptation using local labels.
+* **What was not found in the sources examined (not a claim that nothing exists):** a pre-specified, patient-disjoint, two-direction public-data study that (i) decomposes the transfer of a *screening operating point* into prevalence versus conditional shift, (ii) tests whether *label-free* prevalence-based threshold repair restores the target sensitivity, and (iii) compares it with the number of local labels needed.
+* **Methodological gap:** operating-point transport rarely reported with CIs across seeds; **statistical-validation gap:** few paired bootstrap comparisons of deployment strategies; **reproducibility gap:** code + exact splits released here.
+* **Search limits:** OpenAlex/PubMed/arXiv/Crossref keyword searches (2019–2026), not systematic review methodology; Google Scholar, IEEE Xplore and ACM DL could not be queried directly from this environment; patents were not searched.

@@ -1,0 +1,642 @@
+{
+ "Brief Bioinform": {
+  "total": 699,
+  "n": 300,
+  "p25": 91.75,
+  "median": 127.0,
+  "p75": 176.0,
+  "frac_le72": 0.11666666666666667
+ },
+ "Bioinformatics": {
+  "total": 1101,
+  "n": 300,
+  "p25": 132.75,
+  "median": 164.0,
+  "p75": 216.0,
+  "frac_le72": 0.006666666666666667
+ },
+ "J Am Med Inform Assoc": {
+  "total": 276,
+  "n": 269,
+  "p25": 94.0,
+  "median": 124.0,
+  "p75": 167.0,
+  "frac_le72": 0.11152416356877323
+ },
+ "Gigascience": {
+  "total": 114,
+  "n": 108,
+  "p25": 135.0,
+  "median": 198.0,
+  "p75": 252.0,
+  "frac_le72": 0.1111111111111111
+ },
+ "Europace": {
+  "total": 202,
+  "n": 185,
+  "p25": 54.0,
+  "median": 76.0,
+  "p75": 96.0,
+  "frac_le72": 0.4540540540540541
+ },
+ "Eur Heart J Digit Health": {
+  "total": 213,
+  "n": 206,
+  "p25": 91.5,
+  "median": 118.0,
+  "p75": 162.5,
+  "frac_le72": 0.10194174757281553
+ },
+ "Natl Sci Rev": {
+  "total": 632,
+  "n": 259,
+  "p25": 90.0,
+  "median": 124.0,
+  "p75": 158.5,
+  "frac_le72": 0.138996138996139
+ },
+ "PNAS Nexus": {
+  "total": 520,
+  "n": 287,
+  "p25": 112.5,
+  "median": 173.0,
+  "p75": 237.5,
+  "frac_le72": 0.12195121951219512
+ },
+ "Nucleic Acids Res": {
+  "total": 1798,
+  "n": 298,
+  "p25": 39.0,
+  "median": 67.5,
+  "p75": 186.25,
+  "frac_le72": 0.5302013422818792
+ },
+ "Sleep": {
+  "total": 335,
+  "n": 298,
+  "p25": 105.0,
+  "median": 137.0,
+  "p75": 175.75,
+  "frac_le72": 0.06040268456375839
+ },
+ "J Comput Des Eng": {
+  "total": 0,
+  "n": 0
+ },
+ "Physiol Meas": {
+  "total": 230,
+  "n": 216,
+  "p25": 99.0,
+  "median": 131.0,
+  "p75": 172.25,
+  "frac_le72": 0.10185185185185185
+ },
+ "Comput Biol Med": {
+  "total": 760,
+  "n": 300,
+  "p25": 77.0,
+  "median": 117.5,
+  "p75": 185.75,
+  "frac_le72": 0.22
+ },
+ "Comput Methods Programs Biomed": {
+  "total": 622,
+  "n": 300,
+  "p25": 139.75,
+  "median": 194.0,
+  "p75": 258.25,
+  "frac_le72": 0.03333333333333333
+ },
+ "Artif Intell Med": {
+  "total": 198,
+  "n": 198,
+  "p25": 157.5,
+  "median": 250.0,
+  "p75": 364.25,
+  "frac_le72": 0.0
+ },
+ "Biomed Signal Process Control": {
+  "total": 8,
+  "n": 0
+ },
+ "Neural Netw": {
+  "total": 2110,
+  "n": 300,
+  "p25": 169.0,
+  "median": 220.0,
+  "p75": 295.0,
+  "frac_le72": 0.006666666666666667
+ },
+ "IEEE J Biomed Health Inform": {
+  "total": 1669,
+  "n": 0
+ },
+ "IEEE Trans Neural Syst Rehabil Eng": {
+  "total": 424,
+  "n": 0
+ },
+ "NPJ Digit Med": {
+  "total": 1070,
+  "n": 300,
+  "p25": 141.75,
+  "median": 195.5,
+  "p75": 262.0,
+  "frac_le72": 0.023333333333333334
+ },
+ "Sci Rep": {
+  "total": 42991,
+  "n": 269,
+  "p25": 96.0,
+  "median": 146.0,
+  "p75": 223.0,
+  "frac_le72": 0.13382899628252787
+ },
+ "iScience": {
+  "total": 4454,
+  "n": 289,
+  "p25": 137.0,
+  "median": 199.0,
+  "p75": 286.0,
+  "frac_le72": 0.020761245674740483
+ },
+ "Patterns (N Y)": {
+  "total": 137,
+  "n": 102,
+  "p25": 130.5,
+  "median": 167.0,
+  "p75": 209.0,
+  "frac_le72": 0.029411764705882353
+ },
+ "Int J Med Inform": {
+  "total": 471,
+  "n": 300,
+  "p25": 60.75,
+  "median": 89.5,
+  "p75": 149.0,
+  "frac_le72": 0.35333333333333333
+ },
+ "J Biomed Inform": {
+  "total": 203,
+  "n": 203,
+  "p25": 115.5,
+  "median": 149.0,
+  "p75": 184.5,
+  "frac_le72": 0.029556650246305417
+ },
+ "Database (Oxford)": {
+  "total": 79,
+  "n": 79,
+  "p25": 130.0,
+  "median": 166.0,
+  "p75": 223.5,
+  "frac_le72": 0.012658227848101266
+ },
+ "Health Inf Sci Syst": {
+  "total": 166,
+  "n": 165,
+  "p25": 98.0,
+  "median": 172.0,
+  "p75": 288.0,
+  "frac_le72": 0.10909090909090909
+ },
+ "J Neural Eng": {
+  "total": 423,
+  "n": 275,
+  "p25": 108.0,
+  "median": 136.0,
+  "p75": 189.0,
+  "frac_le72": 0.06909090909090909
+ },
+ "Comput Struct Biotechnol J": {
+  "total": 442,
+  "n": 300,
+  "p25": 64.0,
+  "median": 92.5,
+  "p75": 123.0,
+  "frac_le72": 0.3333333333333333
+ },
+ "Commun Med (Lond)": {
+  "total": 722,
+  "n": 300,
+  "p25": 186.75,
+  "median": 255.0,
+  "p75": 345.0,
+  "frac_le72": 0.016666666666666666
+ },
+ "BMC Med Inform Decis Mak": {
+  "total": 573,
+  "n": 300,
+  "p25": 106.0,
+  "median": 177.5,
+  "p75": 331.25,
+  "frac_le72": 0.1
+ },
+ "J Med Internet Res": {
+  "total": 1423,
+  "n": 297,
+  "p25": 72.0,
+  "median": 137.0,
+  "p75": 202.0,
+  "frac_le72": 0.25252525252525254
+ },
+ "Int J Surg": {
+  "total": 922,
+  "n": 297,
+  "p25": 104.0,
+  "median": 132.0,
+  "p75": 163.0,
+  "frac_le72": 0.07744107744107744
+ },
+ "Sci Data": {
+  "total": 2361,
+  "n": 300,
+  "p25": 129.75,
+  "median": 175.5,
+  "p75": 233.25,
+  "frac_le72": 0.04
+ },
+ "J Big Data": {
+  "total": 5,
+  "n": 4
+ },
+ "Eur Heart J": {
+  "total": 386,
+  "n": 275,
+  "p25": 163.0,
+  "median": 211.0,
+  "p75": 269.5,
+  "frac_le72": 0.07272727272727272
+ },
+ "Cardiovasc Res": {
+  "total": 224,
+  "n": 189,
+  "p25": 144.0,
+  "median": 210.0,
+  "p75": 279.0,
+  "frac_le72": 0.12169312169312169
+ },
+ "Eur J Prev Cardiol": {
+  "total": 511,
+  "n": 156,
+  "p25": 95.5,
+  "median": 122.5,
+  "p75": 178.25,
+  "frac_le72": 0.11538461538461539
+ },
+ "Eur Heart J Cardiovasc Imaging": {
+  "total": 163,
+  "n": 135,
+  "p25": 69.0,
+  "median": 105.0,
+  "p75": 167.5,
+  "frac_le72": 0.2814814814814815
+ },
+ "Age Ageing": {
+  "total": 294,
+  "n": 293,
+  "p25": 88.0,
+  "median": 111.0,
+  "p75": 143.0,
+  "frac_le72": 0.11262798634812286
+ },
+ "Brain": {
+  "total": 484,
+  "n": 157,
+  "p25": 136.0,
+  "median": 170.0,
+  "p75": 220.0,
+  "frac_le72": 0.044585987261146494
+ },
+ "Brain Commun": {
+  "total": 554,
+  "n": 291,
+  "p25": 175.0,
+  "median": 230.0,
+  "p75": 288.5,
+  "frac_le72": 0.006872852233676976
+ },
+ "Mol Biol Evol": {
+  "total": 408,
+  "n": 277,
+  "p25": 111.0,
+  "median": 159.0,
+  "p75": 209.0,
+  "frac_le72": 0.08303249097472924
+ },
+ "Protein Cell": {
+  "total": 70,
+  "n": 70,
+  "p25": 69.25,
+  "median": 104.5,
+  "p75": 167.5,
+  "frac_le72": 0.2857142857142857
+ },
+ "Hortic Res": {
+  "total": 415,
+  "n": 279,
+  "p25": 106.0,
+  "median": 136.0,
+  "p75": 171.0,
+  "frac_le72": 0.03942652329749104
+ },
+ "Clin Chem": {
+  "total": 94,
+  "n": 94,
+  "p25": 81.5,
+  "median": 113.5,
+  "p75": 129.75,
+  "frac_le72": 0.13829787234042554
+ },
+ "Clin Kidney J": {
+  "total": 328,
+  "n": 284,
+  "p25": 77.5,
+  "median": 118.5,
+  "p75": 162.0,
+  "frac_le72": 0.22535211267605634
+ },
+ "Nephrol Dial Transplant": {
+  "total": 266,
+  "n": 100,
+  "p25": 65.75,
+  "median": 102.5,
+  "p75": 146.5,
+  "frac_le72": 0.28
+ },
+ "J Clin Endocrinol Metab": {
+  "total": 728,
+  "n": 300,
+  "p25": 72.0,
+  "median": 95.5,
+  "p75": 121.25,
+  "frac_le72": 0.2633333333333333
+ },
+ "Rheumatology (Oxford)": {
+  "total": 766,
+  "n": 299,
+  "p25": 98.5,
+  "median": 131.0,
+  "p75": 171.5,
+  "frac_le72": 0.07023411371237458
+ },
+ "J Adv Res": {
+  "total": 1144,
+  "n": 300,
+  "p25": 132.0,
+  "median": 187.0,
+  "p75": 249.25,
+  "frac_le72": 0.016666666666666666
+ },
+ "Research (Wash D C)": {
+  "total": 444,
+  "n": 300,
+  "p25": 61.0,
+  "median": 86.5,
+  "p75": 122.0,
+  "frac_le72": 0.4
+ },
+ "Cyborg Bionic Syst": {
+  "total": 75,
+  "n": 75,
+  "p25": 82.5,
+  "median": 113.0,
+  "p75": 153.5,
+  "frac_le72": 0.18666666666666668
+ },
+ "Health Data Sci": {
+  "total": 29,
+  "n": 29,
+  "p25": 134.0,
+  "median": 247.0,
+  "p75": 303.0,
+  "frac_le72": 0.034482758620689655
+ },
+ "Bioinform Adv": {
+  "total": 428,
+  "n": 296,
+  "p25": 97.0,
+  "median": 130.0,
+  "p75": 163.25,
+  "frac_le72": 0.12837837837837837
+ },
+ "NAR Genom Bioinform": {
+  "total": 233,
+  "n": 227,
+  "p25": 111.0,
+  "median": 151.0,
+  "p75": 196.5,
+  "frac_le72": 0.07488986784140969
+ },
+ "J Infect Dis": {
+  "total": 775,
+  "n": 299,
+  "p25": 82.5,
+  "median": 112.0,
+  "p75": 147.5,
+  "frac_le72": 0.17391304347826086
+ },
+ "Heart Rhythm": {
+  "total": 730,
+  "n": 300,
+  "p25": 55.75,
+  "median": 88.5,
+  "p75": 118.25,
+  "frac_le72": 0.36666666666666664
+ },
+ "Int J Cardiol": {
+  "total": 641,
+  "n": 300,
+  "p25": 60.75,
+  "median": 86.0,
+  "p75": 118.25,
+  "frac_le72": 0.37
+ },
+ "Comput Biol Chem": {
+  "total": 1028,
+  "n": 300,
+  "p25": 68.75,
+  "median": 97.5,
+  "p75": 139.0,
+  "frac_le72": 0.29
+ },
+ "Cardiovasc Digit Health J": {
+  "total": 0,
+  "n": 0
+ },
+ "Lancet Digit Health": {
+  "total": 62,
+  "n": 62,
+  "p25": 266.5,
+  "median": 355.0,
+  "p75": 406.0,
+  "frac_le72": 0.0
+ },
+ "Insights Imaging": {
+  "total": 357,
+  "n": 300,
+  "p25": 122.0,
+  "median": 165.0,
+  "p75": 214.5,
+  "frac_le72": 0.056666666666666664
+ },
+ "Eur Radiol": {
+  "total": 905,
+  "n": 300,
+  "p25": 113.75,
+  "median": 143.0,
+  "p75": 188.25,
+  "frac_le72": 0.04
+ },
+ "Radiol Artif Intell": {
+  "total": 69,
+  "n": 0
+ },
+ "Comput Med Imaging Graph": {
+  "total": 190,
+  "n": 190,
+  "p25": 107.25,
+  "median": 159.5,
+  "p75": 221.0,
+  "frac_le72": 0.06842105263157895
+ },
+ "Med Image Anal": {
+  "total": 639,
+  "n": 300,
+  "p25": 168.75,
+  "median": 230.5,
+  "p75": 307.0,
+  "frac_le72": 0.0033333333333333335
+ },
+ "Ecotoxicol Environ Saf": {
+  "total": 1935,
+  "n": 300,
+  "p25": 93.0,
+  "median": 124.0,
+  "p75": 176.25,
+  "frac_le72": 0.09666666666666666
+ },
+ "Spectrochim Acta A Mol Biomol Spectrosc": {
+  "total": 2799,
+  "n": 300,
+  "p25": 56.75,
+  "median": 78.0,
+  "p75": 110.5,
+  "frac_le72": 0.46
+ },
+ "Food Chem": {
+  "total": 6671,
+  "n": 300,
+  "p25": 144.0,
+  "median": 189.0,
+  "p75": 237.0,
+  "frac_le72": 0.01
+ },
+ "Environ Int": {
+  "total": 804,
+  "n": 299,
+  "p25": 89.0,
+  "median": 114.0,
+  "p75": 149.0,
+  "frac_le72": 0.09698996655518395
+ },
+ "J Cardiovasc Electrophysiol": {
+  "total": 396,
+  "n": 300,
+  "p25": 72.0,
+  "median": 105.5,
+  "p75": 141.0,
+  "frac_le72": 0.25333333333333335
+ },
+ "JACC Clin Electrophysiol": {
+  "total": 245,
+  "n": 245,
+  "p25": 85.0,
+  "median": 124.0,
+  "p75": 170.0,
+  "frac_le72": 0.17959183673469387
+ },
+ "Circ Arrhythm Electrophysiol": {
+  "total": 100,
+  "n": 0
+ },
+ "Heart": {
+  "total": 249,
+  "n": 243,
+  "p25": 113.0,
+  "median": 150.0,
+  "p75": 192.0,
+  "frac_le72": 0.06995884773662552
+ },
+ "Open Heart": {
+  "total": 275,
+  "n": 272,
+  "p25": 47.75,
+  "median": 66.0,
+  "p75": 103.25,
+  "frac_le72": 0.5588235294117647
+ },
+ "Ann Noninvasive Electrocardiol": {
+  "total": 74,
+  "n": 74,
+  "p25": 76.5,
+  "median": 118.0,
+  "p75": 207.75,
+  "frac_le72": 0.20270270270270271
+ },
+ "J Electrocardiol": {
+  "total": 223,
+  "n": 223,
+  "p25": 47.5,
+  "median": 76.0,
+  "p75": 117.5,
+  "frac_le72": 0.47085201793721976
+ },
+ "Cardiovasc Diabetol": {
+  "total": 396,
+  "n": 300,
+  "p25": 48.0,
+  "median": 64.5,
+  "p75": 92.25,
+  "frac_le72": 0.5966666666666667
+ },
+ "Eur Heart J Qual Care Clin Outcomes": {
+  "total": 141,
+  "n": 137,
+  "p25": 71.0,
+  "median": 102.0,
+  "p75": 133.0,
+  "frac_le72": 0.27007299270072993
+ },
+ "Eur Heart J Acute Cardiovasc Care": {
+  "total": 89,
+  "n": 73,
+  "p25": 67.0,
+  "median": 105.0,
+  "p75": 144.0,
+  "frac_le72": 0.3150684931506849
+ },
+ "Eur Heart J Cardiovasc Pharmacother": {
+  "total": 52,
+  "n": 52,
+  "p25": 62.5,
+  "median": 78.5,
+  "p75": 113.75,
+  "frac_le72": 0.36538461538461536
+ },
+ "JAMIA Open": {
+  "total": 302,
+  "n": 291,
+  "p25": 85.0,
+  "median": 157.0,
+  "p75": 242.5,
+  "frac_le72": 0.17869415807560138
+ },
+ "Heart Rhythm O2": {
+  "total": 229,
+  "n": 11,
+  "p25": 48.0,
+  "median": 53.0,
+  "p75": 72.5,
+  "frac_le72": 0.7272727272727273
+ }
+}

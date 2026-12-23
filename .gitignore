@@ -1,0 +1,8 @@
+data_raw/
+Target_Journal_Submission/code/data/cache/
+Target_Journal_Submission/code/data/cache_quick/
+Target_Journal_Submission/code/results/*/checkpoints/
+Target_Journal_Submission/code/results/*/logits/
+__pycache__/
+.pytest_cache/
+*.pyc

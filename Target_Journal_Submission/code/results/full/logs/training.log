@@ -1,0 +1,47 @@
+05:23:34 mode=full jobs=76
+05:23:47 [1/76] A>B hrv_lr s11 done in 13s
+05:23:47 [2/76] A>B hrv_lr s22 done in 0s
+05:23:47 [3/76] A>B hrv_lr s33 done in 0s
+05:23:48 [4/76] A>B hrv_hgb s11 done in 0s
+05:23:48 [5/76] A>B hrv_hgb s22 done in 0s
+05:23:48 [6/76] A>B hrv_hgb s33 done in 0s
+05:23:48 [7/76] B>A hrv_lr s11 done in 0s
+05:23:49 [8/76] B>A hrv_lr s22 done in 0s
+05:23:49 [9/76] B>A hrv_lr s33 done in 0s
+05:23:49 [10/76] B>A hrv_hgb s11 done in 1s
+05:23:50 [11/76] B>A hrv_hgb s22 done in 1s
+05:23:50 [12/76] B>A hrv_hgb s33 done in 0s
+05:23:50 [13/76] A>A hrv_lr s11 done in 0s
+05:23:50 [14/76] A>A hrv_lr s22 done in 0s
+05:23:50 [15/76] A>A hrv_lr s33 done in 0s
+05:23:51 [16/76] A>A hrv_hgb s11 done in 0s
+05:23:51 [17/76] A>A hrv_hgb s22 done in 0s
+05:23:51 [18/76] A>A hrv_hgb s33 done in 0s
+05:23:51 [19/76] B>B hrv_lr s11 done in 0s
+05:23:51 [20/76] B>B hrv_lr s22 done in 0s
+05:23:51 [21/76] B>B hrv_lr s33 done in 0s
+05:23:52 [22/76] B>B hrv_hgb s11 done in 0s
+05:23:52 [23/76] B>B hrv_hgb s22 done in 0s
+05:23:52 [24/76] B>B hrv_hgb s33 done in 0s
+05:24:17 [resnet1d s11] ep1/12 loss=0.2248 val_AUPRC=0.6415 18s
+05:25:49 [resnet1d s11] ep2/12 loss=0.0845 val_AUPRC=0.8552 92s
+05:26:09 [resnet1d s11] ep3/12 loss=0.0548 val_AUPRC=0.9092 21s
+05:26:31 [resnet1d s11] ep4/12 loss=0.0440 val_AUPRC=0.8875 21s
+05:26:53 [resnet1d s11] ep5/12 loss=0.0389 val_AUPRC=0.9166 22s
+05:27:14 [resnet1d s11] ep6/12 loss=0.0320 val_AUPRC=0.9287 21s
+05:27:37 [resnet1d s11] ep7/12 loss=0.0278 val_AUPRC=0.9122 23s
+05:27:59 [resnet1d s11] ep8/12 loss=0.0231 val_AUPRC=0.9265 22s
+05:28:20 [resnet1d s11] ep9/12 loss=0.0186 val_AUPRC=0.9289 22s
+05:28:43 [resnet1d s11] ep10/12 loss=0.0162 val_AUPRC=0.9286 22s
+05:29:04 [resnet1d s11] ep11/12 loss=0.0122 val_AUPRC=0.9259 21s
+05:29:26 [resnet1d s11] ep12/12 loss=0.0112 val_AUPRC=0.9258 22s
+05:29:56 saved A2B_resnet1d_s11
+05:29:56 [25/76] A>B resnet1d s11 done in 363s
+05:30:18 [resnet1d s22] ep1/12 loss=0.2247 val_AUPRC=0.6745 23s
+05:30:40 [resnet1d s22] ep2/12 loss=0.0895 val_AUPRC=0.8644 21s
+05:31:00 [resnet1d s22] ep3/12 loss=0.0556 val_AUPRC=0.8783 20s
+05:31:22 [resnet1d s22] ep4/12 loss=0.0451 val_AUPRC=0.8743 21s
+05:31:43 [resnet1d s22] ep5/12 loss=0.0396 val_AUPRC=0.8955 21s
+05:32:03 [resnet1d s22] ep6/12 loss=0.0345 val_AUPRC=0.9195 20s
+05:32:21 [resnet1d s22] ep7/12 loss=0.0273 val_AUPRC=0.9150 18s
+05:32:40 [resnet1d s22] ep8/12 loss=0.0243 val_AUPRC=0.9140 18s
