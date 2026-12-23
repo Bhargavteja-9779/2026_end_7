@@ -39,6 +39,7 @@ def para(d, text, bold=False, italic=False, align=None, size=None, style=None, k
 
 def _rich(p, text, bold=False, italic=False, size=None):
     """Inline markup: **bold**, *italic*, ^{sup}, _{sub}."""
+    text = text.replace("`", ""); text = re.sub(r"(τ|Se|FPR|π|π̂)_(s|t)\b", r"\1_{\2}", text)
     for tok in re.split(r"(\*\*[^*]+\*\*|\*[^*]+\*|\^\{[^}]*\}|_\{[^}]*\})", text):
         if not tok: continue
         r = None

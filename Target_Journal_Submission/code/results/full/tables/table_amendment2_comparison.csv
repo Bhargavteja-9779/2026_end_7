@@ -1,0 +1,19 @@
+pool,strategy,sens,gap,gap_sd
+amended: fold 9,T0_source_threshold,0.8573,0.0927,0.0124
+amended: fold 9,T1_adabn,0.8866,0.0634,0.0083
+amended: fold 9,T2_frm_em,0.8548,0.0952,0.0165
+amended: fold 9,T2_frm_hdy,0.8395,0.1105,0.0193
+amended: fold 9,T3_adabn_frm_em,0.8943,0.0557,0.0073
+amended: fold 9,T4_k100,0.8226,0.1309,0.0137
+amended: fold 9,T4_k1000,0.8916,0.0584,0.0069
+amended: fold 9,T4_k250,0.8841,0.0712,0.0109
+amended: fold 9,T5_oracle_labels,0.8879,0.0621,0.0085
+original: folds 1-8,T0_source_threshold,0.8573,0.0927,0.0124
+original: folds 1-8,T1_adabn,0.8879,0.0621,0.0057
+original: folds 1-8,T2_frm_em,0.8548,0.0952,0.0138
+original: folds 1-8,T2_frm_hdy,0.8484,0.1016,0.0152
+original: folds 1-8,T3_adabn_frm_em,0.893,0.057,0.0028
+original: folds 1-8,T4_k100,0.8033,0.1494,0.0049
+original: folds 1-8,T4_k1000,0.8806,0.0695,0.0056
+original: folds 1-8,T4_k250,0.8694,0.083,0.0081
+original: folds 1-8,T5_oracle_labels,0.8854,0.0646,0.0078

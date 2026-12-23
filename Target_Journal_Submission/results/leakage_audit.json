@@ -1,0 +1,148 @@
+{
+ "exact_duplicate_signals": {
+  "within_A": 0,
+  "within_B": 87,
+  "across_sites": 0
+ },
+ "A_patients": 18269,
+ "A_patients_spanning_multiple_folds": 0,
+ "B_patient_ids_available": false,
+ "B_note": "Dataset documentation: 45,152 ECGs of 45,152 patients (one ECG per patient is the documented design); patient overlap cannot be verified from released files.",
+ "splits_afafl": {
+  "A": {
+   "sizes": {
+    "train": 16832,
+    "val": 2100,
+    "adapt": 2100,
+    "test": 2098
+   },
+   "prevalence": {
+    "train": 0.0747,
+    "val": 0.0743,
+    "adapt": 0.0743,
+    "test": 0.0748
+   },
+   "pairwise_index_overlap": {
+    "train&val": 0,
+    "train&adapt": 0,
+    "train&test": 0,
+    "val&test": 0,
+    "adapt&test": 0
+   },
+   "patient_overlap_train_test": 0,
+   "patient_overlap_val_test": 0
+  },
+  "B": {
+   "sizes": {
+    "train": 16832,
+    "val": 4503,
+    "adapt": 6765,
+    "test": 6759
+   },
+   "prevalence": {
+    "train": 0.2202,
+    "val": 0.2105,
+    "adapt": 0.2194,
+    "test": 0.2126
+   },
+   "pairwise_index_overlap": {
+    "train&val": 0,
+    "train&adapt": 0,
+    "train&test": 0,
+    "val&adapt": 0,
+    "val&test": 0,
+    "adapt&test": 0
+   }
+  }
+ },
+ "splits_af": {
+  "A": {
+   "sizes": {
+    "train": 16786,
+    "val": 2095,
+    "adapt": 2095,
+    "test": 2093
+   },
+   "prevalence": {
+    "train": 0.0721,
+    "val": 0.0721,
+    "adapt": 0.0721,
+    "test": 0.0726
+   },
+   "pairwise_index_overlap": {
+    "train&val": 0,
+    "train&adapt": 0,
+    "train&test": 0,
+    "val&test": 0,
+    "adapt&test": 0
+   },
+   "patient_overlap_train_test": 0,
+   "patient_overlap_val_test": 0
+  },
+  "B": {
+   "sizes": {
+    "train": 16786,
+    "val": 3735,
+    "adapt": 5531,
+    "test": 5569
+   },
+   "prevalence": {
+    "train": 0.0496,
+    "val": 0.0482,
+    "adapt": 0.0452,
+    "test": 0.0444
+   },
+   "pairwise_index_overlap": {
+    "train&val": 0,
+    "train&adapt": 0,
+    "train&test": 0,
+    "val&adapt": 0,
+    "val&test": 0,
+    "adapt&test": 0
+   }
+  }
+ },
+ "B_duplicate_records_removed_before_splitting": 87,
+ "B_exact_duplicate_signals_shared_between_partitions_AFTER_dedup": {
+  "train&val": 0,
+  "adapt&train": 0,
+  "adapt&val": 0,
+  "adapt&test": 0,
+  "test&train": 0,
+  "test&val": 0
+ },
+ "B_records_without_precordial_leads": {
+  "n": 970,
+  "af_afl_prevalence": 0.012371134020618556,
+  "prevalence_rest": 0.22245359891353553
+ },
+ "B_prevalence_by_record_id_decile": [
+  0.231672203765227,
+  0.23565891472868217,
+  0.3585825027685493,
+  0.9997785160575858,
+  0.3537098560354374,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "composition": {
+  "A_n": 21030,
+  "A_af": 1514,
+  "A_flutter": 73,
+  "A_both": 17,
+  "A_pos": 1570,
+  "B_n": 45150,
+  "B_af": 1780,
+  "B_flutter": 8060,
+  "B_pos": 9840,
+  "A_prev_af": 0.0719923918212078,
+  "A_prev_fl": 0.0026628625772705658,
+  "B_prev_af": 0.03942414174972315,
+  "B_prev_fl": 0.17851605758582503
+ },
+ "preprocessing_leakage": "Per-record per-lead z-score uses only the record itself; no dataset-level statistics; thresholds from source validation only; AdaBN/prevalence statistics from adaptation pool only; test sets used for evaluation only.",
+ "augmentation_leakage": "Augmentation (cyclic shift, noise) is applied to training minibatches only."
+}

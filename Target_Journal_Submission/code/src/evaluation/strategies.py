@@ -42,7 +42,7 @@ def strategy_thresholds(d, target=0.95, abn=False):
 def evaluate_row(y, z, t):
     m = op_metrics(y, z, t); return m
 
-def run_seed(path, target=0.95):
+def run_seed(path, target=0.95, with_budget=True):
     d = load_logits(path); meta = d["meta"]
     rows = []
     ref_cols = dict(direction=meta["direction"], model=meta["model"], seed=meta["seed"], tag=meta["tag"], target_sens=target)
@@ -53,7 +53,7 @@ def run_seed(path, target=0.95):
         rows.append({**ref_cols, "strategy": name, "threshold": t, "pi_hat": info.get("pi_hat", np.nan), "pi_true_test": pi_true,
                      "abs_sens_gap": abs(m["sens"] - target), "sens_shortfall": max(target - m["sens"], 0), **m})
     # label-budget strategies (T4): draws from the adaptation pool, original scoring model
-    if "adapt_y" in d:
+    if with_budget and "adapt_y" in d:
         rng = np.random.RandomState(LABEL_SEED + meta["seed"])
         ya, za = d["adapt_y"], d["adapt_z"]
         for k in K_LIST:

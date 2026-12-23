@@ -41,7 +41,7 @@ def main(mode, cfg_path="config/default.yaml", skip_extra=False):
     save(pd.DataFrame(rows), out, "table_operating_point")
     # ---- Table: strategies
     rows = []; names = [("T0_source_threshold", "T0 source threshold"), ("T1_adabn", "T1 AdaBN"), ("T2_frm_em", "T2 FRM (EM)"), ("T2_frm_hdy", "T2 FRM (HDy)"), ("T2_frm_bbse", "T2 FRM (BBSE)"),
-                        ("T2_frm_oracle", "T2 FRM (oracle π; ablation)"), ("T3_adabn_frm_em", "T3 AdaBN + FRM (EM)"), ("T3_adabn_frm_hdy", "T3 AdaBN + FRM (HDy)"), ("T5_oracle_labels", "T5 oracle labelled threshold")]
+                        ("T2_frm_oracle", "T2 FRM (oracle π; ablation)"), ("T3_adabn_frm_em", "T3 AdaBN + FRM (EM)"), ("T3_adabn_frm_hdy", "T3 AdaBN + FRM (HDy)"), ("T5_oracle_labels", "T5 full-pool labelled threshold")]
     for d in ("A>B", "B>A"):
         for mod in ("resnet1d", "hrv_hgb", "hrv_lr", "tinycnn", "inception"):
             for s, lab in names:

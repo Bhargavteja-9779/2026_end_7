@@ -1,0 +1,68 @@
+[
+ {
+  "key": "CBM2024",
+  "doi": "10.1016/j.compbiomed.2024.109271",
+  "title": "Empirical investigation of multi-source cross-validation in clinical ECG classification",
+  "year": 2024,
+  "venue": "Computers in Biology and Medicine",
+  "volume": "183",
+  "pages": "109271",
+  "authors": [
+   "Leinonen, Tuija",
+   "Wong, David",
+   "Vasankari, Antti",
+   "Wahab, Ali",
+   "Nadarajah, Ramesh",
+   "Kaisti, Matti",
+   "Airola, Antti"
+  ],
+  "n_authors": 7,
+  "verified": true
+ },
+ {
+  "key": "Flutter2026",
+  "doi": "10.3390/s26247979",
+  "title": "Cross-Dataset Augmentation for Improved External Atrial Flutter Detection in Multi-Label ECG with Heterogeneous Label Spaces",
+  "year": 2026,
+  "venue": "Sensors",
+  "volume": "26",
+  "pages": "7979",
+  "authors": [
+   "Shen, Jianjun",
+   "Chan, Kit Yan",
+   "Pham, Duc-Son"
+  ],
+  "n_authors": 3,
+  "verified": true
+ },
+ {
+  "key": "Unified2026",
+  "doi": "10.3390/s26061830",
+  "title": "Enhancing ECG Classification Generalization Through Unified Multi-Dataset Training",
+  "year": 2026,
+  "venue": "Sensors",
+  "volume": "26",
+  "pages": "1830",
+  "authors": [
+   "Kim, Minchan",
+   "Shin, Miyoung"
+  ],
+  "n_authors": 2,
+  "verified": true
+ },
+ {
+  "key": "RLSbench2023",
+  "arxiv": "2302.03020",
+  "title": "RLSbench: Domain Adaptation Under Relaxed Label Shift",
+  "authors": [
+   "Saurabh Garg",
+   "Nick Erickson",
+   "James Sharpnack",
+   "Alex Smola",
+   "Sivaraman Balakrishnan",
+   "Zachary C. Lipton"
+  ],
+  "n_authors": 6,
+  "verified": true
+ }
+]

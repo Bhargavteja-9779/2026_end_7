@@ -71,7 +71,7 @@ def fig_transfer(df, path, model="resnet1d"):
     fig.tight_layout(); _save(fig, path)
 
 def fig_strategies(df, boot, path, model="resnet1d"):
-    names = [("T0_source_threshold", "T0 source τₛ"), ("T1_adabn", "T1 AdaBN"), ("T2_frm_em", "T2 FRM-EM"), ("T2_frm_hdy", "T2 FRM-HDy"), ("T3_adabn_frm_em", "T3 AdaBN+FRM-EM"), ("T5_oracle_labels", "T5 oracle labels")]
+    names = [("T0_source_threshold", "T0 source τₛ"), ("T1_adabn", "T1 AdaBN"), ("T2_frm_em", "T2 FRM-EM"), ("T2_frm_hdy", "T2 FRM-HDy"), ("T3_adabn_frm_em", "T3 AdaBN+FRM-EM"), ("T5_oracle_labels", "T5 full-pool labels")]
     fig, axs = plt.subplots(1, 2, figsize=(7.2, 3.0), sharey=True)
     for ax, d in zip(axs, ["A>B", "B>A"]):
         g = df[(df.direction == d) & (df.model == model) & (df.tag == "")]
