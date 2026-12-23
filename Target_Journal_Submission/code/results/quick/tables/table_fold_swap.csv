@@ -1,0 +1,11 @@
+strategy,sens,sd,spec,gap
+T0_source_threshold,0.9295,,0.7639,0.0205
+T1_adabn,0.9423,,0.7243,0.0077
+T2_frm_bbse,0.9295,,0.7639,0.0205
+T2_frm_em,0.8654,,0.8585,0.0846
+T2_frm_hdy,0.9231,,0.7958,0.0269
+T2_frm_oracle,0.8526,,0.8652,0.0974
+T3_adabn_frm_bbse,0.9423,,0.7243,0.0077
+T3_adabn_frm_em,0.9231,,0.8107,0.0269
+T3_adabn_frm_hdy,0.9423,,0.7418,0.0077
+T5_oracle_labels,0.9615,,0.6975,0.0115

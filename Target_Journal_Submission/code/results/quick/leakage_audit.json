@@ -13,19 +13,19 @@
    "sizes": {
     "train": 16832,
     "val": 2100,
-    "adapt": 16832,
+    "adapt": 2100,
     "test": 2098
    },
    "prevalence": {
     "train": 0.0747,
     "val": 0.0743,
-    "adapt": 0.0747,
+    "adapt": 0.0743,
     "test": 0.0748
    },
    "pairwise_index_overlap": {
     "train&val": 0,
+    "train&adapt": 0,
     "train&test": 0,
-    "val&adapt": 0,
     "val&test": 0,
     "adapt&test": 0
    },
@@ -60,7 +60,7 @@
    "sizes": {
     "train": 16786,
     "val": 2095,
-    "adapt": 16786,
+    "adapt": 2095,
     "test": 2093
    },
    "prevalence": {
@@ -71,8 +71,8 @@
    },
    "pairwise_index_overlap": {
     "train&val": 0,
+    "train&adapt": 0,
     "train&test": 0,
-    "val&adapt": 0,
     "val&test": 0,
     "adapt&test": 0
    },

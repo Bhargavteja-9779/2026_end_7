@@ -22,7 +22,7 @@ def duplicate_mask(X):
 
 def label_arrays(d, label):
     """label='afafl' (primary): AF or flutter positive. label='af' (secondary): AF positive; records with flutter but no AF are removed."""
-    if label == "afafl":
+    if label in ("afafl", "afafl_noprec"):      # "_noprec": same labels; B records without valid precordial leads are removed in site_splits
         return d["y"], np.ones(len(d["y"]), bool)
     return d["y_af"], ~((d["y_fl"] == 1) & (d["y_af"] == 0))
 
@@ -31,6 +31,8 @@ def site_splits(cache_dir, site, cap_train=None, label="afafl"):
     by the label variant, so the primary and secondary analyses share exactly the same partitions."""
     d = load_site(cache_dir, site)
     y, keep = label_arrays(d, label)
+    if label.endswith("_noprec") and site == "B":                 # Amendment-1 sensitivity analysis: drop records with flat (absent) precordial leads
+        keep = keep & ~(np.asarray(d["X"], np.float32).std(2)[:, 6:] < 1e-6).all(1)
     keep = keep & ~duplicate_mask(d["X"])        # exact-duplicate signals (87 pairs in B, none in A): keep first occurrence only
     f = lambda idx: np.sort(idx[keep[idx]])
     if site == "A":

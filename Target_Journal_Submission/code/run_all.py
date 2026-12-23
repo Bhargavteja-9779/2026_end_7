@@ -23,4 +23,7 @@ if __name__ == "__main__":
     sh(f"{py} experiments/run_training.py --mode {m}")
     sh(f"{py} experiments/run_robustness.py --mode {m}")
     sh(f"{py} experiments/make_report.py --mode {m}")
+    sh(f"{py} experiments/run_extra_analyses.py --mode {m}")
+    sh(f"{py} experiments/make_report.py --mode {m}")      # second pass picks up the extra tables
+    if m == "full": sh(f"{py} scripts/build_manuscript.py --res results/full --out ../manuscript && {py} scripts/build_supplement.py --res results/full")
     print(f"\nDone. See results/{m}/ (raw_results.csv, metrics.json, statistics.json, tables/, figures/, logs/).")

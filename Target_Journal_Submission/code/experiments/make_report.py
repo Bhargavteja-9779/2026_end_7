@@ -72,7 +72,7 @@ def main(mode, cfg_path="config/default.yaml", skip_extra=False):
     # ---- Table: ablations / secondary label / other models (T0 and T2_em for each variant)
     rows = []
     variants = [("resnet1d", "", "Full model"), ("resnet1d", "_nonorm", "− per-record z-score"), ("resnet1d", "_frac50", "50 % training data"), ("resnet1d", "_frac25", "25 % training data"),
-                ("resnet1d", "_af", "AF-only label (secondary analysis)"), ("tinycnn", "", "TinyCNN"), ("inception", "", "Inception-lite"), ("hrv_hgb", "", "RR features + GBM"), ("hrv_lr", "", "RR features + LR")]
+                ("resnet1d", "_af", "AF-only label (secondary analysis)"), ("resnet1d", "_noprec", "− B records without precordial leads"), ("tinycnn", "", "TinyCNN"), ("inception", "", "Inception-lite"), ("hrv_hgb", "", "RR features + GBM"), ("hrv_lr", "", "RR features + LR")]
     for d in ("A>B", "B>A"):
         for mod, tag, lab in variants:
             g = D[(D.direction == d) & (D.model == mod) & (D.tag == tag)]

@@ -915,3 +915,229 @@
 09:31:20 [75/76] B>A resnet1d_frac50 s22 done in 0s
 09:31:20 skip existing B2A_resnet1d_frac50_s33
 09:31:20 [76/76] B>A resnet1d_frac50 s33 done in 0s
+11:45:11 mode=full jobs=6
+11:46:28 [resnet1d s11] ep1/12 loss=0.2248 val_AUPRC=0.6415 27s
+11:46:52 [resnet1d s11] ep2/12 loss=0.0845 val_AUPRC=0.8552 23s
+11:47:17 [resnet1d s11] ep3/12 loss=0.0548 val_AUPRC=0.9092 26s
+11:47:43 [resnet1d s11] ep4/12 loss=0.0440 val_AUPRC=0.8875 26s
+11:48:09 [resnet1d s11] ep5/12 loss=0.0389 val_AUPRC=0.9166 25s
+11:48:32 [resnet1d s11] ep6/12 loss=0.0320 val_AUPRC=0.9287 24s
+11:48:56 [resnet1d s11] ep7/12 loss=0.0278 val_AUPRC=0.9122 24s
+11:49:22 [resnet1d s11] ep8/12 loss=0.0231 val_AUPRC=0.9265 26s
+11:49:48 [resnet1d s11] ep9/12 loss=0.0186 val_AUPRC=0.9289 26s
+11:50:15 [resnet1d s11] ep10/12 loss=0.0162 val_AUPRC=0.9286 27s
+11:50:42 [resnet1d s11] ep11/12 loss=0.0122 val_AUPRC=0.9259 27s
+11:51:10 [resnet1d s11] ep12/12 loss=0.0112 val_AUPRC=0.9258 28s
+11:51:42 saved A2B_resnet1d_noprec_s11
+11:51:42 [1/6] A>B resnet1d_noprec s11 done in 391s
+11:52:05 [resnet1d s22] ep1/12 loss=0.2247 val_AUPRC=0.6745 22s
+11:52:31 [resnet1d s22] ep2/12 loss=0.0895 val_AUPRC=0.8644 26s
+11:52:57 [resnet1d s22] ep3/12 loss=0.0556 val_AUPRC=0.8783 26s
+11:53:21 [resnet1d s22] ep4/12 loss=0.0451 val_AUPRC=0.8743 24s
+11:53:46 [resnet1d s22] ep5/12 loss=0.0396 val_AUPRC=0.8955 25s
+11:54:09 [resnet1d s22] ep6/12 loss=0.0345 val_AUPRC=0.9195 24s
+11:54:31 [resnet1d s22] ep7/12 loss=0.0273 val_AUPRC=0.9150 22s
+11:54:52 [resnet1d s22] ep8/12 loss=0.0243 val_AUPRC=0.9140 20s
+11:55:13 [resnet1d s22] ep9/12 loss=0.0193 val_AUPRC=0.9081 22s
+11:55:38 [resnet1d s22] ep10/12 loss=0.0153 val_AUPRC=0.9037 25s
+11:56:02 [resnet1d s22] ep11/12 loss=0.0141 val_AUPRC=0.9088 24s
+11:56:26 [resnet1d s22] ep12/12 loss=0.0109 val_AUPRC=0.9100 23s
+11:56:44 saved A2B_resnet1d_noprec_s22
+11:56:44 [2/6] A>B resnet1d_noprec s22 done in 302s
+11:57:09 [resnet1d s33] ep1/12 loss=0.2908 val_AUPRC=0.7304 25s
+11:57:33 [resnet1d s33] ep2/12 loss=0.0757 val_AUPRC=0.9201 24s
+11:57:58 [resnet1d s33] ep3/12 loss=0.0547 val_AUPRC=0.9353 25s
+11:58:25 [resnet1d s33] ep4/12 loss=0.0413 val_AUPRC=0.9470 27s
+11:58:51 [resnet1d s33] ep5/12 loss=0.0369 val_AUPRC=0.9242 26s
+11:59:18 [resnet1d s33] ep6/12 loss=0.0310 val_AUPRC=0.9374 28s
+11:59:44 [resnet1d s33] ep7/12 loss=0.0273 val_AUPRC=0.9428 26s
+12:00:10 [resnet1d s33] ep8/12 loss=0.0242 val_AUPRC=0.9431 26s
+12:00:35 [resnet1d s33] ep9/12 loss=0.0185 val_AUPRC=0.9353 25s
+12:01:02 [resnet1d s33] ep10/12 loss=0.0145 val_AUPRC=0.9315 27s
+12:01:27 [resnet1d s33] ep11/12 loss=0.0121 val_AUPRC=0.9323 25s
+12:01:52 [resnet1d s33] ep12/12 loss=0.0111 val_AUPRC=0.9314 25s
+12:02:11 saved A2B_resnet1d_noprec_s33
+12:02:11 [3/6] A>B resnet1d_noprec s33 done in 327s
+12:02:38 [resnet1d s11] ep1/12 loss=0.4075 val_AUPRC=0.8859 27s
+12:03:05 [resnet1d s11] ep2/12 loss=0.1323 val_AUPRC=0.9791 26s
+12:03:31 [resnet1d s11] ep3/12 loss=0.0755 val_AUPRC=0.9867 26s
+12:03:58 [resnet1d s11] ep4/12 loss=0.0679 val_AUPRC=0.9904 27s
+12:04:24 [resnet1d s11] ep5/12 loss=0.0559 val_AUPRC=0.9916 26s
+12:04:49 [resnet1d s11] ep6/12 loss=0.0496 val_AUPRC=0.9934 25s
+12:05:16 [resnet1d s11] ep7/12 loss=0.0436 val_AUPRC=0.9937 27s
+12:05:43 [resnet1d s11] ep8/12 loss=0.0360 val_AUPRC=0.9943 27s
+12:06:08 [resnet1d s11] ep9/12 loss=0.0282 val_AUPRC=0.9939 25s
+12:06:32 [resnet1d s11] ep10/12 loss=0.0220 val_AUPRC=0.9943 24s
+12:06:57 [resnet1d s11] ep11/12 loss=0.0188 val_AUPRC=0.9938 24s
+12:07:23 [resnet1d s11] ep12/12 loss=0.0169 val_AUPRC=0.9939 27s
+12:07:38 saved B2A_resnet1d_noprec_s11
+12:07:38 [4/6] B>A resnet1d_noprec s11 done in 327s
+12:08:06 [resnet1d s22] ep1/12 loss=0.3759 val_AUPRC=0.8648 27s
+12:08:34 [resnet1d s22] ep2/12 loss=0.1442 val_AUPRC=0.9679 28s
+12:09:02 [resnet1d s22] ep3/12 loss=0.0877 val_AUPRC=0.9892 29s
+12:09:31 [resnet1d s22] ep4/12 loss=0.0653 val_AUPRC=0.9920 28s
+12:09:59 [resnet1d s22] ep5/12 loss=0.0597 val_AUPRC=0.9939 28s
+12:10:26 [resnet1d s22] ep6/12 loss=0.0490 val_AUPRC=0.9889 27s
+12:10:53 [resnet1d s22] ep7/12 loss=0.0459 val_AUPRC=0.9947 28s
+12:11:22 [resnet1d s22] ep8/12 loss=0.0369 val_AUPRC=0.9949 28s
+12:11:49 [resnet1d s22] ep9/12 loss=0.0294 val_AUPRC=0.9944 27s
+12:12:17 [resnet1d s22] ep10/12 loss=0.0215 val_AUPRC=0.9946 28s
+12:12:43 [resnet1d s22] ep11/12 loss=0.0178 val_AUPRC=0.9944 26s
+12:13:10 [resnet1d s22] ep12/12 loss=0.0160 val_AUPRC=0.9945 27s
+12:13:27 saved B2A_resnet1d_noprec_s22
+12:13:27 [5/6] B>A resnet1d_noprec s22 done in 348s
+12:13:56 [resnet1d s33] ep1/12 loss=0.4306 val_AUPRC=0.8587 28s
+12:14:24 [resnet1d s33] ep2/12 loss=0.1418 val_AUPRC=0.9734 29s
+12:14:52 [resnet1d s33] ep3/12 loss=0.0942 val_AUPRC=0.9885 27s
+12:15:19 [resnet1d s33] ep4/12 loss=0.0702 val_AUPRC=0.9915 27s
+12:15:47 [resnet1d s33] ep5/12 loss=0.0587 val_AUPRC=0.9913 28s
+12:16:15 [resnet1d s33] ep6/12 loss=0.0544 val_AUPRC=0.9937 28s
+12:16:43 [resnet1d s33] ep7/12 loss=0.0445 val_AUPRC=0.9957 28s
+12:17:10 [resnet1d s33] ep8/12 loss=0.0383 val_AUPRC=0.9953 27s
+12:17:36 [resnet1d s33] ep9/12 loss=0.0300 val_AUPRC=0.9959 26s
+12:18:02 [resnet1d s33] ep10/12 loss=0.0251 val_AUPRC=0.9947 25s
+12:18:28 [resnet1d s33] ep11/12 loss=0.0190 val_AUPRC=0.9956 27s
+12:18:54 [resnet1d s33] ep12/12 loss=0.0188 val_AUPRC=0.9956 26s
+12:19:09 saved B2A_resnet1d_noprec_s33
+12:19:09 [6/6] B>A resnet1d_noprec s33 done in 342s
+12:25:39 mode=full jobs=82
+12:25:54 [1/82] A>B hrv_lr s11 done in 14s
+12:25:54 [2/82] A>B hrv_lr s22 done in 0s
+12:25:54 [3/82] A>B hrv_lr s33 done in 0s
+12:25:54 [4/82] A>B hrv_hgb s11 done in 0s
+12:25:54 [5/82] A>B hrv_hgb s22 done in 0s
+12:25:54 [6/82] A>B hrv_hgb s33 done in 0s
+12:25:54 [7/82] B>A hrv_lr s11 done in 0s
+12:25:54 [8/82] B>A hrv_lr s22 done in 0s
+12:25:54 [9/82] B>A hrv_lr s33 done in 0s
+12:25:55 [10/82] B>A hrv_hgb s11 done in 1s
+12:25:55 [11/82] B>A hrv_hgb s22 done in 1s
+12:25:56 [12/82] B>A hrv_hgb s33 done in 1s
+12:25:56 [13/82] A>A hrv_lr s11 done in 0s
+12:25:56 [14/82] A>A hrv_lr s22 done in 0s
+12:25:56 [15/82] A>A hrv_lr s33 done in 0s
+12:25:56 [16/82] A>A hrv_hgb s11 done in 0s
+12:25:56 [17/82] A>A hrv_hgb s22 done in 0s
+12:25:56 [18/82] A>A hrv_hgb s33 done in 0s
+12:25:56 [19/82] B>B hrv_lr s11 done in 0s
+12:25:56 [20/82] B>B hrv_lr s22 done in 0s
+12:25:56 [21/82] B>B hrv_lr s33 done in 0s
+12:25:56 [22/82] B>B hrv_hgb s11 done in 0s
+12:25:56 [23/82] B>B hrv_hgb s22 done in 0s
+12:25:56 [24/82] B>B hrv_hgb s33 done in 0s
+12:25:56 skip existing A2B_resnet1d_s11
+12:25:56 [25/82] A>B resnet1d s11 done in 0s
+12:25:56 skip existing A2B_resnet1d_s22
+12:25:56 [26/82] A>B resnet1d s22 done in 0s
+12:25:56 skip existing A2B_resnet1d_s33
+12:25:56 [27/82] A>B resnet1d s33 done in 0s
+12:25:56 skip existing A2B_resnet1d_s44
+12:25:56 [28/82] A>B resnet1d s44 done in 0s
+12:25:56 skip existing A2B_resnet1d_s55
+12:25:56 [29/82] A>B resnet1d s55 done in 0s
+12:25:56 skip existing B2A_resnet1d_s11
+12:25:56 [30/82] B>A resnet1d s11 done in 0s
+12:25:56 skip existing B2A_resnet1d_s22
+12:25:56 [31/82] B>A resnet1d s22 done in 0s
+12:25:56 skip existing B2A_resnet1d_s33
+12:25:56 [32/82] B>A resnet1d s33 done in 0s
+12:25:56 skip existing B2A_resnet1d_s44
+12:25:56 [33/82] B>A resnet1d s44 done in 0s
+12:25:56 skip existing B2A_resnet1d_s55
+12:25:56 [34/82] B>A resnet1d s55 done in 0s
+12:25:56 skip existing A2A_resnet1d_s11
+12:25:56 [35/82] A>A resnet1d s11 done in 0s
+12:25:56 skip existing A2A_resnet1d_s22
+12:25:56 [36/82] A>A resnet1d s22 done in 0s
+12:25:56 skip existing A2A_resnet1d_s33
+12:25:56 [37/82] A>A resnet1d s33 done in 0s
+12:25:56 skip existing B2B_resnet1d_s11
+12:25:56 [38/82] B>B resnet1d s11 done in 0s
+12:25:56 skip existing B2B_resnet1d_s22
+12:25:56 [39/82] B>B resnet1d s22 done in 0s
+12:25:56 skip existing B2B_resnet1d_s33
+12:25:56 [40/82] B>B resnet1d s33 done in 0s
+12:25:56 skip existing A2B_tinycnn_s11
+12:25:56 [41/82] A>B tinycnn s11 done in 0s
+12:25:56 skip existing A2B_tinycnn_s22
+12:25:56 [42/82] A>B tinycnn s22 done in 0s
+12:25:56 skip existing A2B_tinycnn_s33
+12:25:56 [43/82] A>B tinycnn s33 done in 0s
+12:25:56 skip existing A2B_inception_s11
+12:25:56 [44/82] A>B inception s11 done in 0s
+12:25:56 skip existing A2B_inception_s22
+12:25:56 [45/82] A>B inception s22 done in 0s
+12:25:56 skip existing A2B_inception_s33
+12:25:56 [46/82] A>B inception s33 done in 0s
+12:25:56 skip existing B2A_tinycnn_s11
+12:25:56 [47/82] B>A tinycnn s11 done in 0s
+12:25:56 skip existing B2A_tinycnn_s22
+12:25:56 [48/82] B>A tinycnn s22 done in 0s
+12:25:56 skip existing B2A_tinycnn_s33
+12:25:56 [49/82] B>A tinycnn s33 done in 0s
+12:25:56 skip existing B2A_inception_s11
+12:25:56 [50/82] B>A inception s11 done in 0s
+12:25:56 skip existing B2A_inception_s22
+12:25:56 [51/82] B>A inception s22 done in 0s
+12:25:56 skip existing B2A_inception_s33
+12:25:56 [52/82] B>A inception s33 done in 0s
+12:25:56 skip existing A2B_resnet1d_nonorm_s11
+12:25:56 [53/82] A>B resnet1d_nonorm s11 done in 0s
+12:25:56 skip existing A2B_resnet1d_nonorm_s22
+12:25:56 [54/82] A>B resnet1d_nonorm s22 done in 0s
+12:25:56 skip existing A2B_resnet1d_nonorm_s33
+12:25:56 [55/82] A>B resnet1d_nonorm s33 done in 0s
+12:25:56 skip existing B2A_resnet1d_nonorm_s11
+12:25:56 [56/82] B>A resnet1d_nonorm s11 done in 0s
+12:25:56 skip existing B2A_resnet1d_nonorm_s22
+12:25:56 [57/82] B>A resnet1d_nonorm s22 done in 0s
+12:25:56 skip existing B2A_resnet1d_nonorm_s33
+12:25:56 [58/82] B>A resnet1d_nonorm s33 done in 0s
+12:26:11 skip existing A2B_resnet1d_af_s11
+12:26:11 [59/82] A>B resnet1d_af s11 done in 15s
+12:26:11 skip existing A2B_resnet1d_af_s22
+12:26:11 [60/82] A>B resnet1d_af s22 done in 0s
+12:26:11 skip existing A2B_resnet1d_af_s33
+12:26:11 [61/82] A>B resnet1d_af s33 done in 0s
+12:26:11 skip existing B2A_resnet1d_af_s11
+12:26:11 [62/82] B>A resnet1d_af s11 done in 0s
+12:26:11 skip existing B2A_resnet1d_af_s22
+12:26:11 [63/82] B>A resnet1d_af s22 done in 0s
+12:26:11 skip existing B2A_resnet1d_af_s33
+12:26:11 [64/82] B>A resnet1d_af s33 done in 0s
+12:26:27 skip existing A2B_resnet1d_noprec_s11
+12:26:27 [65/82] A>B resnet1d_noprec s11 done in 16s
+12:26:27 skip existing A2B_resnet1d_noprec_s22
+12:26:27 [66/82] A>B resnet1d_noprec s22 done in 0s
+12:26:27 skip existing A2B_resnet1d_noprec_s33
+12:26:27 [67/82] A>B resnet1d_noprec s33 done in 0s
+12:26:27 skip existing B2A_resnet1d_noprec_s11
+12:26:27 [68/82] B>A resnet1d_noprec s11 done in 0s
+12:26:27 skip existing B2A_resnet1d_noprec_s22
+12:26:27 [69/82] B>A resnet1d_noprec s22 done in 0s
+12:26:27 skip existing B2A_resnet1d_noprec_s33
+12:26:27 [70/82] B>A resnet1d_noprec s33 done in 0s
+12:26:27 skip existing A2B_resnet1d_frac25_s11
+12:26:27 [71/82] A>B resnet1d_frac25 s11 done in 0s
+12:26:27 skip existing A2B_resnet1d_frac25_s22
+12:26:27 [72/82] A>B resnet1d_frac25 s22 done in 0s
+12:26:27 skip existing A2B_resnet1d_frac25_s33
+12:26:27 [73/82] A>B resnet1d_frac25 s33 done in 0s
+12:26:27 skip existing A2B_resnet1d_frac50_s11
+12:26:27 [74/82] A>B resnet1d_frac50 s11 done in 0s
+12:26:27 skip existing A2B_resnet1d_frac50_s22
+12:26:27 [75/82] A>B resnet1d_frac50 s22 done in 0s
+12:26:27 skip existing A2B_resnet1d_frac50_s33
+12:26:27 [76/82] A>B resnet1d_frac50 s33 done in 0s
+12:26:27 skip existing B2A_resnet1d_frac25_s11
+12:26:27 [77/82] B>A resnet1d_frac25 s11 done in 0s
+12:26:27 skip existing B2A_resnet1d_frac25_s22
+12:26:27 [78/82] B>A resnet1d_frac25 s22 done in 0s
+12:26:27 skip existing B2A_resnet1d_frac25_s33
+12:26:27 [79/82] B>A resnet1d_frac25 s33 done in 0s
+12:26:27 skip existing B2A_resnet1d_frac50_s11
+12:26:27 [80/82] B>A resnet1d_frac50 s11 done in 0s
+12:26:27 skip existing B2A_resnet1d_frac50_s22
+12:26:27 [81/82] B>A resnet1d_frac50 s22 done in 0s
+12:26:27 skip existing B2A_resnet1d_frac50_s33
+12:26:27 [82/82] B>A resnet1d_frac50 s33 done in 0s

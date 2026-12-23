@@ -7,6 +7,7 @@ from src.models.nets import build
 from src.training.train import predict, adabn, get_device
 
 def main(mode, cache="data/cache"):
+    if os.environ.get("ALLOW_REFRESH") != "1": sys.exit("One-off migration for protocol Amendment 2 (already applied to the released logits; running it again overwrites the archived preliminary logits). Set ALLOW_REFRESH=1 only if you know why.")
     out = os.path.join("results", mode); dev = get_device(); bundles = {}
     keep = os.path.join(out, "prelim_adapt_folds1to8"); os.makedirs(keep, exist_ok=True)
     for p in sorted(glob.glob(os.path.join(out, "logits", "B2A_*.npz"))):

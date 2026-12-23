@@ -14,6 +14,7 @@ def jobs(cfg, mode):
     J += [dict(kind="nn", direction=d, model=n, seed=s, tag="", label="afafl") for d in cross for n in ("tinycnn", "inception") for s in S2]
     J += [dict(kind="nn", direction=d, model="resnet1d", seed=s, tag="_nonorm", norm="none", label="afafl") for d in cross for s in S2]
     J += [dict(kind="nn", direction=d, model="resnet1d", seed=s, tag="_af", label="af") for d in cross for s in S2]
+    J += [dict(kind="nn", direction=d, model="resnet1d", seed=s, tag="_noprec", label="afafl_noprec") for d in cross for s in S2]
     J += [dict(kind="nn", direction=d, model="resnet1d", seed=s, tag=f"_frac{int(f*100)}", frac=f, label="afafl") for d in cross for f in (0.25, 0.5) for s in S2]
     return J
 
