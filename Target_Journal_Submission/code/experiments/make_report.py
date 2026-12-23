@@ -3,7 +3,7 @@ import argparse, glob, json, os, sys, yaml
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import numpy as np, pandas as pd
 from src.evaluation.strategies import run_all, load_logits
-from src.statistics.bootstrap import compare, holm, flags_for, mcnemar_flags
+from src.statistics.bootstrap import compare, holm, flags_for, mcnemar_flags, t0_ci_and_ppv_error
 from src.data.datasets import Bundle
 from src.visualization import plots as P
 
@@ -103,6 +103,10 @@ def main(mode, cfg_path="config/default.yaml", skip_extra=False):
             "T2_frm_em_vs_T0": mcnemar_flags(fl["T2_frm_em"], fl["T0_source_threshold"], y), "T1_adabn_vs_T0": mcnemar_flags(fl["T1_adabn"], fl["T0_source_threshold"], y)}
     if pv:
         adj = holm(pv); stats["holm_family"] = [dict(direction=d, comparison=k, p_raw=p, p_holm=float(a)) for (d, k), p, a in zip(keys, pv, adj)]
+    stats["t0_ci"] = {}
+    for d, site in (("A>B", "B"), ("B>A", "A"), ("A>A", "A"), ("B>B", "B")):
+        paths = sorted(glob.glob(os.path.join(out, "logits", f"{d.replace('>', '2')}_resnet1d_s*.npz")))
+        if paths: stats["t0_ci"][d] = t0_ci_and_ppv_error(paths, bundle.split[site]["groups"], target, B=m["bootstrap"])
     json.dump(stats, open(os.path.join(out, "statistics.json"), "w"), indent=1)
     # ---- metrics.json (compact machine-readable summary used by the manuscript builder)
     metrics["by_direction_model"] = {}
@@ -124,7 +128,7 @@ def main(mode, cfg_path="config/default.yaml", skip_extra=False):
             save(a, out, "table_subgroups")
         rp = os.path.join(out, "robustness.csv")
         if os.path.exists(rp):
-            rob = pd.read_csv(rp); rob["level"] = rob["level"].astype(str); a = rob.groupby(["direction", "perturbation", "level", "strategy"]).agg(auroc=("auroc", "mean"), sens=("sens", "mean"), spec=("spec", "mean"), ppv=("ppv", "mean"), abs_sens_gap=("abs_sens_gap", "mean")).reset_index().round(4)
+            rob = pd.read_csv(rp); rob["tag"] = rob["tag"].fillna(""); rob["level"] = rob["level"].astype(str); a = rob.groupby(["direction", "perturbation", "level", "strategy"]).agg(auroc=("auroc", "mean"), sens=("sens", "mean"), spec=("spec", "mean"), ppv=("ppv", "mean"), abs_sens_gap=("abs_sens_gap", "mean")).reset_index().round(4)
             save(a, out, "table_robustness"); P.fig_robustness(rob, os.path.join(out, "figures", "fig_robustness.png"))
         P.fig_prevalence(sw, os.path.join(out, "figures", "fig_prevalence_sweep.png"))
     # ---- figures

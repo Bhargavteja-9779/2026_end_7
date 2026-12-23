@@ -1,0 +1,17 @@
+{
+ "threshold_cosine": 0.995,
+ "A": {
+  "n": 21030,
+  "n_with_near_duplicate": 2,
+  "n_across_partitions": 0,
+  "label_agreement_among_across": null,
+  "test_records_with_near_duplicate_in_other_partition": 0
+ },
+ "B": {
+  "n": 34859,
+  "n_with_near_duplicate": 0,
+  "n_across_partitions": 0,
+  "label_agreement_among_across": null,
+  "test_records_with_near_duplicate_in_other_partition": 0
+ }
+}

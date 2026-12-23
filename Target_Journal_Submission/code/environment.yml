@@ -1,0 +1,14 @@
+name: ecg-transport
+channels: [conda-forge, pytorch]
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - scikit-learn
+  - pandas
+  - matplotlib
+  - pyyaml
+  - pytest
+  - pytorch
+  - pip
+  - pip: [python-docx]

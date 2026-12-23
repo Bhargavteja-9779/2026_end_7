@@ -15,7 +15,7 @@ and **what happens to the deployed operating point when the detector moves to an
 | Direction | Train | Source-val (threshold selection, early stopping) | Target adaptation pool (labels hidden) | Target test |
 |---|---|---|---|---|
 | A→B | A folds 1–8 | A fold 9 | B random 15 % | B random 15 % |
-| B→A | B random 60 % (capped at 16,832 records = size of A train after rhythm-label filtering, stratified) | B random 10 % | A folds 1–8 | A fold 10 |
+| B→A | B random 60 % (capped at 16,832 records = size of A train after rhythm-label filtering, stratified) | B random 10 % | A fold 9 (see Amendment 2; originally folds 1–8) | A fold 10 |
 | A→A (internal reference) | A folds 1–8 | A fold 9 | – | A fold 10 |
 | B→B (internal reference) | as B→A | as B→A | – | B random 15 % |
 B split seed = 20260101. B has no patient ID, so same-site B results are an upper bound and no headline claim relies on them.
@@ -65,3 +65,10 @@ Consequences, decided before training:
 3. Subtype-stratified sensitivity (AF vs flutter) is reported for the primary analysis.
 4. A sensitivity analysis excluding B records without precordial leads is added.
 5. Two B records could not be parsed (JS01052: corrupt header; JS23074: failed integrity check) and were dropped; 45,150 retained.
+
+## Amendment 2 (2026-12-23; made AFTER a preliminary look at the 5-seed B→A main results — disclosed)
+Observation: in B→A the oracle threshold (T5, labels from the whole adaptation pool = PTB-XL folds 1–8) reached only 88.5 % sensitivity on fold 10 instead of ≈ 95 %.
+Dataset metadata check (`validated_by_human` in `ptbxl_database.csv`): folds 9 and 10 are 100 % human-validated, folds 1–8 only 64–68 %; non-validated records have higher AF prevalence (9.3 % vs 6.5 %).
+So labels in folds 1–8 come from a different (partly automatic) labelling regime than the test fold, which makes an adaptation pool drawn from folds 1–8 an unfair source of target labels/statistics.
+Change: **PTB-XL adaptation pool when PTB-XL is the target = fold 9** (validated, disjoint from test fold 10, 2,100 records, ≈ 157 positives). Label-budget draws are limited to k ≤ 1,000. No model was retrained: only adaptation-dependent outputs (adaptation-pool scores, AdaBN statistics) were recomputed from saved checkpoints (`scripts/refresh_adapt.py`).
+The source-side choices (A train = folds 1–8, A validation = fold 9, A test = fold 10) are unchanged. The earlier B→A numbers with folds 1–8 are retained in `results/full/prelim_adapt_folds1to8/` for transparency.

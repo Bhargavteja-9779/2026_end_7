@@ -36,7 +36,7 @@ def site_splits(cache_dir, site, cap_train=None, label="afafl"):
     if site == "A":
         fold = d["fold"]
         return dict(train=f(np.where(fold <= 8)[0]), val=f(np.where(fold == 9)[0]), test=f(np.where(fold == 10)[0]),
-                    adapt=f(np.where(fold <= 8)[0]), groups=d["patient_id"]), y
+                    adapt=f(np.where(fold == 9)[0]), groups=d["patient_id"]), y   # Amendment 2: folds 9/10 are 100 % human-validated (folds 1-8: ~67 %)
     rng = np.random.RandomState(B_SPLIT_SEED)
     n = len(y); perm = rng.permutation(n)
     n_tr, n_va, n_ad = int(.60 * n), int(.10 * n), int(.15 * n)

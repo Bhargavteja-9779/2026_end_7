@@ -67,3 +67,23 @@ def mcnemar_flags(fa, fb, y):
         b01 = int((fa[m] & ~fb[m]).sum()); b10 = int((~fa[m] & fb[m]).sum()); n = b01 + b10
         out[name] = dict(a_only=b01, b_only=b10, p=float(binomtest(b01, n, 0.5).pvalue) if n else 1.0)
     return out
+
+def t0_ci_and_ppv_error(paths, groups_by_idx, target=0.95, B=2000, seed=4321):
+    """For one direction/model (seeds in `paths`): cluster-bootstrap 95 % CIs of sensitivity, specificity, PPV, flag rate at the source threshold (T0),
+    and of the PPV prediction error of the pure label-shift model (predicted PPV from source-validation sensitivity/FPR and the *resampled true
+    target prevalence*, minus observed PPV). Values are averaged over seeds inside each replicate."""
+    from src.evaluation.adaptation import label_shift_ppv
+    rng = np.random.RandomState(seed); F = []; refs = []
+    for p in paths:
+        d = load_logits(p); th, ref = strategy_thresholds(d, target); t, zk, _ = th["T0_source_threshold"]
+        F.append(d[zk] >= t); refs.append(ref); y = d["test_y"]; idx = d["test_idx"]
+    W = cluster_weights(groups_by_idx[idx], B, rng); pi_b = (W @ (y == 1).astype(np.float32)) / W.sum(1)
+    acc = {m: [] for m in ("sens", "spec", "ppv", "flag_rate", "ppv_err")}
+    for fl, ref in zip(F, refs):
+        m = weighted_metrics(W, fl, y)
+        for k in ("sens", "spec", "ppv", "flag_rate"): acc[k].append(m[k])
+        pred = np.array([label_shift_ppv(pi, ref["sens_s"], ref["fpr_s"]) for pi in pi_b]); acc["ppv_err"].append(pred - m["ppv"])
+    out = {}
+    for k, v in acc.items():
+        D = np.nanmean(np.stack(v), 0); out[k] = dict(mean=float(np.nanmean(D)), ci95=[float(np.nanpercentile(D, 2.5)), float(np.nanpercentile(D, 97.5))])
+    return out

@@ -18,7 +18,7 @@ def audit(cache, out):
             ov = {}
             for i, n1 in enumerate(names):
                 for n2 in names[i + 1:]:
-                    if site == "A" and {n1, n2} == {"train", "adapt"}: continue    # by design: A adapt pool = A training folds (A is the target only in B>A)
+                    if site == "A" and "adapt" in (n1, n2) and "val" in (n1, n2): continue    # by design: A adapt pool = fold 9 = A source-validation fold (A is the target only in B>A, where val is B's)
                     ov[f"{n1}&{n2}"] = int(len(set(S[n1]) & set(S[n2])))
             r[site] = dict(sizes={n: int(len(S[n])) for n in names}, prevalence={n: round(float(b.y(site)[S[n]].mean()), 4) for n in names}, pairwise_index_overlap=ov)
             if site == "A":
