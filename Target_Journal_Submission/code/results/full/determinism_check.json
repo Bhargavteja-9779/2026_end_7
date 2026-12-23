@@ -1,0 +1,16 @@
+{
+ "A>B": {
+  "max_abs_logit_diff": 8.251867294311523,
+  "mean_abs_logit_diff": 1.4314281940460205,
+  "identical_ranking_fraction_top5pct": 0.002967359050445104,
+  "auroc_new": 0.9845207339081979,
+  "auroc_old": 0.9849408594515956
+ },
+ "B>A": {
+  "max_abs_logit_diff": 5.229100227355957,
+  "mean_abs_logit_diff": 1.048330545425415,
+  "identical_ranking_fraction_top5pct": 0.057692307692307696,
+  "auroc_new": 0.9683727279588629,
+  "auroc_old": 0.9685860266393646
+ }
+}

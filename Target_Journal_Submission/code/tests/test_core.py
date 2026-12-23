@@ -61,3 +61,8 @@ def test_rr_features_regular_vs_irregular():
 @pytest.mark.parametrize("name", ["resnet1d", "tinycnn", "inception"])
 def test_models_forward(name):
     m = build(name); out = m(torch.randn(3, 12, 1000)); assert out.shape == (3,) and count_macs(m, torch.randn(1, 12, 1000)) > 0
+
+
+def test_georgia_parser_rejects_missing_file():
+    from src.data.georgia import _one
+    assert _one(("/nonexistent/E0.hea", "/nonexistent/E0.mat")) is None

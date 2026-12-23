@@ -24,6 +24,13 @@ if __name__ == "__main__":
     sh(f"{py} experiments/run_robustness.py --mode {m}")
     sh(f"{py} experiments/make_report.py --mode {m}")
     sh(f"{py} experiments/run_extra_analyses.py --mode {m}")
+    if m == "full":      # Amendment 3: third site (Georgia), post hoc analyses, reproducibility check, extra figure
+        if not os.path.exists("data/cache/georgia_100hz.npz"):
+            sh(f"{py} scripts/download_georgia.py {a.raw_root}/georgia && {py} src/data/georgia.py {a.raw_root}/georgia data/cache/georgia_100hz.npz")
+        sh(f"{py} experiments/run_risk_analyses.py --mode full")
+        sh(f"{py} experiments/run_third_site.py --mode full")
+        sh(f"{py} experiments/run_determinism_check.py")
+        sh(f"{py} experiments/make_extra_figures.py --mode full")
     sh(f"{py} experiments/make_report.py --mode {m}")      # second pass picks up the extra tables
     if m == "full": sh(f"{py} scripts/build_manuscript.py --res results/full --out ../manuscript && {py} scripts/build_supplement.py --res results/full")
     print(f"\nDone. See results/{m}/ (raw_results.csv, metrics.json, statistics.json, tables/, figures/, logs/).")

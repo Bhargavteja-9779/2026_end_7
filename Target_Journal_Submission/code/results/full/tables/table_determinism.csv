@@ -1,0 +1,5 @@
+file,run,sens_T0,spec_T0,thr,sens_T1,auroc
+A2B_resnet1d_s11.npz,retrained,0.9659,0.9196,-2.383,0.9527,0.9845
+A2B_resnet1d_s11.npz,released,0.9722,0.9162,-2.486,0.9492,0.9849
+B2A_resnet1d_s11.npz,retrained,0.8408,0.9887,0.69,0.9108,0.9684
+B2A_resnet1d_s11.npz,released,0.8535,0.9912,1.221,0.8726,0.9686
