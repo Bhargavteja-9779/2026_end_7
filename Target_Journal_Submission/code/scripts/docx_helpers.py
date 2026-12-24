@@ -62,7 +62,8 @@ def figure(d, path, width_cm, label, text, alt):
     p = d.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; p.paragraph_format.keep_with_next = True; p.paragraph_format.line_spacing = 1.0
     run = p.add_run(); pic = run.add_picture(path, width=Cm(width_cm))
     docPr = run._r.find(".//" + qn("wp:docPr")); docPr.set("descr", alt); docPr.set("title", f"Figure {label}")
-    caption(d, label, text, "Figure")
+    cp = caption(d, label, text, "Figure")
+    ap = d.add_paragraph(); ap.paragraph_format.line_spacing = 1.0; ar = ap.add_run("Alt text: " + alt); ar.italic = True; ar.font.size = Pt(9)
 
 def table_from_df(d, df, label, text, font=8, col_widths=None, landscape_note=None):
     caption(d, label, text, "Table").paragraph_format.keep_with_next = True
