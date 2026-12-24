@@ -23,6 +23,7 @@ Date of audit: 2026-12-23 (updated after the residual-risk round, `review_11_res
 | C3 | B→A shortfall depends on PTB-XL fold (3.8 pp when folds 9/10 swapped; 3.4 pp on all 18,930 unseen PTB-XL ECGs; fold 10 worst of 9 folds) | `fold_swap.csv`, `risk_analyses.json`, `table_perfold_B2A.csv` (post hoc) | supported, labelled post hoc |
 | C13 | On Georgia the source threshold gave 85.0 % (A→G) and 76.1 % (B→G) sensitivity | `results/third_site/raw_results_georgia.csv`, `statistics_georgia.json` | supported; exploratory, no multiplicity adjustment |
 | C14 | Including threshold-selection variance widens A→B sensitivity CI to 89.5–98.6 % | `risk_analyses.json` | supported |
+| C16 | Georgia: no duplicates vs PTB-XL/Chapman; model families agree (T0 sens 77–85 %) | `georgia_crosssite_duplicate_audit.json`, S18 | supported |
 | C15 | Re-training with identical seed is not bit-reproducible (AUROC ≤ 0.0004, operating point up to 3.8 pp) | `table_determinism.csv` | supported (one model per direction) |
 | C4 | Prior-shift model over-predicts PPV (16.4 pp A→B; 7.1 pp B→A; 1.0 pp B→B) | `statistics.json: t0_ci` | supported A→B; B→A interval 2.7–11.4 |
 | C5 | FRM does not improve the gap (A→B +0.4 pp, B→A +0.3 pp ns; HDy B→A +1.8 pp worse) | `statistics.json` contrasts, Holm | supported (H3 not supported) |

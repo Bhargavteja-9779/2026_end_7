@@ -21,6 +21,8 @@ heading(d, "S2. Data audit", 1)
 L = N.leak; nr = N.near
 para(d, f"Exact duplicate signals: within A {L['exact_duplicate_signals']['within_A']}, within B {L['exact_duplicate_signals']['within_B']}, across sites {L['exact_duplicate_signals']['across_sites']}. After keeping the first occurrence of each duplicated B signal, shared signals between partitions: " + ", ".join(f"{k} {v}" for k, v in L['B_exact_duplicate_signals_shared_between_partitions_AFTER_dedup'].items()) + f". PTB-XL patients spanning more than one fold: {L['A_patients_spanning_multiple_folds']} of {L['A_patients']}. B patient identifiers available: {L['B_patient_ids_available']} ({L['B_note']})")
 para(d, "Near-duplicate screen (cosine similarity ≥ 0.995 after decimation to 25 Hz of leads I, II, V1 and a random projection; coarse, not a proof of absence): " + json.dumps(nr)[:600])
+_g = os.path.join(a.res, "third_site", "georgia_crosssite_duplicate_audit.json")
+if os.path.exists(_g): para(d, "Georgia cross-site duplicate audit (exact signal hash and cosine similarity of a coarse lead-II signature, threshold 0.995): " + json.dumps(json.load(open(_g))))
 para(d, "Preprocessing leakage: " + str(L.get("preprocessing_leakage", ""))[:700])
 heading(d, "S3. Supplementary tables", 1)
 para(d, "Table numbering: S1 subgroups; S2 ablations and model variants; S3 label-budget thresholds; S4 other sensitivity targets; S5 robustness; S6 computational cost; S7 fold-swap analysis; S8 McNemar contrasts; S9 all bootstrap contrasts; S12–S17 revision-round analyses (Amendment 3: extended B→A test, joint bootstrap, T6, clinical consequences, determinism, Georgia); S10 Amendment-2 comparison; S11 sensitivity at fixed specificity.", size=10)
@@ -50,6 +52,12 @@ table_from_df(d, rd("table_clinical_per1000"), "S15", "Illustrative consequences
 table_from_df(d, rd("table_determinism"), "S16", "Reproducibility check: one ResNet-1D per direction (seed 11) retrained from scratch and compared with the released model. Scores are not bit-identical (CPU threading); AUROC agrees to ≤ 0.0004 whereas single-model operating-point sensitivity differs by up to 3.8 pp.", font=8)
 g17 = GR[GR.strategy != "DIAG"].groupby(["direction", "strategy"])[["sens", "spec", "abs_sens_gap", "flag_rate", "ppv"]].agg(["mean", "std"]).round(4); g17.columns = [f"{a_}_{b_}" for a_, b_ in g17.columns]
 table_from_df(d, g17.reset_index(), "S17", f"Georgia (third site): all strategies for the A-trained (A>G) and B-trained (B>G) ResNet-1D; mean and SD over 5 seeds. Test set {GS['n_test']:,} ECGs ({GS['n_pos_test']} positives); adaptation pool {GS['n_adapt']:,} ECGs; {GS['n_duplicates_removed']} exact duplicates removed; positives overall: AF {GS['n_af']}, flutter {GS['n_flutter']}.", font=6)
+_rows = []
+for m_, nm in (("", "resnet1d"), ("_tinycnn", "tinycnn"), ("_inception", "inception")):
+    g_ = pd.read_csv(os.path.join(a.res, "third_site", f"raw_results_georgia{m_}.csv")); g_ = g_[g_.strategy.isin(["T0_source_threshold", "T1_adabn", "T2_frm_em", "T3_adabn_frm_em", "T5_oracle_labels"])]
+    dg = pd.read_csv(os.path.join(a.res, "third_site", f"raw_results_georgia{m_}.csv")); dg = dg[dg.strategy == "DIAG"].groupby("direction").target_auroc.mean()
+    for (dn, st_), r_ in g_.groupby(["direction", "strategy"]): _rows.append({"model": nm, "direction": dn, "strategy": st_, "AUROC": round(dg[dn], 3), "sens (%)": round(100*r_.sens.mean(), 1), "spec (%)": round(100*r_.spec.mean(), 1), "seeds": len(r_)})
+table_from_df(d, pd.DataFrame(_rows), "S18", "Georgia (third site): model families (ResNet-1D 5 seeds, TinyCNN and Inception-lite 3 seeds; mean over seeds).", font=7)
 heading(d, "S4. Supplementary figures", 1)
 for fn, lab, cap in [("fig_roc_pr.png", "S1", "ROC and precision–recall curves of the ResNet-1D on each target."), ("fig_variants.png", "S2", "Variants and model families."), ("fig_efficiency.png", "S3", "Accuracy against CPU latency."),
                      ("fig_training.png", "S4", "Training curves (source-validation AUPRC)."), ("fig_confusion.png", "S5", "Confusion matrices at the source threshold.")]:

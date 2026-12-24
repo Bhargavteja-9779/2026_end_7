@@ -7,7 +7,7 @@ GR = pd.read_csv(os.path.join(out, "third_site", "raw_results_georgia.csv")); pf
 rows = [("A→B (B test)", S["t0_ci"]["A>B"]["sens"]["mean"], S["t0_ci"]["A>B"]["sens"]["ci95"], JB["A>B"]["sens_ci95"]),
         ("B→A (fold 10, pre-specified)", S["t0_ci"]["B>A"]["sens"]["mean"], S["t0_ci"]["B>A"]["sens"]["ci95"], JB["B>A"]["sens_ci95"]),
         ("B→A (all 18,930 unseen ECGs, post hoc)", E["point"], E["ci95"], JB["B>A_extended_T0"]["sens_ci95"]),
-        ("A→G (Georgia)", GR[(GR.strategy=="T0_source_threshold")&(GR.direction=="A>G")].sens.mean(), G["t0_ci"]["A>G"]["sens"]["ci95"], None), ("B→G (Georgia)", GR[(GR.strategy=="T0_source_threshold")&(GR.direction=="B>G")].sens.mean(), G["t0_ci"]["B>G"]["sens"]["ci95"], None)]
+        ("A→G (Georgia)", GR[(GR.strategy=="T0_source_threshold")&(GR.direction=="A>G")].sens.mean(), G["t0_ci"]["A>G"]["sens"]["ci95"], G["joint_bootstrap"]["A>G"]["sens_ci95"]), ("B→G (Georgia)", GR[(GR.strategy=="T0_source_threshold")&(GR.direction=="B>G")].sens.mean(), G["t0_ci"]["B>G"]["sens"]["ci95"], G["joint_bootstrap"]["B>G"]["sens_ci95"])]
 fig, ax = plt.subplots(1, 2, figsize=(11, 4), gridspec_kw={"width_ratios": [1.25, 1]})
 for i, (nm, m, c, j) in enumerate(rows):
     y = len(rows) - i

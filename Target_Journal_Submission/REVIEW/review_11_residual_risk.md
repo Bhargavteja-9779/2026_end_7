@@ -14,6 +14,12 @@ Method: each residual risk from `final_audit.md` was classified as (a) reducible
 | Accidental overwrite of archived logits | Contaminated archive pruned to the intact files, README added, migration script guarded by `ALLOW_REFRESH=1` | disclosed in `final_audit.md` |
 | Abstract too long | Methods-and-results paragraph compressed (≈190 words); total still ≈340 words, journal limit unverified | partly |
 
+## Follow-up additions (same round)
+* Georgia cross-site duplicate audit against PTB-XL and Chapman/Ningbo: 0 exact and 0 near duplicates (max cosine 0.92/0.94) (`results/third_site/georgia_crosssite_duplicate_audit.json`).
+* Georgia joint bootstrap including source-threshold selection: A→G 71.0–90.6 % (SD 5.6 pp), B→G 71.6–80.4 %; Holm adjustment over the ten Georgia contrasts (all adjusted P ≤ 0.023).
+* Georgia evaluated for TinyCNN and Inception-lite too (T0 sensitivity 77–84 %), same picture (Supplementary S18).
+* Topic-based TRIPOD+AI-style checklist added (`supplementary/TRIPOD_AI_checklist.md`); item numbers intentionally not reproduced, authors must transfer it to the official form.
+
 ## Not reducible without fabrication or human action (left as risks)
 Modest methodological novelty; unverified Europace guidelines/APC/quartile (site blocked); 72-day cap (measured median 76 d); human declarations and AI-use disclosure; absence of prospective/clinical-outcome data; B has no patient IDs and Georgia has no patient IDs either; labels unharmonised across sites; prior-art search at abstract level only.
 
